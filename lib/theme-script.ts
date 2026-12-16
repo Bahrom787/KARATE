@@ -1,0 +1,3 @@
+// Inline-скрипт в <head>: применяет тему, масштаб и шрифт чтения до первой
+// отрисовки — без мигания. Ключи совпадают с lib/client-store.ts.
+export const THEME_SCRIPT = `(function(){try{var d=document.documentElement,t=localStorage.getItem("karate:theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}d.setAttribute("data-theme",t);var s=parseFloat(localStorage.getItem("karate:scale"));if(s>=0.8&&s<=1.4)d.style.setProperty("--reading-scale",String(s));if(localStorage.getItem("karate:font")==="sans")d.setAttribute("data-reading-font","sans")}catch(e){document.documentElement.setAttribute("data-theme","light")}})();`;
