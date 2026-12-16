@@ -1,0 +1,43 @@
+{
+  "name": "karate-encyclopedia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Энциклопедия Shotokan и Kyokushinkai: история, ката, мастера, философия, терминология.",
+  "scripts": {
+    "dev": "node scripts/build-fonts.mjs && next dev",
+    "build": "npm run content:check && node scripts/build-fonts.mjs && next build && pagefind --site out --output-subdir pagefind",
+    "start": "npx serve out",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "content:check": "node scripts/check-content.mjs",
+    "links:check": "node scripts/check-links.mjs",
+    "registry": "node scripts/build-registry.mjs",
+    "test": "node --test --disable-warning=MODULE_TYPELESS_PACKAGE_JSON \"tests/*.test.mjs\"",
+    "fonts": "node scripts/build-fonts.mjs",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "@mdx-js/mdx": "^3.1.1",
+    "github-slugger": "^2.0.0",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^1.93.0",
+    "motion": "^15.0.3",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rehype-slug": "^6.0.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "@types/node": "^22",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.2",
+    "pagefind": "^1.4.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.0"
+  }
+}

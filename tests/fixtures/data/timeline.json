@@ -1,0 +1,6 @@
+[
+  {"year": 1922, "title": "Тестовое событие (факт)", "text": "Описание тестового события.", "certainty": "fact", "link": "masters/gichin-funakoshi", "sources": [{"title": "Тестовый источник", "author": "Автор А.", "year": 2000}]},
+  {"year": 1700, "title": "Тестовая легенда", "text": "Описание.", "certainty": "legend", "sources": []},
+  {"year": 1964, "date": "1964-06-01", "title": "Тестовое спорное событие", "text": "Описание.", "certainty": "disputed", "sources": [{"title": "Сайт", "url": "https://example.org/t"}]},
+  {"year": 2001, "title": "Ещё один факт", "text": "Описание.", "certainty": "fact", "sources": []}
+]

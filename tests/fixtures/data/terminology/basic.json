@@ -1,0 +1,5 @@
+[
+  {"id": "karate", "kanji": "空手", "kana": "からて", "romaji": "karate", "ru": "каратэ", "literal": "пустая рука", "meaning": "Тестовое значение термина.", "category": "Общие", "related": ["dojo"], "links": ["history/origins", "history/missing"], "sources": [{"title": "Тестовый источник"}]},
+  {"id": "dojo", "kanji": "道場", "kana": "どうじょう", "romaji": "dōjō", "ru": "додзё", "literal": "место пути", "meaning": "Тестовое значение.", "category": "Додзё", "related": ["karate"]},
+  {"id": "kata", "kanji": "型", "romaji": "kata", "ru": "ката", "literal": "форма", "meaning": "Тестовое значение.", "category": "Техника", "links": ["kata/heian-shodan"]}
+]

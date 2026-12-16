@@ -1,0 +1,28 @@
+# зависимости
+node_modules/
+
+# сборка Next.js / статический экспорт
+.next/
+out/
+build/
+
+# индекс Pagefind (генерируется после сборки)
+public/pagefind/
+
+# окружение и логи
+.env*
+*.log
+npm-debug.log*
+
+# системное
+.DS_Store
+Thumbs.db
+
+# TypeScript
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+next-env.d.ts
+
+# подмножества японских шрифтов (генерирует scripts/build-fonts.mjs при dev/build)
+public/fonts/
+app/fonts-jp.css
