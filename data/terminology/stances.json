@@ -1,0 +1,943 @@
+[
+  {
+    "id": "tachi",
+    "kanji": "立ち",
+    "kana": "たち",
+    "romaji": "tachi (-dachi)",
+    "ru": "тати (-дати)",
+    "ruAlt": [
+      "дачи",
+      "тачи"
+    ],
+    "literal": "стояние; стойка",
+    "meaning": "Общее название стоек. В составных словах начальное «т» озвончается (рэндаку): дзэнкуцу-дати, киба-дати.",
+    "category": "stances",
+    "context": "В Japan Karate Association стойки (立ち方, тати-ката) образуют отдельный раздел базовой техники: от естественных стоек сидзэнтай до дзэнкуцу-, кокуцу- и киба-дати. В материалах JKA окуригану «ち» часто опускают: 前屈立, 騎馬立.",
+    "related": [
+      "shizentai",
+      "zenkutsu-dachi",
+      "kokutsu-dachi",
+      "kiba-dachi"
+    ],
+    "links": [
+      "kihon/dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shizentai",
+    "kanji": "自然体",
+    "kana": "しぜんたい",
+    "romaji": "shizentai",
+    "ru": "сидзэнтай",
+    "ruAlt": [
+      "шизентай"
+    ],
+    "literal": "естественное положение тела",
+    "meaning": "Группа естественных, высоких стоек, из которых начинают и заканчивают упражнения: хатидзи-, хэйко-, хэйсоку-, мусуби-дати и др.",
+    "category": "stances",
+    "context": "В учебных материалах JKA 自然体 — заголовок группы стоек, куда входят 平行立, 八字立, 閉足立, 結び立 и др.",
+    "related": [
+      "hachiji-dachi",
+      "heiko-dachi",
+      "heisoku-dachi",
+      "musubi-dachi",
+      "tachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "zenkutsu-dachi",
+    "kanji": "前屈立ち",
+    "kana": "ぜんくつだち",
+    "romaji": "zenkutsu-dachi",
+    "ru": "дзэнкуцу-дати",
+    "ruAlt": [
+      "зенкуцу-дачи",
+      "дзенкуцу дачи"
+    ],
+    "literal": "стойка с согнутым вперёд (коленом)",
+    "meaning": "Длинная фронтальная стойка: переднее колено согнуто, задняя нога выпрямлена, большая часть веса — на передней ноге. Основная стойка для атакующей техники в кихон Shotokan; используется и в Kyokushin.",
+    "category": "stances",
+    "related": [
+      "kokutsu-dachi",
+      "kiba-dachi",
+      "tachi"
+    ],
+    "links": [
+      "stances/zenkutsu-dachi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kokutsu-dachi",
+    "kanji": "後屈立ち",
+    "kana": "こうくつだち",
+    "romaji": "kōkutsu-dachi",
+    "ru": "кокуцу-дати",
+    "ruAlt": [
+      "кокутсу-дачи",
+      "кокуцу дачи"
+    ],
+    "literal": "стойка с согнутым назад (коленом)",
+    "meaning": "Стойка с переносом основной части веса на заднюю, согнутую ногу; передняя нога лёгкая. Типична для защитных действий, например сюто-укэ.",
+    "category": "stances",
+    "related": [
+      "zenkutsu-dachi",
+      "shuto-uke",
+      "neko-ashi-dachi"
+    ],
+    "links": [
+      "stances/kokutsu-dachi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kiba-dachi",
+    "kanji": "騎馬立ち",
+    "kana": "きばだち",
+    "romaji": "kiba-dachi",
+    "ru": "киба-дати",
+    "ruAlt": [
+      "киба-дачи"
+    ],
+    "literal": "стойка всадника",
+    "meaning": "Широкая стойка с равным распределением веса, стопы параллельны, колени разведены наружу, как у сидящего верхом. В Shotokan в ней выполняются ката серии Тэкки.",
+    "category": "stances",
+    "related": [
+      "shiko-dachi",
+      "naihanchi-dachi",
+      "tekki-shodan"
+    ],
+    "links": [
+      "stances/kiba-dachi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sanchin-dachi",
+    "kanji": "三戦立ち",
+    "kana": "さんちんだち",
+    "romaji": "sanchin-dachi",
+    "ru": "сантин-дати",
+    "ruAlt": [
+      "санчин-дачи"
+    ],
+    "literal": "стойка «трёх сражений» (по ката Сантин)",
+    "meaning": "Короткая устойчивая стойка с носками, развёрнутыми внутрь, и напряжёнными мышцами бёдер. Основа ката Сантин в Kyokushin; в Shotokan входит в перечень стоек JKA.",
+    "category": "stances",
+    "context": "Название происходит от ката Сантин (三戦), которую Kyokushin унаследовал из окинавской традиции Наха-тэ.",
+    "related": [
+      "sanchin",
+      "uchi-hachiji-dachi"
+    ],
+    "links": [
+      "stances/sanchin-dachi",
+      "kata/sanchin"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "neko-ashi-dachi",
+    "kanji": "猫足立ち",
+    "kana": "ねこあしだち",
+    "romaji": "neko-ashi-dachi",
+    "ru": "нэко-аси-дати",
+    "ruAlt": [
+      "неко-аши-дачи",
+      "нэкоаси дати"
+    ],
+    "literal": "стойка «кошачья лапа»",
+    "meaning": "Высокая короткая стойка, где почти весь вес на задней согнутой ноге, а передняя касается пола подушечкой стопы. Позволяет быстро ударить передней ногой или сменить дистанцию.",
+    "category": "stances",
+    "related": [
+      "kokutsu-dachi"
+    ],
+    "links": [
+      "stances/neko-ashi-dachi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "fudo-dachi",
+    "kanji": "不動立ち",
+    "kana": "ふどうだち",
+    "romaji": "fudō-dachi",
+    "ru": "фудо-дати",
+    "ruAlt": [
+      "фудо-дачи"
+    ],
+    "literal": "незыблемая стойка",
+    "meaning": "В Shotokan — устойчивая стойка с согнутыми коленями, промежуточная между дзэнкуцу- и киба-дати (другое название — сотин-дати). В Kyokushin так называют стойку готовности: ноги на ширине плеч, кулаки перед поясом.",
+    "category": "stances",
+    "context": "Пример различия терминологии: в правилах WKO (Shinkyokushinkai) участники выходят на площадку и ждут начала боя в fudodachi — естественной стойке готовности, тогда как в учебниках Shotokan fudō-dachi означает боевую низкую стойку.",
+    "related": [
+      "sochin-dachi",
+      "zenkutsu-dachi",
+      "kiba-dachi"
+    ],
+    "links": [
+      "stances/fudo-dachi"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sochin-dachi",
+    "kanji": "壮鎮立ち",
+    "kana": "そうちんだち",
+    "romaji": "sōchin-dachi",
+    "ru": "сотин-дати",
+    "ruAlt": [
+      "сочин-дачи"
+    ],
+    "literal": "стойка Сотин (по названию ката)",
+    "meaning": "Название фудо-дати в Shotokan, связанное с ката Сотин, где эта стойка преобладает.",
+    "category": "stances",
+    "related": [
+      "fudo-dachi",
+      "sochin"
+    ],
+    "links": [
+      "stances/fudo-dachi",
+      "kata/sochin"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hangetsu-dachi",
+    "kanji": "半月立ち",
+    "kana": "はんげつだち",
+    "romaji": "hangetsu-dachi",
+    "ru": "хангэцу-дати",
+    "ruAlt": [
+      "хангетсу-дачи"
+    ],
+    "literal": "стойка полумесяца",
+    "meaning": "Стойка средней длины с носками, развёрнутыми внутрь, и коленями, сведёнными к центру; родственна сантин-дати. Характерна для ката Хангэцу.",
+    "category": "stances",
+    "related": [
+      "sanchin-dachi",
+      "hangetsu"
+    ],
+    "links": [
+      "stances/hangetsu-dachi",
+      "kata/hangetsu"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "musubi-dachi",
+    "kanji": "結び立ち",
+    "kana": "むすびだち",
+    "romaji": "musubi-dachi",
+    "ru": "мусуби-дати",
+    "ruAlt": [
+      "мусуби-дачи"
+    ],
+    "literal": "«связанная» стойка",
+    "meaning": "Пятки вместе, носки разведены. Стойка для поклона и начала ката.",
+    "category": "stances",
+    "related": [
+      "heisoku-dachi",
+      "rei"
+    ],
+    "links": [
+      "stances/musubi-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heisoku-dachi",
+    "kanji": "閉足立ち",
+    "kana": "へいそくだち",
+    "romaji": "heisoku-dachi",
+    "ru": "хэйсоку-дати",
+    "ruAlt": [
+      "хейсоку-дачи"
+    ],
+    "literal": "стойка с сомкнутыми ногами",
+    "meaning": "Стопы полностью сомкнуты, носки и пятки вместе. Используется в начале ряда ката.",
+    "category": "stances",
+    "related": [
+      "musubi-dachi"
+    ],
+    "links": [
+      "stances/heisoku-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heiko-dachi",
+    "kanji": "平行立ち",
+    "kana": "へいこうだち",
+    "romaji": "heikō-dachi",
+    "ru": "хэйко-дати",
+    "ruAlt": [
+      "хейко-дачи"
+    ],
+    "literal": "параллельная стойка",
+    "meaning": "Ноги на ширине плеч, стопы параллельны. Одна из естественных стоек.",
+    "category": "stances",
+    "related": [
+      "hachiji-dachi",
+      "shizentai"
+    ],
+    "links": [
+      "stances/heiko-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hachiji-dachi",
+    "kanji": "八字立ち",
+    "kana": "はちじだち",
+    "romaji": "hachiji-dachi",
+    "ru": "хатидзи-дати",
+    "ruAlt": [
+      "хачиджи-дачи",
+      "хачинодзи-дачи"
+    ],
+    "literal": "стойка в форме знака «八»",
+    "meaning": "Ноги на ширине плеч, носки слегка развёрнуты наружу — как расходящиеся штрихи иероглифа 八. В Shotokan это стойка готовности по команде «ёи»; встречается и форма 八の字立ち (хати-но-дзи-дати).",
+    "category": "stances",
+    "related": [
+      "uchi-hachiji-dachi",
+      "heiko-dachi",
+      "yoi"
+    ],
+    "links": [
+      "stances/hachiji-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "uchi-hachiji-dachi",
+    "kanji": "内八字立ち",
+    "kana": "うちはちじだち",
+    "romaji": "uchi-hachiji-dachi",
+    "ru": "ути-хатидзи-дати",
+    "ruAlt": [
+      "учи-хачиджи-дачи"
+    ],
+    "literal": "внутренняя стойка «八»",
+    "meaning": "Естественная стойка с носками, развёрнутыми внутрь (перевёрнутый знак 八).",
+    "category": "stances",
+    "related": [
+      "hachiji-dachi",
+      "sanchin-dachi"
+    ],
+    "links": [
+      "stances/uchi-hachiji-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shiko-dachi",
+    "kanji": "四股立ち",
+    "kana": "しこだち",
+    "romaji": "shiko-dachi",
+    "ru": "сико-дати",
+    "ruAlt": [
+      "шико-дачи"
+    ],
+    "literal": "стойка сико (как в сумо)",
+    "meaning": "Широкая низкая стойка с носками, развёрнутыми наружу под углом, вес распределён поровну. Название связано с сико — упражнением борцов сумо.",
+    "category": "stances",
+    "related": [
+      "kiba-dachi"
+    ],
+    "links": [
+      "stances/shiko-dachi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kosa-dachi",
+    "kanji": "交叉立ち",
+    "kana": "こうさだち",
+    "romaji": "kōsa-dachi",
+    "ru": "коса-дати",
+    "ruAlt": [
+      "коса-дачи"
+    ],
+    "literal": "скрещённая стойка",
+    "meaning": "Стойка со скрещёнными ногами: одна нога заведена за другую, вес преимущественно на передней. Используется при переходах в ката. Встречается и написание 交差立ち.",
+    "category": "stances",
+    "related": [
+      "kake-dachi"
+    ],
+    "links": [
+      "stances/kosa-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "renoji-dachi",
+    "kanji": "レの字立ち",
+    "kana": "れのじだち",
+    "romaji": "renoji-dachi",
+    "ru": "рэнодзи-дати",
+    "ruAlt": [
+      "ренодзи-дачи"
+    ],
+    "literal": "стойка в форме знака «レ»",
+    "meaning": "Стопы расположены как катакана レ: передняя направлена вперёд, задняя — в сторону.",
+    "category": "stances",
+    "related": [
+      "teiji-dachi"
+    ],
+    "links": [
+      "stances/renoji-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "teiji-dachi",
+    "kanji": "丁字立ち",
+    "kana": "ていじだち",
+    "romaji": "teiji-dachi",
+    "ru": "тэйдзи-дати",
+    "ruAlt": [
+      "тейджи-дачи"
+    ],
+    "literal": "стойка в форме знака «丁»",
+    "meaning": "Стопы образуют букву «Т»: пятка передней ноги направлена в середину задней стопы.",
+    "category": "stances",
+    "related": [
+      "renoji-dachi"
+    ],
+    "links": [
+      "stances/teiji-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "moro-ashi-dachi",
+    "kanji": "諸足立ち",
+    "kana": "もろあしだち",
+    "romaji": "moro-ashi-dachi",
+    "ru": "моро-аси-дати",
+    "ruAlt": [
+      "моро-аши-дачи"
+    ],
+    "literal": "стойка на обеих ногах",
+    "meaning": "Термин Kyokushin: короткая стойка одной ногой вперёд, вес распределён между обеими ногами.",
+    "category": "stances",
+    "context": "Название и описание стойки различаются по организациям; в Shotokan этот термин практически не используется.",
+    "related": [
+      "zenkutsu-dachi",
+      "sanchin-dachi"
+    ],
+    "links": [
+      "stances/moro-ashi-dachi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tsuru-ashi-dachi",
+    "kanji": "鶴足立ち",
+    "kana": "つるあしだち",
+    "romaji": "tsuru-ashi-dachi",
+    "ru": "цуру-аси-дати",
+    "ruAlt": [
+      "цуру-аши-дачи"
+    ],
+    "literal": "стойка журавлиной ноги",
+    "meaning": "Стойка на одной ноге; стопа другой ноги прижата к колену опорной. В Kyokushin стойку на одной ноге обычно называют именно так.",
+    "category": "stances",
+    "related": [
+      "sagi-ashi-dachi",
+      "gankaku"
+    ],
+    "links": [
+      "stances/tsuru-ashi-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sagi-ashi-dachi",
+    "kanji": "鷺足立ち",
+    "kana": "さぎあしだち",
+    "romaji": "sagi-ashi-dachi",
+    "ru": "саги-аси-дати",
+    "ruAlt": [
+      "саги-аши-дачи"
+    ],
+    "literal": "стойка цапли",
+    "meaning": "Стойка на одной ноге; одно из названий такой стойки в Shotokan (например, в ката Ганкаку). Различие названий цуру-аси/саги-аси зависит от школы.",
+    "category": "stances",
+    "related": [
+      "tsuru-ashi-dachi",
+      "gankaku"
+    ],
+    "links": [
+      "stances/sagi-ashi-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kake-dachi",
+    "kanji": "掛け立ち",
+    "kana": "かけだち",
+    "romaji": "kake-dachi",
+    "ru": "какэ-дати",
+    "ruAlt": [
+      "каке-дачи"
+    ],
+    "literal": "зацепленная стойка",
+    "meaning": "Стойка, в которой задняя нога «зацеплена» за переднюю; близка к коса-дати и используется при шаге-подходе.",
+    "category": "stances",
+    "related": [
+      "kosa-dachi"
+    ],
+    "links": [
+      "stances/kake-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "naihanchi-dachi",
+    "kanji": "ナイハンチ立ち",
+    "kana": "ないはんちだち",
+    "romaji": "naihanchi-dachi",
+    "ru": "найханти-дати",
+    "ruAlt": [
+      "найханчи-дачи"
+    ],
+    "literal": "стойка ката Найханти",
+    "meaning": "Окинавская стойка всадника с носками, слегка развёрнутыми внутрь, по названию ката Найханти. В Shotokan, где эта ката называется Тэкки, вместо неё применяется киба-дати.",
+    "category": "stances",
+    "related": [
+      "kiba-dachi",
+      "tekki-shodan"
+    ],
+    "links": [
+      "stances/naihanchi-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

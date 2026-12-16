@@ -1,0 +1,301 @@
+[
+  {
+    "id": "yoi",
+    "kanji": "用意",
+    "kana": "ようい",
+    "romaji": "yōi",
+    "ru": "ёи",
+    "ruAlt": [
+      "йой",
+      "ёй"
+    ],
+    "literal": "приготовление",
+    "meaning": "Команда «приготовиться»: принять стойку готовности (в Shotokan — хатидзи-дати с кулаками перед поясом). Используется перед ката и упражнениями, в том числе на соревнованиях по ката JKA.",
+    "category": "commands",
+    "related": [
+      "hajime",
+      "hachiji-dachi",
+      "naore"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kiotsuke",
+    "kanji": "気をつけ",
+    "kana": "きをつけ",
+    "romaji": "ki o tsuke",
+    "ru": "ки о цукэ",
+    "ruAlt": [
+      "киоцуке",
+      "киотсуке"
+    ],
+    "literal": "внимание!",
+    "meaning": "Команда «смирно»: встать прямо в мусуби-дати или хэйсоку-дати, обычно перед поклоном.",
+    "category": "commands",
+    "related": [
+      "rei",
+      "musubi-dachi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "naore",
+    "kanji": "直れ",
+    "kana": "なおれ",
+    "romaji": "naore",
+    "ru": "наорэ",
+    "ruAlt": [
+      "наоре"
+    ],
+    "literal": "вернись (в исходное)",
+    "meaning": "Команда вернуться в исходное положение; в правилах JKA — вернуться на стартовую позицию после выполнения ката в системе флагов.",
+    "category": "commands",
+    "related": [
+      "yoi",
+      "moto-no-ichi",
+      "yasume"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yasume",
+    "kanji": "休め",
+    "kana": "やすめ",
+    "romaji": "yasume",
+    "ru": "ясумэ",
+    "ruAlt": [
+      "ясуме"
+    ],
+    "literal": "отдыхай",
+    "meaning": "Команда «вольно» или короткий отдых.",
+    "category": "commands",
+    "related": [
+      "kiotsuke",
+      "naore"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "seiretsu",
+    "kanji": "整列",
+    "kana": "せいれつ",
+    "romaji": "seiretsu",
+    "ru": "сэйрэцу",
+    "ruAlt": [
+      "сейрецу"
+    ],
+    "literal": "построение в ряд",
+    "meaning": "Команда построиться — в начале и конце занятия; в правилах JKA — построение участников.",
+    "category": "commands",
+    "related": [
+      "kiritsu",
+      "shomen-ni-rei"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kiritsu",
+    "kanji": "起立",
+    "kana": "きりつ",
+    "romaji": "kiritsu",
+    "ru": "кирицу",
+    "literal": "встать",
+    "meaning": "Команда подняться из сэйдза.",
+    "category": "commands",
+    "related": [
+      "seiza",
+      "seiretsu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kamaete",
+    "kanji": "構えて",
+    "kana": "かまえて",
+    "romaji": "kamaete",
+    "ru": "камаэтэ",
+    "ruAlt": [
+      "камаете"
+    ],
+    "literal": "примите стойку (изготовку)",
+    "meaning": "Команда принять боевую стойку. В Kyokushin (WKO) — команда рефери перед «хадзимэ».",
+    "category": "commands",
+    "related": [
+      "kamae",
+      "hajime"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mawatte",
+    "kanji": "回って",
+    "kana": "まわって",
+    "romaji": "mawatte",
+    "ru": "маваттэ",
+    "ruAlt": [
+      "маватте",
+      "мавате"
+    ],
+    "literal": "повернитесь",
+    "meaning": "Команда развернуться (обычно на 180°) при выполнении кихон в передвижении.",
+    "category": "commands",
+    "related": [
+      "yoi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mokuso-yame",
+    "kanji": "黙想止め",
+    "kana": "もくそうやめ",
+    "romaji": "mokusō yame",
+    "ru": "мокусо ямэ",
+    "ruAlt": [
+      "мокусо яме"
+    ],
+    "literal": "закончить созерцание",
+    "meaning": "Команда завершить мокусо и открыть глаза.",
+    "category": "commands",
+    "related": [
+      "mokuso",
+      "yame"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "zenshin",
+    "kanji": "前進",
+    "kana": "ぜんしん",
+    "romaji": "zenshin",
+    "ru": "дзэнсин",
+    "ruAlt": [
+      "зеншин"
+    ],
+    "literal": "движение вперёд",
+    "meaning": "Команда выполнять технику с продвижением вперёд.",
+    "category": "commands",
+    "related": [
+      "kotai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kotai",
+    "kanji": "後退",
+    "kana": "こうたい",
+    "romaji": "kōtai",
+    "ru": "котай",
+    "literal": "отступление",
+    "meaning": "Команда выполнять технику с отходом назад. Не путать с омофоном 交代 (котай) — «смена, замена».",
+    "category": "commands",
+    "related": [
+      "zenshin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mo-ichido",
+    "kanji": "もう一度",
+    "kana": "もういちど",
+    "romaji": "mō ichido",
+    "ru": "мо итидо",
+    "ruAlt": [
+      "мо ичидо"
+    ],
+    "literal": "ещё раз",
+    "meaning": "Указание повторить упражнение.",
+    "category": "commands",
+    "related": [
+      "ichi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

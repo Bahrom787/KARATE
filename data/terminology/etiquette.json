@@ -1,0 +1,592 @@
+[
+  {
+    "id": "rei",
+    "kanji": "礼",
+    "kana": "れい",
+    "romaji": "rei",
+    "ru": "рэй",
+    "ruAlt": [
+      "рей"
+    ],
+    "literal": "поклон; вежливость, этикет",
+    "meaning": "Поклон, а также этикет в целом. Поклоном начинаются и заканчиваются тренировка, ката и поединок; это же слово — команда к поклону.",
+    "category": "etiquette",
+    "context": "Первый из двадцати принципов Гитина Фунакоси гласит, что каратэ начинается и заканчивается поклоном (рэй).",
+    "related": [
+      "ritsurei",
+      "zarei",
+      "reigi",
+      "osu"
+    ],
+    "links": [
+      "philosophy/rei"
+    ],
+    "sources": [
+      {
+        "title": "The Twenty Guiding Principles of Karate (пер. John Teramoto; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 2003
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ritsurei",
+    "kanji": "立礼",
+    "kana": "りつれい",
+    "romaji": "ritsurei",
+    "ru": "рицурэй",
+    "ruAlt": [
+      "рицурей"
+    ],
+    "literal": "поклон стоя",
+    "meaning": "Поклон из положения стоя, обычно в мусуби-дати.",
+    "category": "etiquette",
+    "related": [
+      "rei",
+      "zarei",
+      "musubi-dachi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "zarei",
+    "kanji": "座礼",
+    "kana": "ざれい",
+    "romaji": "zarei",
+    "ru": "дзарэй",
+    "ruAlt": [
+      "зарей"
+    ],
+    "literal": "поклон сидя",
+    "meaning": "Поклон из положения сэйдза: ладони ставятся на пол перед коленями.",
+    "category": "etiquette",
+    "related": [
+      "rei",
+      "seiza"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "seiza",
+    "kanji": "正座",
+    "kana": "せいざ",
+    "romaji": "seiza",
+    "ru": "сэйдза",
+    "ruAlt": [
+      "сейза"
+    ],
+    "literal": "правильное сидение",
+    "meaning": "Традиционная японская посадка на коленях с опорой на пятки. В ней выполняют поклон сидя и мокусо в начале и конце занятия.",
+    "category": "etiquette",
+    "related": [
+      "zarei",
+      "mokuso",
+      "anza"
+    ],
+    "links": [
+      "philosophy/seiza-and-mokuso"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "anza",
+    "kanji": "安座",
+    "kana": "あんざ",
+    "romaji": "anza",
+    "ru": "андза",
+    "ruAlt": [
+      "анза"
+    ],
+    "literal": "спокойное сидение",
+    "meaning": "Сидение со скрещёнными ногами — более свободная, чем сэйдза, посадка.",
+    "category": "etiquette",
+    "related": [
+      "seiza"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mokuso",
+    "kanji": "黙想",
+    "kana": "もくそう",
+    "romaji": "mokusō",
+    "ru": "мокусо",
+    "ruAlt": [
+      "мокусо"
+    ],
+    "literal": "безмолвное созерцание",
+    "meaning": "Короткая медитация в сэйдза с закрытыми глазами в начале и конце тренировки; объявляется командой «мокусо» и завершается командой «мокусо ямэ».",
+    "category": "etiquette",
+    "related": [
+      "seiza",
+      "mokuso-yame"
+    ],
+    "links": [
+      "philosophy/seiza-and-mokuso"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shomen",
+    "kanji": "正面",
+    "kana": "しょうめん",
+    "romaji": "shōmen",
+    "ru": "сёмэн",
+    "ruAlt": [
+      "шомен"
+    ],
+    "literal": "фасад, лицевая сторона",
+    "meaning": "Главная, почётная сторона додзё или места проведения соревнований, к которой обращаются при поклоне.",
+    "category": "etiquette",
+    "related": [
+      "shomen-ni-rei",
+      "kamiza"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shomen-ni-rei",
+    "kanji": "正面に礼",
+    "kana": "しょうめんにれい",
+    "romaji": "shōmen ni rei",
+    "ru": "сёмэн ни рэй",
+    "ruAlt": [
+      "шомен ни рей"
+    ],
+    "literal": "поклон фасаду",
+    "meaning": "Команда к поклону в сторону сёмэн. Используется в додзё и при открытии поединка в WKF, JKA и Kyokushin.",
+    "category": "etiquette",
+    "related": [
+      "shomen",
+      "otagai-ni-rei",
+      "sensei-ni-rei"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sensei-ni-rei",
+    "kanji": "先生に礼",
+    "kana": "せんせいにれい",
+    "romaji": "sensei ni rei",
+    "ru": "сэнсэй ни рэй",
+    "ruAlt": [
+      "сенсей ни рей"
+    ],
+    "literal": "поклон учителю",
+    "meaning": "Команда к поклону инструктору в начале и конце занятия.",
+    "category": "etiquette",
+    "related": [
+      "sensei",
+      "shihan-ni-rei",
+      "otagai-ni-rei"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shihan-ni-rei",
+    "kanji": "師範に礼",
+    "kana": "しはんにれい",
+    "romaji": "shihan ni rei",
+    "ru": "сихан ни рэй",
+    "ruAlt": [
+      "шихан ни рей"
+    ],
+    "literal": "поклон мастеру-наставнику",
+    "meaning": "Команда к поклону сихану, если он присутствует на занятии.",
+    "category": "etiquette",
+    "related": [
+      "shihan",
+      "sensei-ni-rei"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shushin-ni-rei",
+    "kanji": "主審に礼",
+    "kana": "しゅしんにれい",
+    "romaji": "shushin ni rei",
+    "ru": "сюсин ни рэй",
+    "ruAlt": [
+      "шушин ни рей"
+    ],
+    "literal": "поклон главному судье",
+    "meaning": "Команда к поклону рефери при открытии поединка в Kyokushin (WKO).",
+    "category": "etiquette",
+    "related": [
+      "shushin",
+      "shomen-ni-rei",
+      "otagai-ni-rei"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Karate Dream Festival 2026 International Championship — Kumite Competition Rules",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "year": 2026,
+        "url": "https://www.wko.or.jp/wp-content/uploads/2026/07/KDF2026_Kumite_Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "otagai-ni-rei",
+    "kanji": "お互いに礼",
+    "kana": "おたがいにれい",
+    "romaji": "otagai ni rei",
+    "ru": "отагай ни рэй",
+    "ruAlt": [
+      "отагай ни рей"
+    ],
+    "literal": "поклон друг другу",
+    "meaning": "Команда к взаимному поклону партнёров или участников поединка.",
+    "category": "etiquette",
+    "related": [
+      "shomen-ni-rei",
+      "rei"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "osu",
+    "kanji": "押忍",
+    "kana": "おす / おっす",
+    "romaji": "osu (ossu)",
+    "ru": "осу",
+    "ruAlt": [
+      "осс",
+      "ос"
+    ],
+    "literal": "«давить» + «терпеть» (иероглифы подобраны по звучанию)",
+    "meaning": "Приветствие и ответ «понял, будет сделано» в боевых искусствах; особенно распространено в Kyokushin. Иероглифы 押 «давить» и 忍 «терпеть» — атэдзи, подобранные по звучанию.",
+    "category": "etiquette",
+    "context": "В словаре JMdict слово отмечено как атэдзи с двумя значениями: дружеское приветствие между мужчинами и ответ в боевых искусствах в значении «да, понял». Толкование через «терпение под давлением» распространено в додзё, но этимологически вторично.",
+    "related": [
+      "rei",
+      "hai"
+    ],
+    "links": [
+      "philosophy/osu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org: 押忍",
+        "url": "https://jisho.org/search/押忍"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hai",
+    "kanji": "はい",
+    "kana": "はい",
+    "romaji": "hai",
+    "ru": "хай",
+    "literal": "да",
+    "meaning": "Ответ «да», «понял».",
+    "category": "etiquette",
+    "related": [
+      "osu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "onegaishimasu",
+    "kanji": "お願いします",
+    "kana": "おねがいします",
+    "romaji": "onegaishimasu",
+    "ru": "онэгайсимасу",
+    "ruAlt": [
+      "онегайшимасу"
+    ],
+    "literal": "прошу (вас)",
+    "meaning": "Вежливая формула в начале совместной тренировки или упражнения с партнёром: «прошу позаниматься со мной».",
+    "category": "etiquette",
+    "related": [
+      "arigato-gozaimashita"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "arigato-gozaimashita",
+    "kanji": "ありがとうございました",
+    "kana": "ありがとうございました",
+    "romaji": "arigatō gozaimashita",
+    "ru": "аригато годзаимасита",
+    "ruAlt": [
+      "аригато гозаймашта"
+    ],
+    "literal": "большое спасибо (за то, что было)",
+    "meaning": "Благодарность в прошедшем времени — после занятия или упражнения с партнёром.",
+    "category": "etiquette",
+    "related": [
+      "onegaishimasu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shitsurei-shimasu",
+    "kanji": "失礼します",
+    "kana": "しつれいします",
+    "romaji": "shitsurei shimasu",
+    "ru": "сицурэй симасу",
+    "ruAlt": [
+      "шицурей шимасу"
+    ],
+    "literal": "прошу прощения (за беспокойство)",
+    "meaning": "Вежливая формула при входе в додзё или выходе из него, при прохождении мимо других и в похожих ситуациях.",
+    "category": "etiquette",
+    "related": [
+      "onegaishimasu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kamiza",
+    "kanji": "上座",
+    "kana": "かみざ",
+    "romaji": "kamiza",
+    "ru": "камидза",
+    "ruAlt": [
+      "камиза"
+    ],
+    "literal": "верхнее (почётное) место",
+    "meaning": "Почётная сторона помещения; в додзё — место инструкторов и гостей, часто совпадающее с сёмэн.",
+    "category": "etiquette",
+    "related": [
+      "shimoza",
+      "shomen",
+      "kamidana"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shimoza",
+    "kanji": "下座",
+    "kana": "しもざ",
+    "romaji": "shimoza",
+    "ru": "симодза",
+    "ruAlt": [
+      "шимоза"
+    ],
+    "literal": "нижнее место",
+    "meaning": "Сторона додзё напротив камидза, где выстраиваются ученики.",
+    "category": "etiquette",
+    "related": [
+      "kamiza"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kamidana",
+    "kanji": "神棚",
+    "kana": "かみだな",
+    "romaji": "kamidana",
+    "ru": "камидана",
+    "literal": "полка для божеств",
+    "meaning": "Домашний синтоистский алтарь-полка; в части японских додзё располагается на почётной стене.",
+    "category": "etiquette",
+    "related": [
+      "kamiza",
+      "shomen"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "aisatsu",
+    "kanji": "挨拶",
+    "kana": "あいさつ",
+    "romaji": "aisatsu",
+    "ru": "айсацу",
+    "literal": "приветствие",
+    "meaning": "Приветствие, обмен формулами вежливости.",
+    "category": "etiquette",
+    "related": [
+      "rei",
+      "osu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "soji",
+    "kanji": "掃除",
+    "kana": "そうじ",
+    "romaji": "sōji",
+    "ru": "содзи",
+    "ruAlt": [
+      "соджи"
+    ],
+    "literal": "уборка",
+    "meaning": "Уборка; в японских додзё уборку зала часто выполняют сами занимающиеся.",
+    "category": "etiquette",
+    "related": [
+      "dojo"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

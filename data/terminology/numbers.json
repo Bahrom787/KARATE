@@ -1,0 +1,650 @@
+[
+  {
+    "id": "ichi",
+    "kanji": "一",
+    "kana": "いち",
+    "romaji": "ichi",
+    "ru": "ити",
+    "ruAlt": [
+      "ичи"
+    ],
+    "literal": "один",
+    "meaning": "Число 1. Используется при счёте в додзё (например, при выполнении кихон под счёт).",
+    "category": "numbers",
+    "related": [
+      "ni",
+      "shodan",
+      "sono"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ni",
+    "kanji": "二",
+    "kana": "に",
+    "romaji": "ni",
+    "ru": "ни",
+    "literal": "два",
+    "meaning": "Число 2. Используется при счёте в додзё (например, при выполнении кихон под счёт).",
+    "category": "numbers",
+    "related": [
+      "ichi",
+      "san",
+      "nidan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "san",
+    "kanji": "三",
+    "kana": "さん",
+    "romaji": "san",
+    "ru": "сан",
+    "literal": "три",
+    "meaning": "Число 3. Используется при счёте в додзё (например, при выполнении кихон под счёт).",
+    "category": "numbers",
+    "related": [
+      "ni",
+      "shi",
+      "sandan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shi",
+    "kanji": "四",
+    "kana": "し",
+    "romaji": "shi",
+    "ru": "си",
+    "ruAlt": [
+      "ши"
+    ],
+    "literal": "четыре",
+    "meaning": "Число 4 в чтении «си» — так оно звучит в традиционном счёте в додзё. Поскольку «си» созвучно слову «смерть» (死), в обиходе и в названиях часто используют чтение «ён».",
+    "category": "numbers",
+    "related": [
+      "yon",
+      "san",
+      "go"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yon",
+    "kanji": "四",
+    "kana": "よん",
+    "romaji": "yon",
+    "ru": "ён",
+    "ruAlt": [
+      "йон"
+    ],
+    "literal": "четыре",
+    "meaning": "Японское (кун) чтение числа 4. Используется в названиях: Хэйан ёндан, Пинан соно ён; встречается и при счёте.",
+    "category": "numbers",
+    "related": [
+      "shi",
+      "yondan",
+      "pinan-sono-yon"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "go",
+    "kanji": "五",
+    "kana": "ご",
+    "romaji": "go",
+    "ru": "го",
+    "literal": "пять",
+    "meaning": "Число 5. Используется при счёте в додзё (например, при выполнении кихон под счёт).",
+    "category": "numbers",
+    "related": [
+      "yon",
+      "roku",
+      "godan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "roku",
+    "kanji": "六",
+    "kana": "ろく",
+    "romaji": "roku",
+    "ru": "року",
+    "literal": "шесть",
+    "meaning": "Число 6. Используется при счёте в додзё (например, при выполнении кихон под счёт).",
+    "category": "numbers",
+    "related": [
+      "go",
+      "shichi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shichi",
+    "kanji": "七",
+    "kana": "しち",
+    "romaji": "shichi",
+    "ru": "сити",
+    "ruAlt": [
+      "шичи"
+    ],
+    "literal": "семь",
+    "meaning": "Число 7 в чтении «сити», обычном для традиционного счёта в додзё.",
+    "category": "numbers",
+    "related": [
+      "nana",
+      "roku",
+      "hachi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nana",
+    "kanji": "七",
+    "kana": "なな",
+    "romaji": "nana",
+    "ru": "нана",
+    "literal": "семь",
+    "meaning": "Японское (кун) чтение числа 7; используется, например, в слове нанадан (7-й дан).",
+    "category": "numbers",
+    "related": [
+      "shichi",
+      "nanadan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hachi",
+    "kanji": "八",
+    "kana": "はち",
+    "romaji": "hachi",
+    "ru": "хати",
+    "ruAlt": [
+      "хачи"
+    ],
+    "literal": "восемь",
+    "meaning": "Число 8. Используется при счёте в додзё (например, при выполнении кихон под счёт).",
+    "category": "numbers",
+    "related": [
+      "shichi",
+      "ku"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ku",
+    "kanji": "九",
+    "kana": "く",
+    "romaji": "ku",
+    "ru": "ку",
+    "ruAlt": [
+      "кю"
+    ],
+    "literal": "девять",
+    "meaning": "Число 9 в чтении «ку» (так — кудан, 9-й дан); другое распространённое чтение — «кю» (きゅう). Не путать с кю (級) — ученической ступенью.",
+    "category": "numbers",
+    "related": [
+      "hachi",
+      "ju",
+      "kyu",
+      "kudan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ju",
+    "kanji": "十",
+    "kana": "じゅう",
+    "romaji": "jū",
+    "ru": "дзю",
+    "ruAlt": [
+      "джу",
+      "дзю"
+    ],
+    "literal": "десять",
+    "meaning": "Число 10. Используется при счёте в додзё (например, при выполнении кихон под счёт). В названиях: Дзиттэ (十手), Сэйпай (十八 — китайское чтение).",
+    "category": "numbers",
+    "related": [
+      "ku",
+      "judan",
+      "jitte"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "niju",
+    "kanji": "二十",
+    "kana": "にじゅう",
+    "romaji": "nijū",
+    "ru": "нидзю",
+    "ruAlt": [
+      "ниджу"
+    ],
+    "literal": "двадцать",
+    "meaning": "Число 20. Входит в названия Нидзю-кун (двадцать принципов Фунакоси) и Нидзюсихо (24 шага).",
+    "category": "numbers",
+    "related": [
+      "niju-kun",
+      "nijushiho"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hyaku",
+    "kanji": "百",
+    "kana": "ひゃく",
+    "romaji": "hyaku",
+    "ru": "хяку",
+    "literal": "сто",
+    "meaning": "Число 100; входит в название испытания хякунин-кумитэ («кумитэ со ста противниками»).",
+    "category": "numbers",
+    "related": [
+      "hyakunin-kumite"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hitotsu",
+    "kanji": "一つ",
+    "kana": "ひとつ",
+    "romaji": "hitotsu",
+    "ru": "хитоцу",
+    "literal": "один, во-первых",
+    "meaning": "Японское счётное слово «один». С него начинается каждая строка Додзё-кун («Хитоцу! …»), что подчёркивает равную важность всех положений.",
+    "category": "numbers",
+    "related": [
+      "dojo-kun",
+      "ichi"
+    ],
+    "links": [
+      "philosophy/dojo-kun"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sono",
+    "kanji": "その",
+    "kana": "その",
+    "romaji": "sono",
+    "ru": "соно",
+    "literal": "тот, этот; (здесь) номер",
+    "meaning": "Слово, с которым в Kyokushin нумеруют ката: Тайкёку соно ити, Пинан соно ни. В Shotokan ту же функцию выполняют ступени сёдан, нидан, сандан.",
+    "category": "numbers",
+    "related": [
+      "taikyoku-sono-ichi",
+      "pinan-sono-ichi",
+      "shodan"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hon",
+    "kanji": "本",
+    "kana": "ほん",
+    "romaji": "hon (-pon, -bon)",
+    "ru": "хон (-пон, -бон)",
+    "literal": "счётный суффикс для длинных предметов и попыток",
+    "meaning": "Счётный суффикс: иппон (一本, одна попытка или «полное очко»), санбон (三本), гохон (五本). Начальный звук меняется по фонетическим правилам: ippon, sanbon.",
+    "category": "numbers",
+    "related": [
+      "ippon",
+      "sanbon-kumite",
+      "gohon-kumite"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shodan",
+    "kanji": "初段",
+    "kana": "しょだん",
+    "romaji": "shodan",
+    "ru": "сёдан",
+    "ruAlt": [
+      "шодан"
+    ],
+    "literal": "начальная ступень",
+    "meaning": "Первая ступень: в названиях ката (Хэйан сёдан, Тэкки сёдан) и первый дан чёрного пояса. Вместо «ити» используется иероглиф 初 — «начало».",
+    "category": "numbers",
+    "related": [
+      "nidan",
+      "dan",
+      "heian-shodan"
+    ],
+    "links": [
+      "belts/black-belt"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nidan",
+    "kanji": "二段",
+    "kana": "にだん",
+    "romaji": "nidan",
+    "ru": "нидан",
+    "literal": "вторая ступень",
+    "meaning": "Вторая ступень в названиях ката и второй дан. В учебных материалах JKA встречается «старинная» запись 弐段.",
+    "category": "numbers",
+    "related": [
+      "shodan",
+      "sandan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sandan",
+    "kanji": "三段",
+    "kana": "さんだん",
+    "romaji": "sandan",
+    "ru": "сандан",
+    "literal": "третья ступень",
+    "meaning": "Третья ступень в названиях ката и третий дан; в материалах JKA — также 参段.",
+    "category": "numbers",
+    "related": [
+      "nidan",
+      "yondan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yondan",
+    "kanji": "四段",
+    "kana": "よんだん",
+    "romaji": "yondan",
+    "ru": "ёндан",
+    "ruAlt": [
+      "йондан"
+    ],
+    "literal": "четвёртая ступень",
+    "meaning": "Четвёртая ступень в названиях ката (Хэйан ёндан) и четвёртый дан.",
+    "category": "numbers",
+    "related": [
+      "sandan",
+      "godan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "godan",
+    "kanji": "五段",
+    "kana": "ごだん",
+    "romaji": "godan",
+    "ru": "годан",
+    "literal": "пятая ступень",
+    "meaning": "Пятая ступень в названиях ката (Хэйан годан) и пятый дан.",
+    "category": "numbers",
+    "related": [
+      "yondan",
+      "rokudan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "rokudan",
+    "kanji": "六段",
+    "kana": "ろくだん",
+    "romaji": "rokudan",
+    "ru": "рокудан",
+    "literal": "шестой дан",
+    "meaning": "Шестой дан.",
+    "category": "numbers",
+    "related": [
+      "godan",
+      "nanadan",
+      "dan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nanadan",
+    "kanji": "七段",
+    "kana": "ななだん",
+    "romaji": "nanadan",
+    "ru": "нанадан",
+    "ruAlt": [
+      "шичидан"
+    ],
+    "literal": "седьмой дан",
+    "meaning": "Седьмой дан; встречается и чтение ситидан.",
+    "category": "numbers",
+    "related": [
+      "rokudan",
+      "hachidan",
+      "nana"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hachidan",
+    "kanji": "八段",
+    "kana": "はちだん",
+    "romaji": "hachidan",
+    "ru": "хатидан",
+    "ruAlt": [
+      "хачидан"
+    ],
+    "literal": "восьмой дан",
+    "meaning": "Восьмой дан.",
+    "category": "numbers",
+    "related": [
+      "nanadan",
+      "kudan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kudan",
+    "kanji": "九段",
+    "kana": "くだん",
+    "romaji": "kudan",
+    "ru": "кудан",
+    "ruAlt": [
+      "кюдан"
+    ],
+    "literal": "девятый дан",
+    "meaning": "Девятый дан.",
+    "category": "numbers",
+    "related": [
+      "hachidan",
+      "judan",
+      "ku"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "judan",
+    "kanji": "十段",
+    "kana": "じゅうだん",
+    "romaji": "jūdan",
+    "ru": "дзюдан",
+    "ruAlt": [
+      "джудан"
+    ],
+    "literal": "десятый дан",
+    "meaning": "Десятый дан — высшая ступень в большинстве систем данов.",
+    "category": "numbers",
+    "related": [
+      "kudan",
+      "dan"
+    ],
+    "links": [
+      "belts/ranks-meaning"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

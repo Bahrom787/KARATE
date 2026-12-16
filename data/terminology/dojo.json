@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "dojo",
+    "kanji": "道場",
+    "kana": "どうじょう",
+    "romaji": "dōjō",
+    "ru": "додзё",
+    "ruAlt": [
+      "доджо"
+    ],
+    "literal": "место пути",
+    "meaning": "Зал для занятий будо; изначально — место буддийской практики.",
+    "category": "dojo",
+    "related": [
+      "do",
+      "shomen",
+      "kamiza"
+    ],
+    "links": [
+      "philosophy/dojo-traditions"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sensei",
+    "kanji": "先生",
+    "kana": "せんせい",
+    "romaji": "sensei",
+    "ru": "сэнсэй",
+    "ruAlt": [
+      "сенсей"
+    ],
+    "literal": "рождённый раньше",
+    "meaning": "Учитель, инструктор; почтительное обращение к наставнику.",
+    "category": "dojo",
+    "related": [
+      "shihan",
+      "senpai",
+      "sensei-ni-rei"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shihan",
+    "kanji": "師範",
+    "kana": "しはん",
+    "romaji": "shihan",
+    "ru": "сихан",
+    "ruAlt": [
+      "шихан"
+    ],
+    "literal": "образец для учителей",
+    "meaning": "Мастер-наставник, старший инструктор; в разных организациях звание присваивается по разным правилам (как правило, с высоких данов).",
+    "category": "dojo",
+    "related": [
+      "sensei",
+      "shihan-ni-rei"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "senpai",
+    "kanji": "先輩",
+    "kana": "せんぱい",
+    "romaji": "senpai",
+    "ru": "сэмпай",
+    "ruAlt": [
+      "семпай",
+      "сенпай"
+    ],
+    "literal": "старший товарищ",
+    "meaning": "Старший по стажу или рангу ученик, помогающий младшим.",
+    "category": "dojo",
+    "related": [
+      "kohai",
+      "sensei"
+    ],
+    "links": [
+      "philosophy/sempai-kohai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kohai",
+    "kanji": "後輩",
+    "kana": "こうはい",
+    "romaji": "kōhai",
+    "ru": "кохай",
+    "literal": "младший товарищ",
+    "meaning": "Младший по стажу или рангу ученик.",
+    "category": "dojo",
+    "related": [
+      "senpai"
+    ],
+    "links": [
+      "philosophy/sempai-kohai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "deshi",
+    "kanji": "弟子",
+    "kana": "でし",
+    "romaji": "deshi",
+    "ru": "дэси",
+    "ruAlt": [
+      "деши"
+    ],
+    "literal": "ученик",
+    "meaning": "Ученик мастера.",
+    "category": "dojo",
+    "related": [
+      "uchi-deshi",
+      "sensei"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "uchi-deshi",
+    "kanji": "内弟子",
+    "kana": "うちでし",
+    "romaji": "uchi-deshi",
+    "ru": "ути-дэси",
+    "ruAlt": [
+      "учи деши"
+    ],
+    "literal": "внутренний ученик",
+    "meaning": "Ученик, живущий при додзё или в доме учителя и проходящий интенсивное обучение.",
+    "category": "dojo",
+    "related": [
+      "deshi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sosai",
+    "kanji": "総裁",
+    "kana": "そうさい",
+    "romaji": "sōsai",
+    "ru": "сосай",
+    "literal": "президент, верховный глава",
+    "meaning": "Титул главы организации; в Kyokushin — титул основателя Масутацу Оямы.",
+    "category": "dojo",
+    "related": [
+      "kancho",
+      "kaicho"
+    ],
+    "links": [
+      "masters/masutatsu-oyama"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kancho",
+    "kanji": "館長",
+    "kana": "かんちょう",
+    "romaji": "kanchō",
+    "ru": "кантё",
+    "ruAlt": [
+      "канчо"
+    ],
+    "literal": "начальник зала (кайкан)",
+    "meaning": "Руководитель «кана» (館) — зала, школы или организации; титул глав ряда организаций Kyokushin.",
+    "category": "dojo",
+    "related": [
+      "sosai",
+      "kaikan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kaicho",
+    "kanji": "会長",
+    "kana": "かいちょう",
+    "romaji": "kaichō",
+    "ru": "кайтё",
+    "ruAlt": [
+      "кайчо"
+    ],
+    "literal": "председатель",
+    "meaning": "Председатель, президент организации.",
+    "category": "dojo",
+    "related": [
+      "sosai",
+      "kancho"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shibucho",
+    "kanji": "支部長",
+    "kana": "しぶちょう",
+    "romaji": "shibuchō",
+    "ru": "сибутё",
+    "ruAlt": [
+      "шибучо"
+    ],
+    "literal": "руководитель отделения",
+    "meaning": "Руководитель филиала (сибу) организации.",
+    "category": "dojo",
+    "related": [
+      "shibu",
+      "honbu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "dojocho",
+    "kanji": "道場長",
+    "kana": "どうじょうちょう",
+    "romaji": "dōjōchō",
+    "ru": "додзётё",
+    "ruAlt": [
+      "доджочо"
+    ],
+    "literal": "руководитель додзё",
+    "meaning": "Руководитель отдельного додзё.",
+    "category": "dojo",
+    "related": [
+      "dojo",
+      "shibucho"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shidoin",
+    "kanji": "指導員",
+    "kana": "しどういん",
+    "romaji": "shidōin",
+    "ru": "сидоин",
+    "ruAlt": [
+      "шидоин"
+    ],
+    "literal": "инструктор",
+    "meaning": "Инструктор; в ряде организаций (например, JKA) — квалификационная категория инструкторов.",
+    "category": "dojo",
+    "related": [
+      "sensei",
+      "shihan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "renshi",
+    "kanji": "錬士",
+    "kana": "れんし",
+    "romaji": "renshi",
+    "ru": "рэнси",
+    "ruAlt": [
+      "ренши"
+    ],
+    "literal": "отточенный (мастер)",
+    "meaning": "Первое из трёх почётных званий (сёго) системы, сложившейся в Дай Ниппон Бутокукай; присваивается в ряде организаций будо.",
+    "category": "dojo",
+    "related": [
+      "kyoshi",
+      "hanshi"
+    ],
+    "links": [
+      "history/dai-nippon-butokukai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kyoshi",
+    "kanji": "教士",
+    "kana": "きょうし",
+    "romaji": "kyōshi",
+    "ru": "кёси",
+    "ruAlt": [
+      "кьоши",
+      "кёши"
+    ],
+    "literal": "наставник",
+    "meaning": "Второе из трёх почётных званий системы Дай Ниппон Бутокукай (между рэнси и ханси).",
+    "category": "dojo",
+    "related": [
+      "renshi",
+      "hanshi"
+    ],
+    "links": [
+      "history/dai-nippon-butokukai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hanshi",
+    "kanji": "範士",
+    "kana": "はんし",
+    "romaji": "hanshi",
+    "ru": "ханси",
+    "ruAlt": [
+      "ханши"
+    ],
+    "literal": "образцовый мастер",
+    "meaning": "Высшее из трёх почётных званий системы Дай Ниппон Бутокукай.",
+    "category": "dojo",
+    "related": [
+      "kyoshi",
+      "renshi"
+    ],
+    "links": [
+      "history/dai-nippon-butokukai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "soke",
+    "kanji": "宗家",
+    "kana": "そうけ",
+    "romaji": "sōke",
+    "ru": "сокэ",
+    "ruAlt": [
+      "соке"
+    ],
+    "literal": "глава рода (школы)",
+    "meaning": "Наследственный глава традиционной школы; в каратэ употребляется редко и не во всех организациях.",
+    "category": "dojo",
+    "related": [
+      "kancho"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "honbu",
+    "kanji": "本部",
+    "kana": "ほんぶ",
+    "romaji": "honbu",
+    "ru": "хомбу",
+    "ruAlt": [
+      "хонбу"
+    ],
+    "literal": "главная часть, штаб",
+    "meaning": "Центральный додзё или штаб-квартира организации.",
+    "category": "dojo",
+    "related": [
+      "sohonbu",
+      "shibu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sohonbu",
+    "kanji": "総本部",
+    "kana": "そうほんぶ",
+    "romaji": "sōhonbu",
+    "ru": "сохомбу",
+    "ruAlt": [
+      "сохонбу"
+    ],
+    "literal": "главный штаб",
+    "meaning": "Главная штаб-квартира; например, Kyokushin Kaikan Sohonbu в Токио или региональные «сохомбу» IKO.",
+    "category": "dojo",
+    "related": [
+      "honbu"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shibu",
+    "kanji": "支部",
+    "kana": "しぶ",
+    "romaji": "shibu",
+    "ru": "сибу",
+    "ruAlt": [
+      "шибу"
+    ],
+    "literal": "отделение",
+    "meaning": "Отделение, филиал организации.",
+    "category": "dojo",
+    "related": [
+      "honbu",
+      "shibucho"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "karategi",
+    "kanji": "空手着",
+    "kana": "からてぎ",
+    "romaji": "karategi",
+    "ru": "каратэги",
+    "ruAlt": [
+      "кимоно",
+      "карате-ги"
+    ],
+    "literal": "одежда для каратэ",
+    "meaning": "Тренировочная форма каратэ (куртка, штаны, пояс). Термин karategi используется в правилах WKF.",
+    "category": "dojo",
+    "related": [
+      "dogi",
+      "obi"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "dogi",
+    "kanji": "道着",
+    "kana": "どうぎ",
+    "romaji": "dōgi",
+    "ru": "доги",
+    "literal": "одежда для пути",
+    "meaning": "Общее название формы для будо.",
+    "category": "dojo",
+    "related": [
+      "karategi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "obi",
+    "kanji": "帯",
+    "kana": "おび",
+    "romaji": "obi",
+    "ru": "оби",
+    "literal": "пояс",
+    "meaning": "Пояс; его цвет обозначает ступень (кю или дан).",
+    "category": "dojo",
+    "related": [
+      "kuro-obi",
+      "kyu",
+      "dan"
+    ],
+    "links": [
+      "belts/colored-belts"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kuro-obi",
+    "kanji": "黒帯",
+    "kana": "くろおび",
+    "romaji": "kuro-obi",
+    "ru": "куро-оби",
+    "literal": "чёрный пояс",
+    "meaning": "Чёрный пояс — знак обладателя дана.",
+    "category": "dojo",
+    "related": [
+      "obi",
+      "dan",
+      "yudansha"
+    ],
+    "links": [
+      "belts/black-belt"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kyu",
+    "kanji": "級",
+    "kana": "きゅう",
+    "romaji": "kyū",
+    "ru": "кю",
+    "literal": "класс, ступень",
+    "meaning": "Ученическая ступень. Счёт идёт вниз: от высокого номера к 1-му кю, за которым следует 1-й дан.",
+    "category": "dojo",
+    "related": [
+      "dan",
+      "mudansha",
+      "ku"
+    ],
+    "links": [
+      "belts/kyu-dan-origin"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "dan",
+    "kanji": "段",
+    "kana": "だん",
+    "romaji": "dan",
+    "ru": "дан",
+    "literal": "ступень",
+    "meaning": "Мастерская ступень, начиная с сёдан; счёт идёт вверх.",
+    "category": "dojo",
+    "related": [
+      "kyu",
+      "shodan",
+      "yudansha",
+      "kuro-obi"
+    ],
+    "links": [
+      "belts/kyu-dan-origin",
+      "belts/ranks-meaning"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yudansha",
+    "kanji": "有段者",
+    "kana": "ゆうだんしゃ",
+    "romaji": "yūdansha",
+    "ru": "юданся",
+    "ruAlt": [
+      "юданша"
+    ],
+    "literal": "имеющий дан",
+    "meaning": "Обладатель дана (чёрного пояса).",
+    "category": "dojo",
+    "related": [
+      "mudansha",
+      "dan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mudansha",
+    "kanji": "無段者",
+    "kana": "むだんしゃ",
+    "romaji": "mudansha",
+    "ru": "муданся",
+    "ruAlt": [
+      "муданша"
+    ],
+    "literal": "не имеющий дана",
+    "meaning": "Занимающийся без дана — с кю.",
+    "category": "dojo",
+    "related": [
+      "yudansha",
+      "kyu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shinsa",
+    "kanji": "審査",
+    "kana": "しんさ",
+    "romaji": "shinsa",
+    "ru": "синса",
+    "ruAlt": [
+      "шинса"
+    ],
+    "literal": "проверка, экзамен",
+    "meaning": "Аттестация на кю или дан.",
+    "category": "dojo",
+    "related": [
+      "kyu",
+      "dan"
+    ],
+    "links": [
+      "belts/shotokan-grading",
+      "belts/kyokushin-grading"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "keiko",
+    "kanji": "稽古",
+    "kana": "けいこ",
+    "romaji": "keiko",
+    "ru": "кэйко",
+    "ruAlt": [
+      "кейко"
+    ],
+    "literal": "изучение древнего",
+    "meaning": "Тренировка, занятие (в составных словах — -гэйко).",
+    "category": "dojo",
+    "related": [
+      "renshu",
+      "kangeiko",
+      "shugyo"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "renshu",
+    "kanji": "練習",
+    "kana": "れんしゅう",
+    "romaji": "renshū",
+    "ru": "рэнсю",
+    "ruAlt": [
+      "реншу"
+    ],
+    "literal": "упражнение",
+    "meaning": "Упражнение, тренировка (бытовое слово).",
+    "category": "dojo",
+    "related": [
+      "keiko"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gasshuku",
+    "kanji": "合宿",
+    "kana": "がっしゅく",
+    "romaji": "gasshuku",
+    "ru": "гассюку",
+    "ruAlt": [
+      "гашшуку"
+    ],
+    "literal": "совместное проживание",
+    "meaning": "Выездные сборы с совместным проживанием и интенсивными тренировками.",
+    "category": "dojo",
+    "related": [
+      "keiko"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kangeiko",
+    "kanji": "寒稽古",
+    "kana": "かんげいこ",
+    "romaji": "kangeiko",
+    "ru": "кангэйко",
+    "ruAlt": [
+      "кангейко"
+    ],
+    "literal": "тренировка в холод",
+    "meaning": "Зимние тренировки в самое холодное время года.",
+    "category": "dojo",
+    "related": [
+      "shochu-geiko",
+      "keiko"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shochu-geiko",
+    "kanji": "暑中稽古",
+    "kana": "しょちゅうげいこ",
+    "romaji": "shochū geiko",
+    "ru": "сётю гэйко",
+    "ruAlt": [
+      "шочу гейко"
+    ],
+    "literal": "тренировка в жару",
+    "meaning": "Летние тренировки в самое жаркое время года.",
+    "category": "dojo",
+    "related": [
+      "kangeiko",
+      "keiko"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "embu",
+    "kanji": "演武",
+    "kana": "えんぶ",
+    "romaji": "enbu (embu)",
+    "ru": "эмбу",
+    "ruAlt": [
+      "энбу"
+    ],
+    "literal": "показ воинского искусства",
+    "meaning": "Показательное выступление.",
+    "category": "dojo",
+    "related": [
+      "embusen"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "makiwara",
+    "kanji": "巻藁",
+    "kana": "まきわら",
+    "romaji": "makiwara",
+    "ru": "макивара",
+    "literal": "свёрнутая солома",
+    "meaning": "Упругая доска-снаряд, обмотанная соломой или другим материалом, для отработки ударов. Упомянута в учебных материалах JKA.",
+    "category": "dojo",
+    "related": [
+      "seiken"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ryu",
+    "kanji": "流",
+    "kana": "りゅう",
+    "romaji": "ryū",
+    "ru": "рю",
+    "literal": "течение, школа",
+    "meaning": "Стиль, школа (Годзю-рю, Сито-рю, Вадо-рю).",
+    "category": "dojo",
+    "related": [
+      "ryuha",
+      "kaikan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ryuha",
+    "kanji": "流派",
+    "kana": "りゅうは",
+    "romaji": "ryūha",
+    "ru": "рюха",
+    "literal": "ветвь школы",
+    "meaning": "Стиль, школа. В правилах WKF допускаются небольшие различия ката, обусловленные рюха участника.",
+    "category": "dojo",
+    "related": [
+      "ryu"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kaikan",
+    "kanji": "会館",
+    "kana": "かいかん",
+    "romaji": "kaikan",
+    "ru": "кайкан",
+    "literal": "зал собраний",
+    "meaning": "Зал, дом организации; входит в название Kyokushin Kaikan.",
+    "category": "dojo",
+    "related": [
+      "kyokushin-kaikan",
+      "kancho"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shotokan",
+    "kanji": "松濤館",
+    "kana": "しょうとうかん",
+    "romaji": "Shōtōkan",
+    "ru": "Сётокан",
+    "ruAlt": [
+      "Шотокан"
+    ],
+    "literal": "дом Сёто («сосновых волн»)",
+    "meaning": "Название стиля и первого додзё Гитина Фунакоси (открыт в Токио в 1939 г.). «Сёто» (松濤, «сосны и волны») — литературный псевдоним Фунакоси.",
+    "category": "dojo",
+    "related": [
+      "kyokushinkai"
+    ],
+    "links": [
+      "shotokan/shotokan-name",
+      "shotokan/first-dojo-shotokan"
+    ],
+    "sources": [
+      {
+        "title": "Karate-dō: My Way of Life (Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1975
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kyokushinkai",
+    "kanji": "極真会",
+    "kana": "きょくしんかい",
+    "romaji": "Kyokushinkai",
+    "ru": "Кёкусинкай",
+    "ruAlt": [
+      "Киокушинкай",
+      "Кекусинкай"
+    ],
+    "literal": "общество предельной истины",
+    "meaning": "Название стиля и организации, основанных Масутацу Оямой.",
+    "category": "dojo",
+    "related": [
+      "kyokushin",
+      "kyokushin-kaikan",
+      "shotokan"
+    ],
+    "links": [
+      "kyokushinkai/name-kyokushin"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kyokushin-kaikan",
+    "kanji": "極真会館",
+    "kana": "きょくしんかいかん",
+    "romaji": "Kyokushin Kaikan",
+    "ru": "Кёкусин кайкан",
+    "ruAlt": [
+      "Киокушин кайкан"
+    ],
+    "literal": "зал предельной истины",
+    "meaning": "Полное название организации Масутацу Оямы; сегодня так называется, в частности, IKO под руководством Сёкэя Мацуи.",
+    "category": "dojo",
+    "related": [
+      "kyokushinkai",
+      "kaikan",
+      "shinkyokushinkai"
+    ],
+    "links": [
+      "organizations/iko-matsui"
+    ],
+    "sources": [
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shinkyokushinkai",
+    "kanji": "新極真会",
+    "kana": "しんきょくしんかい",
+    "romaji": "Shinkyokushinkai",
+    "ru": "Синкёкусинкай",
+    "ruAlt": [
+      "Шинкиокушинкай"
+    ],
+    "literal": "новое общество предельной истины",
+    "meaning": "Название организации, известной в мире как World Karate Organization (WKO).",
+    "category": "dojo",
+    "related": [
+      "kyokushinkai",
+      "kyokushin-kaikan"
+    ],
+    "links": [
+      "organizations/wko-shinkyokushinkai"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

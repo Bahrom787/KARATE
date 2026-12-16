@@ -1,0 +1,340 @@
+[
+  {
+    "id": "kumite",
+    "kanji": "組手",
+    "kana": "くみて",
+    "romaji": "kumite",
+    "ru": "кумитэ",
+    "ruAlt": [
+      "кумите"
+    ],
+    "literal": "соединённые руки",
+    "meaning": "Работа с партнёром: от заранее оговорённых упражнений (якусоку-кумитэ) до свободного поединка (дзию-кумитэ) и соревновательного боя.",
+    "category": "kumite",
+    "related": [
+      "yakusoku-kumite",
+      "jiyu-kumite",
+      "kata",
+      "kihon"
+    ],
+    "links": [
+      "kumite/history"
+    ],
+    "sources": [
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yakusoku-kumite",
+    "kanji": "約束組手",
+    "kana": "やくそくくみて",
+    "romaji": "yakusoku kumite",
+    "ru": "якусоку-кумитэ",
+    "ruAlt": [
+      "якусоку кумите"
+    ],
+    "literal": "условленный (договорной) кумитэ",
+    "meaning": "Общее название упражнений, в которых атака, уровень и защита заранее оговорены: гохон-, санбон-, кихон-иппон- и дзию-иппон-кумитэ.",
+    "category": "kumite",
+    "related": [
+      "gohon-kumite",
+      "sanbon-kumite",
+      "kihon-ippon-kumite",
+      "jiyu-ippon-kumite"
+    ],
+    "sources": [
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gohon-kumite",
+    "kanji": "五本組手",
+    "kana": "ごほんくみて",
+    "romaji": "gohon kumite",
+    "ru": "гохон-кумитэ",
+    "ruAlt": [
+      "гохон кумите"
+    ],
+    "literal": "кумитэ в пять ударов (попыток)",
+    "meaning": "Упражнение, в котором атакующий проводит пять одинаковых атак с шагом вперёд, а защищающийся отступает и блокирует; после пятой защиты — контратака.",
+    "category": "kumite",
+    "related": [
+      "sanbon-kumite",
+      "yakusoku-kumite",
+      "hon"
+    ],
+    "links": [
+      "kumite/gohon-kumite"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sanbon-kumite",
+    "kanji": "三本組手",
+    "kana": "さんぼんくみて",
+    "romaji": "sanbon kumite",
+    "ru": "санбон-кумитэ",
+    "ruAlt": [
+      "санбон кумите"
+    ],
+    "literal": "кумитэ в три удара (попытки)",
+    "meaning": "Как гохон-кумитэ, но с тремя атаками; часто атаки идут на разные уровни.",
+    "category": "kumite",
+    "related": [
+      "gohon-kumite",
+      "kihon-ippon-kumite"
+    ],
+    "links": [
+      "kumite/sanbon-kumite"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kihon-ippon-kumite",
+    "kanji": "基本一本組手",
+    "kana": "きほんいっぽんくみて",
+    "romaji": "kihon ippon kumite",
+    "ru": "кихон иппон-кумитэ",
+    "ruAlt": [
+      "кихон иппон кумите"
+    ],
+    "literal": "базовый кумитэ в одну атаку",
+    "meaning": "Упражнение с одной заранее объявленной атакой и защитой с контратакой; учит дистанции и точности.",
+    "category": "kumite",
+    "related": [
+      "jiyu-ippon-kumite",
+      "sanbon-kumite"
+    ],
+    "links": [
+      "kumite/kihon-ippon-kumite"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jiyu-ippon-kumite",
+    "kanji": "自由一本組手",
+    "kana": "じゆういっぽんくみて",
+    "romaji": "jiyū ippon kumite",
+    "ru": "дзию иппон-кумитэ",
+    "ruAlt": [
+      "джию иппон кумите"
+    ],
+    "literal": "свободный кумитэ в одну атаку",
+    "meaning": "Партнёры свободно перемещаются в боевой стойке; атакующий объявляет уровень и технику одной атаки, защищающийся отвечает защитой и контратакой.",
+    "category": "kumite",
+    "related": [
+      "kihon-ippon-kumite",
+      "jiyu-kumite",
+      "kaeshi-ippon-kumite"
+    ],
+    "links": [
+      "kumite/jiyu-ippon-kumite"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kaeshi-ippon-kumite",
+    "kanji": "返し一本組手",
+    "kana": "かえしいっぽんくみて",
+    "romaji": "kaeshi ippon kumite",
+    "ru": "каэси иппон-кумитэ",
+    "ruAlt": [
+      "каеши иппон кумите"
+    ],
+    "literal": "кумитэ в одну атаку с ответом",
+    "meaning": "Вариант иппон-кумитэ, в котором защищающийся после контратаки сам переходит в атаку, а партнёр защищается.",
+    "category": "kumite",
+    "related": [
+      "jiyu-ippon-kumite",
+      "kaeshi-waza"
+    ],
+    "sources": [
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jiyu-kumite",
+    "kanji": "自由組手",
+    "kana": "じゆうくみて",
+    "romaji": "jiyū kumite",
+    "ru": "дзию-кумитэ",
+    "ruAlt": [
+      "джию кумите"
+    ],
+    "literal": "свободный кумитэ",
+    "meaning": "Свободный поединок без предварительной договорённости о технике; основа спортивного кумитэ.",
+    "category": "kumite",
+    "related": [
+      "jiyu-ippon-kumite",
+      "shiai"
+    ],
+    "links": [
+      "kumite/jiyu-kumite"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hyakunin-kumite",
+    "kanji": "百人組手",
+    "kana": "ひゃくにんくみて",
+    "romaji": "hyakunin kumite",
+    "ru": "хякунин-кумитэ",
+    "ruAlt": [
+      "хякунин кумите",
+      "100 боёв"
+    ],
+    "literal": "кумитэ со ста противниками",
+    "meaning": "Испытание Kyokushin: последовательные поединки со ста соперниками подряд. Считается одной из визитных карточек стиля.",
+    "category": "kumite",
+    "related": [
+      "kumite",
+      "hyaku"
+    ],
+    "links": [
+      "kyokushinkai/hundred-man-kumite"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jissen",
+    "kanji": "実戦",
+    "kana": "じっせん",
+    "romaji": "jissen",
+    "ru": "дзиссэн",
+    "ruAlt": [
+      "джиссен"
+    ],
+    "literal": "реальный бой",
+    "meaning": "Реальный, а не условный поединок. В Kyokushin выражение «дзиссэн каратэ» (каратэ реального боя) подчёркивает полноконтактный характер стиля.",
+    "category": "kumite",
+    "related": [
+      "chokusetsu-dageki",
+      "jiyu-kumite"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

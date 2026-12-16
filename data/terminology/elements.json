@@ -1,0 +1,1279 @@
+[
+  {
+    "id": "waza",
+    "kanji": "技",
+    "kana": "わざ",
+    "romaji": "waza",
+    "ru": "вадза",
+    "ruAlt": [
+      "ваза"
+    ],
+    "literal": "техника, приём",
+    "meaning": "Техника, приём. Входит в слова вадза-ари, укэ-вадза, нагэ-вадза.",
+    "category": "elements",
+    "related": [
+      "waza-ari",
+      "nage-waza",
+      "renzoku-waza"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kamae",
+    "kanji": "構え",
+    "kana": "かまえ",
+    "romaji": "kamae",
+    "ru": "камаэ",
+    "ruAlt": [
+      "камае"
+    ],
+    "literal": "изготовка",
+    "meaning": "Изготовка, боевая позиция — сочетание стойки, положения рук и настроя. В правилах JKA для ката — критерий правильной стойки и осанки.",
+    "category": "elements",
+    "related": [
+      "kamaete",
+      "tachi"
+    ],
+    "links": [
+      "kihon/kamae"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kiai",
+    "kanji": "気合",
+    "kana": "きあい",
+    "romaji": "kiai",
+    "ru": "киай",
+    "literal": "соединение (собирание) духа",
+    "meaning": "Резкий выкрик, концентрирующий дух и силу в момент техники. Правила JKA (2015) требуют киай при атаке и контратаке.",
+    "category": "elements",
+    "related": [
+      "ki",
+      "kime",
+      "kakegoe"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kime",
+    "kanji": "極め",
+    "kana": "きめ",
+    "romaji": "kime",
+    "ru": "кимэ",
+    "ruAlt": [
+      "киме"
+    ],
+    "literal": "решение, завершённость",
+    "meaning": "Мгновенная концентрация силы в момент завершения техники. В правилах WKF — один из критериев оценки ката и бункай.",
+    "category": "elements",
+    "related": [
+      "kiai",
+      "chikara-no-shuchu",
+      "zanshin"
+    ],
+    "links": [
+      "philosophy/kime"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "maai",
+    "kanji": "間合い",
+    "kana": "まあい",
+    "romaji": "ma-ai",
+    "ru": "маай",
+    "ruAlt": [
+      "ма-ай",
+      "маай"
+    ],
+    "literal": "промежуток, дистанция",
+    "meaning": "Дистанция и выбор момента между противниками. В правилах WKF — критерий оценки бункай; в JKA — повод для замечания «маай» о недостаточной дистанции.",
+    "category": "elements",
+    "related": [
+      "deai",
+      "sen-no-sen"
+    ],
+    "links": [
+      "philosophy/maai",
+      "bunkai/distance-balance-control"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org: 間合い",
+        "url": "https://jisho.org/search/間合い"
+      },
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hikite",
+    "kanji": "引き手",
+    "kana": "ひきて",
+    "romaji": "hikite",
+    "ru": "хикитэ",
+    "ruAlt": [
+      "хиките"
+    ],
+    "literal": "тянущая рука",
+    "meaning": "Рука, которая во время удара или защиты другой рукой оттягивается к поясу; увеличивает силу техники.",
+    "category": "elements",
+    "related": [
+      "tsuki",
+      "koshi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "chakugan",
+    "kanji": "着眼",
+    "kana": "ちゃくがん",
+    "romaji": "chakugan",
+    "ru": "тякуган",
+    "ruAlt": [
+      "чакуган"
+    ],
+    "literal": "направление взгляда",
+    "meaning": "Правильная направленность взгляда; в правилах JKA — критерий оценки ката.",
+    "category": "elements",
+    "related": [
+      "metsuke",
+      "zanshin"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "metsuke",
+    "kanji": "目付",
+    "kana": "めつけ",
+    "romaji": "metsuke",
+    "ru": "мэцукэ",
+    "ruAlt": [
+      "мецуке"
+    ],
+    "literal": "установка взгляда",
+    "meaning": "Способ смотреть на противника — охватывая взглядом всю фигуру, а не одну точку.",
+    "category": "elements",
+    "related": [
+      "chakugan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kihaku",
+    "kanji": "気魄",
+    "kana": "きはく",
+    "romaji": "kihaku",
+    "ru": "кихаку",
+    "literal": "сила духа",
+    "meaning": "Сила духа, напор, ощущаемый в выполнении ката или поединке.",
+    "category": "elements",
+    "related": [
+      "ki",
+      "kiai"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "chikara-no-shuchu",
+    "kanji": "力の集中",
+    "kana": "ちからのしゅうちゅう",
+    "romaji": "chikara no shūchū",
+    "ru": "тикара-но сютю",
+    "ruAlt": [
+      "чикара но шучу"
+    ],
+    "literal": "концентрация силы",
+    "meaning": "Концентрация силы в момент техники — одно из понятий, на которых построены учебные материалы JKA.",
+    "category": "elements",
+    "related": [
+      "kime"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "embusen",
+    "kanji": "演武線",
+    "kana": "えんぶせん",
+    "romaji": "enbusen (embusen)",
+    "ru": "эмбусэн",
+    "ruAlt": [
+      "эмбусен",
+      "энбусэн"
+    ],
+    "literal": "линия демонстрации",
+    "meaning": "Линия перемещений, по которой выполняется ката. В правилах JKA допускается отклонение на шаг при возврате в исходную точку.",
+    "category": "elements",
+    "related": [
+      "kata"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "bunkai",
+    "kanji": "分解",
+    "kana": "ぶんかい",
+    "romaji": "bunkai",
+    "ru": "бункай",
+    "literal": "разбор, разложение",
+    "meaning": "Разбор и демонстрация применения движений ката. В правилах WKF командное ката в медальных встречах сопровождается показом бункай.",
+    "category": "elements",
+    "related": [
+      "oyo",
+      "kaisetsu",
+      "kata"
+    ],
+    "links": [
+      "bunkai/term",
+      "bunkai/bunkai-oyo-kaisetsu"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "oyo",
+    "kanji": "応用",
+    "kana": "おうよう",
+    "romaji": "ōyō",
+    "ru": "оё",
+    "literal": "применение",
+    "meaning": "Прикладное, вариативное использование техник ката за пределами их буквального разбора.",
+    "category": "elements",
+    "related": [
+      "bunkai",
+      "kaisetsu"
+    ],
+    "links": [
+      "bunkai/bunkai-oyo-kaisetsu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kaisetsu",
+    "kanji": "解説",
+    "kana": "かいせつ",
+    "romaji": "kaisetsu",
+    "ru": "кайсэцу",
+    "ruAlt": [
+      "кайсецу"
+    ],
+    "literal": "разъяснение, комментарий",
+    "meaning": "Теоретическое объяснение смысла движений ката.",
+    "category": "elements",
+    "related": [
+      "bunkai",
+      "oyo"
+    ],
+    "links": [
+      "bunkai/bunkai-oyo-kaisetsu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tai-sabaki",
+    "kanji": "体捌き",
+    "kana": "たいさばき",
+    "romaji": "tai sabaki",
+    "ru": "тай-сабаки",
+    "literal": "управление телом",
+    "meaning": "Уход с линии атаки перемещением и поворотом корпуса.",
+    "category": "elements",
+    "related": [
+      "ashi-sabaki",
+      "unsoku"
+    ],
+    "links": [
+      "kihon/tai-sabaki"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ashi-sabaki",
+    "kanji": "足捌き",
+    "kana": "あしさばき",
+    "romaji": "ashi sabaki",
+    "ru": "аси-сабаки",
+    "ruAlt": [
+      "аши сабаки"
+    ],
+    "literal": "работа ног",
+    "meaning": "Техника перемещений ногами.",
+    "category": "elements",
+    "related": [
+      "tai-sabaki",
+      "unsoku"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "unsoku",
+    "kanji": "運足",
+    "kana": "うんそく",
+    "romaji": "unsoku",
+    "ru": "унсоку",
+    "literal": "передвижение ног",
+    "meaning": "Способы передвижения в стойках и в поединке.",
+    "category": "elements",
+    "related": [
+      "suri-ashi",
+      "yori-ashi",
+      "tsugi-ashi",
+      "ayumi-ashi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "suri-ashi",
+    "kanji": "摺り足",
+    "kana": "すりあし",
+    "romaji": "suri-ashi",
+    "ru": "сури-аси",
+    "ruAlt": [
+      "сури аши"
+    ],
+    "literal": "скользящий шаг",
+    "meaning": "Перемещение, при котором стопа скользит по полу, не отрываясь от него.",
+    "category": "elements",
+    "related": [
+      "unsoku"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yori-ashi",
+    "kanji": "寄り足",
+    "kana": "よりあし",
+    "romaji": "yori-ashi",
+    "ru": "ёри-аси",
+    "ruAlt": [
+      "йори аши"
+    ],
+    "literal": "подшаг",
+    "meaning": "Скользящее перемещение, при котором сначала движется ближняя к направлению нога, затем подтягивается вторая. Упомянуто в учебных материалах JKA.",
+    "category": "elements",
+    "related": [
+      "tsugi-ashi",
+      "unsoku"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tsugi-ashi",
+    "kanji": "継ぎ足",
+    "kana": "つぎあし",
+    "romaji": "tsugi-ashi",
+    "ru": "цуги-аси",
+    "ruAlt": [
+      "цуги аши"
+    ],
+    "literal": "приставной шаг",
+    "meaning": "Перемещение, при котором задняя нога подтягивается к передней перед её выносом вперёд. Упомянуто в учебных материалах JKA.",
+    "category": "elements",
+    "related": [
+      "yori-ashi",
+      "unsoku"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "okuri-ashi",
+    "kanji": "送り足",
+    "kana": "おくりあし",
+    "romaji": "okuri-ashi",
+    "ru": "окури-аси",
+    "ruAlt": [
+      "окури аши"
+    ],
+    "literal": "посылающий шаг",
+    "meaning": "Перемещение, при котором ведущая нога шагает, а вторая следует за ней.",
+    "category": "elements",
+    "related": [
+      "yori-ashi",
+      "tsugi-ashi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ayumi-ashi",
+    "kanji": "歩み足",
+    "kana": "あゆみあし",
+    "romaji": "ayumi-ashi",
+    "ru": "аюми-аси",
+    "ruAlt": [
+      "аюми аши"
+    ],
+    "literal": "обычный шаг",
+    "meaning": "Шаг с переменой ног, как при ходьбе.",
+    "category": "elements",
+    "related": [
+      "unsoku"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "fumidashi",
+    "kanji": "踏み出し",
+    "kana": "ふみだし",
+    "romaji": "fumidashi",
+    "ru": "фумидаси",
+    "ruAlt": [
+      "фумидаши"
+    ],
+    "literal": "выход шагом",
+    "meaning": "Выход вперёд шагом при атаке; упомянут в учебных материалах JKA.",
+    "category": "elements",
+    "related": [
+      "fumikomi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kokyu",
+    "kanji": "呼吸",
+    "kana": "こきゅう",
+    "romaji": "kokyū",
+    "ru": "кокю",
+    "literal": "дыхание",
+    "meaning": "Дыхание и его согласование с техникой.",
+    "category": "elements",
+    "related": [
+      "ibuki",
+      "tanden"
+    ],
+    "links": [
+      "kihon/kokyu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ibuki",
+    "kanji": "息吹",
+    "kana": "いぶき",
+    "romaji": "ibuki",
+    "ru": "ибуки",
+    "literal": "дыхание, вздох",
+    "meaning": "Силовое шумное дыхание с напряжением мышц, характерное для Kyokushin (ката Сантин и Тэнсё). В обычном японском — «дыхание», поэтически «веяние».",
+    "category": "elements",
+    "related": [
+      "kokyu",
+      "sanchin",
+      "tensho"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org: 息吹",
+        "url": "https://jisho.org/search/息吹"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tanden",
+    "kanji": "丹田",
+    "kana": "たんでん",
+    "romaji": "tanden",
+    "ru": "тандэн",
+    "ruAlt": [
+      "танден"
+    ],
+    "literal": "«киноварное поле»",
+    "meaning": "Точка ниже пупка, считающаяся центром тела и дыхания.",
+    "category": "elements",
+    "related": [
+      "hara",
+      "koshi",
+      "kokyu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "seichusen",
+    "kanji": "正中線",
+    "kana": "せいちゅうせん",
+    "romaji": "seichūsen",
+    "ru": "сэйтюсэн",
+    "ruAlt": [
+      "сейчусен"
+    ],
+    "literal": "срединная линия",
+    "meaning": "Вертикальная центральная линия тела, которую защищают и по которой атакуют.",
+    "category": "elements",
+    "related": [
+      "chudan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sen",
+    "kanji": "先",
+    "kana": "せん",
+    "romaji": "sen",
+    "ru": "сэн",
+    "ruAlt": [
+      "сен"
+    ],
+    "literal": "опережение, инициатива",
+    "meaning": "Инициатива во времени; основа понятий сэн-но сэн, го-но сэн и др.",
+    "category": "elements",
+    "related": [
+      "sen-no-sen",
+      "go-no-sen",
+      "sen-sen-no-sen"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sen-no-sen",
+    "kanji": "先の先",
+    "kana": "せんのせん",
+    "romaji": "sen no sen",
+    "ru": "сэн-но сэн",
+    "ruAlt": [
+      "сен но сен"
+    ],
+    "literal": "опережение опережения",
+    "meaning": "Атака в момент, когда противник начинает свою атаку.",
+    "category": "elements",
+    "related": [
+      "sen",
+      "go-no-sen",
+      "deai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "go-no-sen",
+    "kanji": "後の先",
+    "kana": "ごのせん",
+    "romaji": "go no sen",
+    "ru": "го-но сэн",
+    "ruAlt": [
+      "го но сен"
+    ],
+    "literal": "опережение после",
+    "meaning": "Контратака после защиты от атаки противника.",
+    "category": "elements",
+    "related": [
+      "sen",
+      "sen-no-sen"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sen-sen-no-sen",
+    "kanji": "先々の先",
+    "kana": "せんせんのせん",
+    "romaji": "sen sen no sen",
+    "ru": "сэн-сэн-но сэн",
+    "ruAlt": [
+      "сен сен но сен"
+    ],
+    "literal": "опережение до опережения",
+    "meaning": "Атака на намерение противника — до того, как его атака началась.",
+    "category": "elements",
+    "related": [
+      "sen-no-sen"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "deai",
+    "kanji": "出会い",
+    "kana": "であい",
+    "romaji": "deai",
+    "ru": "дэай",
+    "ruAlt": [
+      "деай"
+    ],
+    "literal": "встреча",
+    "meaning": "Встречная атака в момент начала движения противника.",
+    "category": "elements",
+    "related": [
+      "sen-no-sen",
+      "maai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "renzoku-waza",
+    "kanji": "連続技",
+    "kana": "れんぞくわざ",
+    "romaji": "renzoku waza",
+    "ru": "рэндзоку вадза",
+    "ruAlt": [
+      "рензоку ваза"
+    ],
+    "literal": "непрерывные техники",
+    "meaning": "Серия техник, выполняемых одна за другой; в правилах JKA — оценка результативных последовательных техник.",
+    "category": "elements",
+    "related": [
+      "waza",
+      "kaeshi-waza"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kaeshi-waza",
+    "kanji": "返し技",
+    "kana": "かえしわざ",
+    "romaji": "kaeshi waza",
+    "ru": "каэси вадза",
+    "ruAlt": [
+      "каеши ваза"
+    ],
+    "literal": "ответная техника",
+    "meaning": "Ответная техника после защиты или атаки противника.",
+    "category": "elements",
+    "related": [
+      "go-no-sen",
+      "kaeshi-ippon-kumite"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nage-waza",
+    "kanji": "投げ技",
+    "kana": "なげわざ",
+    "romaji": "nage waza",
+    "ru": "нагэ вадза",
+    "ruAlt": [
+      "наге ваза"
+    ],
+    "literal": "бросковая техника",
+    "meaning": "Броски. В кумитэ WKF опасные броски наказываются; в бункай правила WKF запрещают, например, «ножницы» на шею (дзёдан кани-басами).",
+    "category": "elements",
+    "related": [
+      "ashi-barai",
+      "waza"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jodan",
+    "kanji": "上段",
+    "kana": "じょうだん",
+    "romaji": "jōdan",
+    "ru": "дзёдан",
+    "ruAlt": [
+      "джодан"
+    ],
+    "literal": "верхний уровень",
+    "meaning": "Верхний уровень — голова и шея.",
+    "category": "elements",
+    "related": [
+      "chudan",
+      "gedan",
+      "jodan-uke"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "chudan",
+    "kanji": "中段",
+    "kana": "ちゅうだん",
+    "romaji": "chūdan",
+    "ru": "тюдан",
+    "ruAlt": [
+      "чудан"
+    ],
+    "literal": "средний уровень",
+    "meaning": "Средний уровень — корпус.",
+    "category": "elements",
+    "related": [
+      "jodan",
+      "gedan"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gedan",
+    "kanji": "下段",
+    "kana": "げだん",
+    "romaji": "gedan",
+    "ru": "гэдан",
+    "ruAlt": [
+      "гедан"
+    ],
+    "literal": "нижний уровень",
+    "meaning": "Нижний уровень — ниже пояса.",
+    "category": "elements",
+    "related": [
+      "chudan",
+      "gedan-barai",
+      "gedan-mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hidari",
+    "kanji": "左",
+    "kana": "ひだり",
+    "romaji": "hidari",
+    "ru": "хидари",
+    "literal": "левый",
+    "meaning": "Левая сторона (хидари-гамаэ — левосторонняя изготовка).",
+    "category": "elements",
+    "related": [
+      "migi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "migi",
+    "kanji": "右",
+    "kana": "みぎ",
+    "romaji": "migi",
+    "ru": "миги",
+    "literal": "правый",
+    "meaning": "Правая сторона.",
+    "category": "elements",
+    "related": [
+      "hidari"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mae",
+    "kanji": "前",
+    "kana": "まえ",
+    "romaji": "mae",
+    "ru": "маэ",
+    "ruAlt": [
+      "мае"
+    ],
+    "literal": "перед, вперёд",
+    "meaning": "Вперёд, передний (маэ-гэри).",
+    "category": "elements",
+    "related": [
+      "ushiro",
+      "yoko",
+      "mae-geri"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ushiro",
+    "kanji": "後ろ",
+    "kana": "うしろ",
+    "romaji": "ushiro",
+    "ru": "усиро",
+    "ruAlt": [
+      "уширо"
+    ],
+    "literal": "назад, сзади",
+    "meaning": "Назад, задний (усиро-гэри).",
+    "category": "elements",
+    "related": [
+      "mae",
+      "ushiro-geri"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yoko",
+    "kanji": "横",
+    "kana": "よこ",
+    "romaji": "yoko",
+    "ru": "ёко",
+    "ruAlt": [
+      "йоко"
+    ],
+    "literal": "бок, в сторону",
+    "meaning": "В сторону, боковой (ёко-гэри).",
+    "category": "elements",
+    "related": [
+      "mae",
+      "yoko-geri-keage"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gyaku",
+    "kanji": "逆",
+    "kana": "ぎゃく",
+    "romaji": "gyaku",
+    "ru": "гяку",
+    "ruAlt": [
+      "гьяку"
+    ],
+    "literal": "обратный, противоположный",
+    "meaning": "Обратный, разноимённый (гяку-дзуки).",
+    "category": "elements",
+    "related": [
+      "gyaku-zuki"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "omote",
+    "kanji": "表",
+    "kana": "おもて",
+    "romaji": "omote",
+    "ru": "омотэ",
+    "ruAlt": [
+      "омоте"
+    ],
+    "literal": "лицевая сторона",
+    "meaning": "Лицевая, основная сторона; в Тэн-но ката — часть, выполняемая в одиночку.",
+    "category": "elements",
+    "related": [
+      "ura",
+      "ten-no-kata"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ura",
+    "kanji": "裏",
+    "kana": "うら",
+    "romaji": "ura",
+    "ru": "ура",
+    "literal": "изнанка, обратная сторона",
+    "meaning": "Обратная сторона (уракэн, ура-дзуки). В Kyokushin «ура» называют «изнаночные» варианты ката, в которых повороты выполняются иначе, чем в основной форме (например, Тайкёку соно ити ура).",
+    "category": "elements",
+    "related": [
+      "omote",
+      "uraken",
+      "ura-zuki"
+    ],
+    "links": [
+      "kata/ura-kata"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "keage",
+    "kanji": "蹴上げ",
+    "kana": "けあげ",
+    "romaji": "keage",
+    "ru": "кэагэ",
+    "ruAlt": [
+      "кеаге"
+    ],
+    "literal": "удар вверх, хлёст",
+    "meaning": "Хлёсткий вариант удара ногой с быстрым возвратом.",
+    "category": "elements",
+    "related": [
+      "kekomi",
+      "yoko-geri-keage",
+      "mae-keage"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kekomi",
+    "kanji": "蹴込み",
+    "kana": "けこみ",
+    "romaji": "kekomi",
+    "ru": "кэкоми",
+    "ruAlt": [
+      "кекоми"
+    ],
+    "literal": "проникающий удар",
+    "meaning": "Толкающий, проникающий вариант удара ногой с полным выпрямлением.",
+    "category": "elements",
+    "related": [
+      "keage",
+      "yoko-geri-kekomi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kakegoe",
+    "kanji": "掛け声",
+    "kana": "かけごえ",
+    "romaji": "kakegoe",
+    "ru": "какэгоэ",
+    "ruAlt": [
+      "какегое"
+    ],
+    "literal": "выкрик",
+    "meaning": "Выкрик, в том числе счёт вслух во время тренировки.",
+    "category": "elements",
+    "related": [
+      "kiai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

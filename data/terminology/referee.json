@@ -1,0 +1,1673 @@
+[
+  {
+    "id": "hajime",
+    "kanji": "始め",
+    "kana": "はじめ",
+    "romaji": "hajime",
+    "ru": "хадзимэ",
+    "ruAlt": [
+      "хаджиме",
+      "хадзиме"
+    ],
+    "literal": "начинайте",
+    "meaning": "Команда начала. В WKF поединок начинается командой «сёбу хадзимэ», в JKA — «сёбу иппон хадзимэ»; в Kyokushin (IKO, WKO) — «хадзимэ» после команды «камаэтэ». С этой команды пускается время.",
+    "category": "referee",
+    "context": "Также команда начала упражнения или ката в додзё.",
+    "related": [
+      "shobu-hajime",
+      "yame",
+      "kamaete",
+      "tsuzukete-hajime"
+    ],
+    "links": [
+      "kumite/judging"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yame",
+    "kanji": "止め",
+    "kana": "やめ",
+    "romaji": "yame",
+    "ru": "ямэ",
+    "ruAlt": [
+      "яме"
+    ],
+    "literal": "остановитесь",
+    "meaning": "Команда остановки поединка (время останавливается) — общая для WKF, JKA и Kyokushin. В Kyokushin ею также останавливают бой для оценки вадза-ари, иппона, нарушения или выхода за площадку.",
+    "category": "referee",
+    "context": "В додзё — команда прекратить упражнение. Обычно записывается каной やめ.",
+    "related": [
+      "hajime",
+      "moto-no-ichi",
+      "zokko"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shobu-hajime",
+    "kanji": "勝負始め",
+    "kana": "しょうぶはじめ",
+    "romaji": "shōbu hajime",
+    "ru": "сёбу хадзимэ",
+    "ruAlt": [
+      "шобу хаджиме"
+    ],
+    "literal": "поединок — начинайте",
+    "meaning": "Команда рефери WKF к началу поединка. В JKA «сёбу хадзимэ» объявляет поединок до первого очка во втором дополнительном матче (сакидори).",
+    "category": "referee",
+    "related": [
+      "hajime",
+      "shobu-ippon",
+      "sakidori"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shobu-ippon",
+    "kanji": "勝負一本",
+    "kana": "しょうぶいっぽん",
+    "romaji": "shōbu ippon",
+    "ru": "сёбу иппон",
+    "ruAlt": [
+      "шобу иппон"
+    ],
+    "literal": "поединок на одно очко",
+    "meaning": "В правилах JKA — поединок до одного полного очка (иппон) или двух вадза-ари; объявляется командой «сёбу иппон хадзимэ».",
+    "category": "referee",
+    "related": [
+      "shobu-sanbon",
+      "ippon",
+      "waza-ari"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shobu-sanbon",
+    "kanji": "勝負三本",
+    "kana": "しょうぶさんぼん",
+    "romaji": "shōbu sanbon",
+    "ru": "сёбу санбон",
+    "ruAlt": [
+      "шобу санбон"
+    ],
+    "literal": "поединок на три очка",
+    "meaning": "В правилах JKA — поединок, в котором побеждает первый, набравший два полных очка.",
+    "category": "referee",
+    "related": [
+      "shobu-ippon"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ato-shibaraku",
+    "kanji": "後しばらく",
+    "kana": "あとしばらく",
+    "romaji": "ato shibaraku",
+    "ru": "ато сибараку",
+    "ruAlt": [
+      "ато шибараку",
+      "атошибараку"
+    ],
+    "literal": "ещё немного",
+    "meaning": "Сигнал хронометриста о скором окончании поединка: по правилам кумитэ WKF 2024 — примерно за 15 секунд до конца, по правилам JKA (2015) — за 30 секунд.",
+    "category": "referee",
+    "related": [
+      "yame"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "moto-no-ichi",
+    "kanji": "元の位置",
+    "kana": "もとのいち",
+    "romaji": "moto no ichi",
+    "ru": "мото-но ити",
+    "ruAlt": [
+      "мото но ичи"
+    ],
+    "literal": "исходная позиция",
+    "meaning": "Команда WKF и JKA: участникам (и рефери) вернуться на стартовые линии. В правилах WKO (Shinkyokushinkai) эта команда не используется.",
+    "category": "referee",
+    "related": [
+      "tsuzukete-hajime",
+      "yame"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tsuzukete",
+    "kanji": "続けて",
+    "kana": "つづけて",
+    "romaji": "tsuzukete",
+    "ru": "цудзукэтэ",
+    "ruAlt": [
+      "цузукете"
+    ],
+    "literal": "продолжайте",
+    "meaning": "Команда WKF: продолжать бой после «вакарэтэ» или для побуждения к активности.",
+    "category": "referee",
+    "related": [
+      "wakarete",
+      "tsuzukete-hajime",
+      "zokko"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tsuzukete-hajime",
+    "kanji": "続けて始め",
+    "kana": "つづけてはじめ",
+    "romaji": "tsuzukete hajime",
+    "ru": "цудзукэтэ хадзимэ",
+    "ruAlt": [
+      "цузукете хаджиме"
+    ],
+    "literal": "продолжайте — начинайте",
+    "meaning": "Команда возобновления поединка после остановки (WKF, JKA).",
+    "category": "referee",
+    "related": [
+      "tsuzukete",
+      "hajime",
+      "zokko"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "wakarete",
+    "kanji": "別れて",
+    "kana": "わかれて",
+    "romaji": "wakarete",
+    "ru": "вакарэтэ",
+    "ruAlt": [
+      "вакарете"
+    ],
+    "literal": "разойдитесь",
+    "meaning": "Команда WKF разойтись из клинча без остановки времени; бой продолжается по команде «цудзукэтэ».",
+    "category": "referee",
+    "related": [
+      "tsuzukete"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "zokko",
+    "kanji": "続行",
+    "kana": "ぞっこう",
+    "romaji": "zokkō",
+    "ru": "дзокко",
+    "ruAlt": [
+      "зокко",
+      "дзоккоу"
+    ],
+    "literal": "продолжение",
+    "meaning": "Команда Kyokushin (WKO) продолжить поединок после остановки — например, после выхода за площадку или разведения захвата. Аналог «цудзукэтэ хадзимэ» в правилах WKF.",
+    "category": "referee",
+    "related": [
+      "tsuzukete-hajime",
+      "yame",
+      "jogai"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Karate Dream Festival 2026 International Championship — Kumite Competition Rules",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "year": 2026,
+        "url": "https://www.wko.or.jp/wp-content/uploads/2026/07/KDF2026_Kumite_Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shushin",
+    "kanji": "主審",
+    "kana": "しゅしん",
+    "romaji": "shushin",
+    "ru": "сюсин",
+    "ruAlt": [
+      "шушин"
+    ],
+    "literal": "главный судья",
+    "meaning": "Рефери, ведущий поединок на площадке. В WKF — Shushin; в Kyokushin (WKO) слово звучит в команде «сюсин ни рэй» — поклон рефери.",
+    "category": "referee",
+    "related": [
+      "fukushin",
+      "kansa",
+      "shushin-ni-rei"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "fukushin",
+    "kanji": "副審",
+    "kana": "ふくしん",
+    "romaji": "fukushin",
+    "ru": "фукусин",
+    "ruAlt": [
+      "фукушин"
+    ],
+    "literal": "боковой судья",
+    "meaning": "Боковые судьи (в WKF — Fukushin), которые сигнализируют флагами. В Kyokushin с флагами работают угловые судьи.",
+    "category": "referee",
+    "related": [
+      "shushin",
+      "fukushin-shugo"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "fukushin-shugo",
+    "kanji": "副審集合",
+    "kana": "ふくしんしゅうごう",
+    "romaji": "fukushin shūgō",
+    "ru": "фукусин сюго",
+    "ruAlt": [
+      "фукушин шуго"
+    ],
+    "literal": "судьи — сбор",
+    "meaning": "Команда рефери WKF собрать боковых судей для совещания.",
+    "category": "referee",
+    "related": [
+      "shugo",
+      "fukushin"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shugo",
+    "kanji": "集合",
+    "kana": "しゅうごう",
+    "romaji": "shūgō",
+    "ru": "сюго",
+    "ruAlt": [
+      "шуго"
+    ],
+    "literal": "сбор",
+    "meaning": "Краткое совещание рефери с судьями перед решением (WKF); в JKA — вызов судей для совещания.",
+    "category": "referee",
+    "context": "В романизации федераций обычно пишется без обозначения долгих гласных: Shugo.",
+    "related": [
+      "fukushin-shugo",
+      "hantei"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kansa",
+    "kanji": "監査",
+    "kana": "かんさ",
+    "romaji": "kansa",
+    "ru": "канса",
+    "literal": "надзор, контроль",
+    "meaning": "Супервайзер поединка в WKF, который свистком сигнализирует о несоблюдении правил.",
+    "category": "referee",
+    "related": [
+      "shushin",
+      "fukushin"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hantei",
+    "kanji": "判定",
+    "kana": "はんてい",
+    "romaji": "hantei",
+    "ru": "хантэй",
+    "ruAlt": [
+      "хантей"
+    ],
+    "literal": "решение, суждение",
+    "meaning": "Решение судей флагами, когда поединок не определил победителя очками. В WKF — голосование судейской бригады при ничьей без сэнсю; в Kyokushin (IKO, WKO) — основной способ определить победителя без иппона, нужно большинство голосов.",
+    "category": "referee",
+    "related": [
+      "hantei-o-torimasu",
+      "hikiwake",
+      "encho-sen",
+      "hantei-gachi"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hantei-o-torimasu",
+    "kanji": "判定を取ります",
+    "kana": "はんていをとります",
+    "romaji": "hantei o torimasu",
+    "ru": "хантэй о торимасу",
+    "ruAlt": [
+      "хантей о торимасу"
+    ],
+    "literal": "беру решение",
+    "meaning": "Команда главного судьи в Kyokushin (WKO) к угловым судьям показать решение флагами.",
+    "category": "referee",
+    "context": "Не путать с «торимасэн» (取りません) в WKF/JKA — отрицательной формой того же глагола: «не засчитываю».",
+    "related": [
+      "hantei",
+      "torimasen"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hantei-gachi",
+    "kanji": "判定勝ち",
+    "kana": "はんていがち",
+    "romaji": "hantei-gachi",
+    "ru": "хантэй-гати",
+    "ruAlt": [
+      "хантей гачи"
+    ],
+    "literal": "победа решением",
+    "meaning": "Победа по решению судей (Kyokushin, WKO).",
+    "category": "referee",
+    "related": [
+      "hantei",
+      "ippon-gachi"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hikiwake",
+    "kanji": "引き分け",
+    "kana": "ひきわけ",
+    "romaji": "hikiwake",
+    "ru": "хикивакэ",
+    "ruAlt": [
+      "хикиваке"
+    ],
+    "literal": "ничья",
+    "meaning": "Ничья. В Kyokushin после ничьей назначается продление (энтё-сэн); в JKA — дополнительный матч (сай-сиай).",
+    "category": "referee",
+    "related": [
+      "hantei",
+      "encho-sen",
+      "sai-shiai"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "encho-sen",
+    "kanji": "延長戦",
+    "kana": "えんちょうせん",
+    "romaji": "enchō-sen",
+    "ru": "энтё-сэн",
+    "ruAlt": [
+      "энчосен",
+      "энтёсэн"
+    ],
+    "literal": "продлённый бой",
+    "meaning": "Дополнительное время после ничьей. В IKO (правила 2021) — до двух продлений, после которых победителя может определить тамэсивари или вес; в WKO — продление и финальное продление, после которого ничья не допускается. В действующих правилах кумитэ WKF (2024) продление не предусмотрено — ничья решается по сэнсю или хантэй.",
+    "category": "referee",
+    "related": [
+      "hikiwake",
+      "hantei",
+      "tameshiwari",
+      "sai-shiai"
+    ],
+    "sources": [
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sai-shiai",
+    "kanji": "再試合",
+    "kana": "さいしあい",
+    "romaji": "sai-shiai",
+    "ru": "сай-сиай",
+    "ruAlt": [
+      "сай шиай"
+    ],
+    "literal": "повторный поединок",
+    "meaning": "В правилах JKA — дополнительный матч после ничьей; при повторной ничьей — «сай-сай-сиай».",
+    "category": "referee",
+    "related": [
+      "hikiwake",
+      "sakidori",
+      "encho-sen"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sakidori",
+    "kanji": "先取り",
+    "kana": "さきどり",
+    "romaji": "sakidori",
+    "ru": "сакидори",
+    "literal": "взять первым",
+    "meaning": "В правилах JKA — объявление поединка до первого очка («внезапная смерть») во втором дополнительном матче.",
+    "category": "referee",
+    "context": "Те же иероглифы 先取 в чтении «сэнсю» означают в WKF преимущество первого очка.",
+    "related": [
+      "senshu",
+      "sai-shiai"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "aka",
+    "kanji": "赤",
+    "kana": "あか",
+    "romaji": "aka",
+    "ru": "ака",
+    "literal": "красный",
+    "meaning": "Участник в красном (красный пояс или флаг). Используется в WKF, JKA и Kyokushin.",
+    "category": "referee",
+    "related": [
+      "ao",
+      "shiro",
+      "no-kachi"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ao",
+    "kanji": "青",
+    "kana": "あお",
+    "romaji": "ao",
+    "ru": "ао",
+    "literal": "синий",
+    "meaning": "Участник в синем в правилах WKF (пара «ака — ао»).",
+    "category": "referee",
+    "context": "В JKA и Kyokushin вторым цветом остаётся белый (сиро).",
+    "related": [
+      "aka",
+      "shiro"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shiro",
+    "kanji": "白",
+    "kana": "しろ",
+    "romaji": "shiro",
+    "ru": "сиро",
+    "ruAlt": [
+      "широ"
+    ],
+    "literal": "белый",
+    "meaning": "Участник в белом. Пара «ака — сиро» используется в JKA и Kyokushin (IKO, WKO); в WKF белый заменён синим (ао).",
+    "category": "referee",
+    "related": [
+      "aka",
+      "ao"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "no-kachi",
+    "kanji": "の勝ち",
+    "kana": "のかち",
+    "romaji": "no kachi (aka no kachi)",
+    "ru": "но кати (ака но кати)",
+    "ruAlt": [
+      "ака но качи"
+    ],
+    "literal": "победа (кого-либо)",
+    "meaning": "Объявление победителя: «ака но кати» — победа красного, «ао (сиро) но кати» — победа синего (белого).",
+    "category": "referee",
+    "related": [
+      "aka",
+      "ao",
+      "shiro"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "senshu",
+    "kanji": "先取",
+    "kana": "せんしゅ",
+    "romaji": "senshu",
+    "ru": "сэнсю",
+    "ruAlt": [
+      "сеншу"
+    ],
+    "literal": "первым взятое (очко)",
+    "meaning": "Преимущество первого безответного очка в WKF; при равенстве счёта решает исход поединка.",
+    "category": "referee",
+    "related": [
+      "torimasen",
+      "sakidori"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "torimasen",
+    "kanji": "取りません",
+    "kana": "とりません",
+    "romaji": "torimasen",
+    "ru": "торимасэн",
+    "ruAlt": [
+      "торимасен"
+    ],
+    "literal": "не беру (не засчитываю)",
+    "meaning": "В WKF — отмена решения, например «ака сэнсю торимасэн»; в JKA — объявление, что очко не присуждается.",
+    "category": "referee",
+    "related": [
+      "senshu",
+      "hantei-o-torimasu",
+      "mitomezu"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yuko",
+    "kanji": "有効",
+    "kana": "ゆうこう",
+    "romaji": "yūkō",
+    "ru": "юко",
+    "literal": "эффективный (приём)",
+    "meaning": "Оценка в 1 балл в WKF — за прямой удар (цуки) или удар с размахом (ути) по оценочной зоне.",
+    "category": "referee",
+    "related": [
+      "waza-ari",
+      "ippon",
+      "yuko-da"
+    ],
+    "links": [
+      "kumite/scoring"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "waza-ari",
+    "kanji": "技あり",
+    "kana": "わざあり",
+    "romaji": "waza-ari",
+    "ru": "вадза-ари",
+    "ruAlt": [
+      "ваза-ари"
+    ],
+    "literal": "есть техника",
+    "meaning": "В WKF — 2 балла (удар ногой в корпус). В JKA и Kyokushin — пол-очка; два вадза-ари дают иппон. В Kyokushin присуждается за мощную технику, после которой соперник падает менее чем на 3 секунды или теряет равновесие от урона.",
+    "category": "referee",
+    "related": [
+      "ippon",
+      "awasete-ippon",
+      "yuko"
+    ],
+    "links": [
+      "kumite/scoring"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ippon",
+    "kanji": "一本",
+    "kana": "いっぽん",
+    "romaji": "ippon",
+    "ru": "иппон",
+    "literal": "одно (полное) очко",
+    "meaning": "В WKF — 3 балла (удар ногой в голову либо техника по сопернику, коснувшемуся татами не только стопами). В JKA — полное очко. В Kyokushin — чистая победа: соперник падает более чем на 3 секунды или теряет волю к бою; два вадза-ари также дают иппон.",
+    "category": "referee",
+    "related": [
+      "waza-ari",
+      "awasete-ippon",
+      "ippon-gachi",
+      "hon"
+    ],
+    "links": [
+      "kumite/scoring"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "awasete-ippon",
+    "kanji": "合わせて一本",
+    "kana": "あわせていっぽん",
+    "romaji": "awasete ippon",
+    "ru": "авасэтэ иппон",
+    "ruAlt": [
+      "авасете иппон"
+    ],
+    "literal": "вместе — одно очко",
+    "meaning": "Объявление, что два вадза-ари в сумме дают иппон (JKA, Kyokushin).",
+    "category": "referee",
+    "related": [
+      "waza-ari",
+      "ippon"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ippon-gachi",
+    "kanji": "一本勝ち",
+    "kana": "いっぽんがち",
+    "romaji": "ippon-gachi",
+    "ru": "иппон-гати",
+    "ruAlt": [
+      "иппон гачи"
+    ],
+    "literal": "победа иппоном",
+    "meaning": "Чистая победа полным очком (Kyokushin, WKO).",
+    "category": "referee",
+    "related": [
+      "ippon",
+      "hantei-gachi"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yuko-da",
+    "kanji": "有効打",
+    "kana": "ゆうこうだ",
+    "romaji": "yūkō-da",
+    "ru": "юко-да",
+    "literal": "эффективный удар",
+    "meaning": "В правилах WKO — эффективные технические действия, не дотягивающие до вадза-ари; учитываются при решении судей.",
+    "category": "referee",
+    "related": [
+      "yuko",
+      "hantei"
+    ],
+    "sources": [
+      {
+        "title": "Karate Dream Festival 2026 International Championship — Kumite Competition Rules",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "year": 2026,
+        "url": "https://www.wko.or.jp/wp-content/uploads/2026/07/KDF2026_Kumite_Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mitomezu",
+    "kanji": "認めず",
+    "kana": "みとめず",
+    "romaji": "mitomezu",
+    "ru": "митомэдзу",
+    "ruAlt": [
+      "митомезу"
+    ],
+    "literal": "не признаю",
+    "meaning": "Сигнал судьи в Kyokushin, что иппон, вадза-ари или нарушение не засчитываются.",
+    "category": "referee",
+    "related": [
+      "torimasen",
+      "fumei"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "fumei",
+    "kanji": "不明",
+    "kana": "ふめい",
+    "romaji": "fumei",
+    "ru": "фумэй",
+    "ruAlt": [
+      "фумей"
+    ],
+    "literal": "неясно",
+    "meaning": "Сигнал судьи в Kyokushin (WKO): действие неясно — бой продолжается без остановки.",
+    "category": "referee",
+    "related": [
+      "mitomezu"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "aiuchi",
+    "kanji": "相打ち",
+    "kana": "あいうち",
+    "romaji": "aiuchi",
+    "ru": "айути",
+    "ruAlt": [
+      "айучи"
+    ],
+    "literal": "взаимный удар",
+    "meaning": "В JKA — одновременные атаки, гасящие друг друга; очко не присуждается.",
+    "category": "referee",
+    "related": [
+      "torimasen"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jogai",
+    "kanji": "場外",
+    "kana": "じょうがい",
+    "romaji": "jōgai",
+    "ru": "дзёгай",
+    "ruAlt": [
+      "джогай"
+    ],
+    "literal": "за пределами площадки",
+    "meaning": "Выход за пределы площадки: в WKF — выход, не вызванный соперником (нарушение); в Kyokushin — выход двумя ногами за линию.",
+    "category": "referee",
+    "related": [
+      "mubobi",
+      "chui",
+      "zokko"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mubobi",
+    "kanji": "無防備",
+    "kana": "むぼうび",
+    "romaji": "mubōbi",
+    "ru": "мубоби",
+    "literal": "беззащитность",
+    "meaning": "Нарушение в WKF и JKA: участник подвергает себя опасности, не защищаясь.",
+    "category": "referee",
+    "related": [
+      "jogai",
+      "chui"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "keikoku",
+    "kanji": "警告",
+    "kana": "けいこく",
+    "romaji": "keikoku",
+    "ru": "кэйкоку",
+    "ruAlt": [
+      "кейкоку"
+    ],
+    "literal": "предостережение",
+    "meaning": "В правилах JKA — предупреждение, само по себе не влияющее на решение судей.",
+    "category": "referee",
+    "related": [
+      "chui",
+      "hansoku-chui"
+    ],
+    "sources": [
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "chui",
+    "kanji": "注意",
+    "kana": "ちゅうい",
+    "romaji": "chūi",
+    "ru": "тюй",
+    "ruAlt": [
+      "чуй"
+    ],
+    "literal": "внимание, замечание",
+    "meaning": "Предупреждение за нарушение. В WKF — до трёх «тюй» (1C, 2C, 3C). В Kyokushin: тюй ити, тюй ни; в IKO два предупреждения ведут к гэнтэн (штрафу).",
+    "category": "referee",
+    "related": [
+      "hansoku-chui",
+      "genten",
+      "keikoku"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hansoku-chui",
+    "kanji": "反則注意",
+    "kana": "はんそくちゅうい",
+    "romaji": "hansoku chūi",
+    "ru": "хансоку тюй",
+    "ruAlt": [
+      "хансоку чуй"
+    ],
+    "literal": "предупреждение о нарушении",
+    "meaning": "В WKF — предупреждение о том, что следующее нарушение приведёт к дисквалификации в поединке (обозначение HC).",
+    "category": "referee",
+    "related": [
+      "chui",
+      "hansoku"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hansoku",
+    "kanji": "反則",
+    "kana": "はんそく",
+    "romaji": "hansoku",
+    "ru": "хансоку",
+    "literal": "нарушение правил",
+    "meaning": "В WKF — дисквалификация в поединке (H). В Kyokushin — запрещённое действие (фол), например атака рукой в лицо или удар в пах.",
+    "category": "referee",
+    "related": [
+      "hansoku-chui",
+      "shikkaku",
+      "kinteki",
+      "ganmen"
+    ],
+    "links": [
+      "kumite/prohibited-actions"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "genten",
+    "kanji": "減点",
+    "kana": "げんてん",
+    "romaji": "genten",
+    "ru": "гэнтэн",
+    "ruAlt": [
+      "гентен"
+    ],
+    "literal": "снятие очков, штраф",
+    "meaning": "Штраф в Kyokushin: гэнтэн ити — первый; гэнтэн ни (второй) ведёт к дисквалификации.",
+    "category": "referee",
+    "related": [
+      "chui",
+      "shikkaku"
+    ],
+    "sources": [
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shikkaku",
+    "kanji": "失格",
+    "kana": "しっかく",
+    "romaji": "shikkaku",
+    "ru": "сиккаку",
+    "ruAlt": [
+      "шиккаку"
+    ],
+    "literal": "дисквалификация",
+    "meaning": "В WKF — дисквалификация со всего турнира; в Kyokushin — дисквалификация, например после второго гэнтэн или за неподчинение рефери.",
+    "category": "referee",
+    "related": [
+      "hansoku",
+      "kiken",
+      "genten"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kiken",
+    "kanji": "棄権",
+    "kana": "きけん",
+    "romaji": "kiken",
+    "ru": "кикэн",
+    "ruAlt": [
+      "кикен"
+    ],
+    "literal": "отказ, снятие",
+    "meaning": "В WKF — снятие с категории: неявка, отказ от продолжения, снятие по решению врача.",
+    "category": "referee",
+    "related": [
+      "shikkaku"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mienai",
+    "kanji": "見えない",
+    "kana": "みえない",
+    "romaji": "mienai",
+    "ru": "миэнай",
+    "ruAlt": [
+      "миенай"
+    ],
+    "literal": "не видно",
+    "meaning": "Сигнал судьи WKF, что он не видел технику.",
+    "category": "referee",
+    "related": [
+      "fukushin"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

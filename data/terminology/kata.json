@@ -1,0 +1,1877 @@
+[
+  {
+    "id": "kata",
+    "kanji": "形 / 型",
+    "kana": "かた",
+    "romaji": "kata",
+    "ru": "ката",
+    "literal": "форма, образец",
+    "meaning": "Формализованная последовательность техник защиты и нападения против воображаемых противников, выполняемая по заданной линии (эмбусэн). Наряду с кихон и кумитэ — одна из трёх основ тренировки.",
+    "category": "kata",
+    "context": "Слово пишется двумя иероглифами: 形 (так, например, в документах Японской федерации каратэ) и 型 (так пишут, в частности, в материалах IKO Kyokushinkaikan и в учебных материалах JKA). Значение одинаково.",
+    "related": [
+      "embusen",
+      "bunkai",
+      "kihon",
+      "kumite"
+    ],
+    "links": [
+      "kata/kata-overview"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "dai",
+    "kanji": "大",
+    "kana": "だい",
+    "romaji": "dai",
+    "ru": "дай",
+    "literal": "большой",
+    "meaning": "Часть названия ката: «большая» (основная) версия пары, например Бассай-дай, Канку-дай, Годзюсихо-дай.",
+    "category": "kata",
+    "related": [
+      "sho",
+      "bassai-dai",
+      "kanku-dai"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sho",
+    "kanji": "小",
+    "kana": "しょう",
+    "romaji": "shō",
+    "ru": "сё",
+    "ruAlt": [
+      "шо"
+    ],
+    "literal": "малый",
+    "meaning": "Часть названия ката: «малая» версия пары, например Бассай-сё, Канку-сё, Гэкисай-сё.",
+    "category": "kata",
+    "related": [
+      "dai",
+      "bassai-sho",
+      "kanku-sho",
+      "gekisai-sho"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "taikyoku",
+    "kanji": "太極",
+    "kana": "たいきょく",
+    "romaji": "taikyoku",
+    "ru": "тайкёку",
+    "ruAlt": [
+      "тайкиоку",
+      "тайкеку"
+    ],
+    "literal": "великий предел (философское понятие)",
+    "meaning": "Серия простейших базовых ката, построенных на одной схеме перемещений. В Shotokan части серии нумеруются как сёдан/нидан/сандан, в Kyokushin — соно ити/соно ни/соно сан.",
+    "category": "kata",
+    "related": [
+      "taikyoku-shodan",
+      "taikyoku-sono-ichi",
+      "sokugi-taikyoku"
+    ],
+    "links": [
+      "kata/taikyoku-shodan",
+      "kata/taikyoku-sono-ichi"
+    ],
+    "sources": [
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "taikyoku-shodan",
+    "kanji": "太極初段",
+    "kana": "たいきょくしょだん",
+    "romaji": "taikyoku shodan",
+    "ru": "тайкёку сёдан",
+    "ruAlt": [
+      "тайкиоку шодан"
+    ],
+    "literal": "великий предел, первый уровень",
+    "meaning": "Первая ката серии Тайкёку в Shotokan; состоит из гэдан-барай и ой-дзуки, выполняемых в дзэнкуцу-дати по линии в форме знака 工.",
+    "category": "kata",
+    "related": [
+      "taikyoku-nidan",
+      "taikyoku-sono-ichi",
+      "gedan-barai",
+      "oi-zuki"
+    ],
+    "links": [
+      "kata/taikyoku-shodan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "taikyoku-nidan",
+    "kanji": "太極二段",
+    "kana": "たいきょくにだん",
+    "romaji": "taikyoku nidan",
+    "ru": "тайкёку нидан",
+    "ruAlt": [
+      "тайкиоку нидан"
+    ],
+    "literal": "великий предел, второй уровень",
+    "meaning": "Вторая ката серии Тайкёку в Shotokan.",
+    "category": "kata",
+    "related": [
+      "taikyoku-shodan",
+      "taikyoku-sandan",
+      "taikyoku-sono-ni"
+    ],
+    "links": [
+      "kata/taikyoku-nidan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "taikyoku-sandan",
+    "kanji": "太極三段",
+    "kana": "たいきょくさんだん",
+    "romaji": "taikyoku sandan",
+    "ru": "тайкёку сандан",
+    "ruAlt": [
+      "тайкиоку сандан"
+    ],
+    "literal": "великий предел, третий уровень",
+    "meaning": "Третья ката серии Тайкёку в Shotokan.",
+    "category": "kata",
+    "related": [
+      "taikyoku-nidan",
+      "taikyoku-sono-san"
+    ],
+    "links": [
+      "kata/taikyoku-sandan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heian",
+    "kanji": "平安",
+    "kana": "へいあん",
+    "romaji": "heian",
+    "ru": "хэйан",
+    "ruAlt": [
+      "хейан"
+    ],
+    "literal": "мир и спокойствие",
+    "meaning": "Серия из пяти базовых ката Shotokan. Окинавское название — Пинан; японское чтение тех же иероглифов, Хэйан, закрепилось в Shotokan.",
+    "category": "kata",
+    "context": "Серию Пинан связывают с Анко Итосу и введением каратэ в окинавских школах в начале XX века. Гитин Фунакоси в «Karate-dō Kyōhan» использует для неё название Хэйан.",
+    "related": [
+      "heian-shodan",
+      "pinan"
+    ],
+    "links": [
+      "kata/heian-shodan",
+      "masters/anko-itosu"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heian-shodan",
+    "kanji": "平安初段",
+    "kana": "へいあんしょだん",
+    "romaji": "heian shodan",
+    "ru": "хэйан сёдан",
+    "ruAlt": [
+      "хейан шодан",
+      "пинан сёдан"
+    ],
+    "literal": "мир и спокойствие, первый уровень",
+    "meaning": "Первая ката серии Хэйан. Соответствует второй ката окинавской серии Пинан и Пинан соно ни в Kyokushin.",
+    "category": "kata",
+    "related": [
+      "heian",
+      "heian-nidan",
+      "pinan-sono-ni"
+    ],
+    "links": [
+      "kata/heian-shodan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heian-nidan",
+    "kanji": "平安二段",
+    "kana": "へいあんにだん",
+    "romaji": "heian nidan",
+    "ru": "хэйан нидан",
+    "ruAlt": [
+      "хейан нидан"
+    ],
+    "literal": "мир и спокойствие, второй уровень",
+    "meaning": "Вторая ката серии Хэйан. Соответствует первой ката окинавской серии Пинан (Пинан соно ити в Kyokushin).",
+    "category": "kata",
+    "context": "В учебных материалах JKA номер записан «старинной» формой цифры: 平安弐段.",
+    "related": [
+      "heian",
+      "heian-shodan",
+      "pinan-sono-ichi"
+    ],
+    "links": [
+      "kata/heian-nidan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heian-sandan",
+    "kanji": "平安三段",
+    "kana": "へいあんさんだん",
+    "romaji": "heian sandan",
+    "ru": "хэйан сандан",
+    "ruAlt": [
+      "хейан сандан"
+    ],
+    "literal": "мир и спокойствие, третий уровень",
+    "meaning": "Третья ката серии Хэйан.",
+    "category": "kata",
+    "context": "В материалах JKA: 平安参段.",
+    "related": [
+      "heian",
+      "pinan-sono-san"
+    ],
+    "links": [
+      "kata/heian-sandan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heian-yondan",
+    "kanji": "平安四段",
+    "kana": "へいあんよんだん",
+    "romaji": "heian yondan",
+    "ru": "хэйан ёндан",
+    "ruAlt": [
+      "хейан йондан"
+    ],
+    "literal": "мир и спокойствие, четвёртый уровень",
+    "meaning": "Четвёртая ката серии Хэйан.",
+    "category": "kata",
+    "related": [
+      "heian",
+      "pinan-sono-yon"
+    ],
+    "links": [
+      "kata/heian-yondan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heian-godan",
+    "kanji": "平安五段",
+    "kana": "へいあんごだん",
+    "romaji": "heian godan",
+    "ru": "хэйан годан",
+    "ruAlt": [
+      "хейан годан"
+    ],
+    "literal": "мир и спокойствие, пятый уровень",
+    "meaning": "Пятая, завершающая ката серии Хэйан.",
+    "category": "kata",
+    "related": [
+      "heian",
+      "pinan-sono-go"
+    ],
+    "links": [
+      "kata/heian-godan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tekki-shodan",
+    "kanji": "鉄騎初段",
+    "kana": "てっきしょだん",
+    "romaji": "tekki shodan",
+    "ru": "тэкки сёдан",
+    "ruAlt": [
+      "текки шодан"
+    ],
+    "literal": "железный всадник, первый уровень",
+    "meaning": "Первая ката серии Тэкки, выполняемая в киба-дати с перемещениями вбок. Окинавское название серии — Найханти.",
+    "category": "kata",
+    "context": "В Kyokushin родственная ката называется Тэкки соно ити (и соно ни).",
+    "related": [
+      "tekki-nidan",
+      "kiba-dachi",
+      "naihanchi-dachi"
+    ],
+    "links": [
+      "kata/tekki-shodan",
+      "kata/kyokushin-tekki"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tekki-nidan",
+    "kanji": "鉄騎二段",
+    "kana": "てっきにだん",
+    "romaji": "tekki nidan",
+    "ru": "тэкки нидан",
+    "ruAlt": [
+      "текки нидан"
+    ],
+    "literal": "железный всадник, второй уровень",
+    "meaning": "Вторая ката серии Тэкки.",
+    "category": "kata",
+    "context": "В материалах JKA: 鉄騎弐段.",
+    "related": [
+      "tekki-shodan",
+      "tekki-sandan"
+    ],
+    "links": [
+      "kata/tekki-nidan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tekki-sandan",
+    "kanji": "鉄騎三段",
+    "kana": "てっきさんだん",
+    "romaji": "tekki sandan",
+    "ru": "тэкки сандан",
+    "ruAlt": [
+      "текки сандан"
+    ],
+    "literal": "железный всадник, третий уровень",
+    "meaning": "Третья ката серии Тэкки.",
+    "category": "kata",
+    "context": "В материалах JKA: 鉄騎参段.",
+    "related": [
+      "tekki-nidan"
+    ],
+    "links": [
+      "kata/tekki-sandan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "bassai-dai",
+    "kanji": "抜塞大",
+    "kana": "ばっさいだい",
+    "romaji": "bassai dai",
+    "ru": "бассай-дай",
+    "ruAlt": [
+      "бассай дай",
+      "патсай"
+    ],
+    "literal": "прорвать заслон (взять крепость), большая форма",
+    "meaning": "Одна из основных ката Shotokan; окинавское название — Пассай. Вошла и в программу Kyokushin.",
+    "category": "kata",
+    "context": "Иероглифы: 抜 «вытаскивать, прорываться», 塞 «заслон, крепость». В Kyokushin ката называется так же — Бассай-дай.",
+    "related": [
+      "bassai-sho",
+      "dai"
+    ],
+    "links": [
+      "kata/bassai-dai",
+      "kata/kyokushin-bassai-dai"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "空手道型: 抜塞(大)/観空(大)/慈恩/燕飛 — запись в каталоге NDL",
+        "author": "日本空手協会師範会",
+        "year": 2019,
+        "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033353721"
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "bassai-sho",
+    "kanji": "抜塞小",
+    "kana": "ばっさいしょう",
+    "romaji": "bassai shō",
+    "ru": "бассай-сё",
+    "ruAlt": [
+      "бассай шо"
+    ],
+    "literal": "прорвать заслон, малая форма",
+    "meaning": "Вторая, «малая» ката пары Бассай в Shotokan.",
+    "category": "kata",
+    "related": [
+      "bassai-dai",
+      "sho"
+    ],
+    "links": [
+      "kata/bassai-sho"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kanku-dai",
+    "kanji": "観空大",
+    "kana": "かんくうだい",
+    "romaji": "kankū dai",
+    "ru": "канку-дай",
+    "ruAlt": [
+      "канку дай",
+      "кусянку"
+    ],
+    "literal": "созерцание неба, большая форма",
+    "meaning": "Длинная ката Shotokan, прежнее окинавское название — Кусянку (公相君). В Kyokushin изучается под названием Канку.",
+    "category": "kata",
+    "context": "Kyokushin использует эту ката под названием Канку (観空); на её начальном движении — «окне» из рук — основан символ канку Kyokushin.",
+    "related": [
+      "kanku-sho",
+      "dai"
+    ],
+    "links": [
+      "kata/kanku-dai",
+      "kata/kyokushin-kanku",
+      "kyokushinkai/kanku-symbol"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "空手道型: 抜塞(大)/観空(大)/慈恩/燕飛 — запись в каталоге NDL",
+        "author": "日本空手協会師範会",
+        "year": 2019,
+        "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033353721"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kanku-sho",
+    "kanji": "観空小",
+    "kana": "かんくうしょう",
+    "romaji": "kankū shō",
+    "ru": "канку-сё",
+    "ruAlt": [
+      "канку шо"
+    ],
+    "literal": "созерцание неба, малая форма",
+    "meaning": "«Малая» ката пары Канку в Shotokan.",
+    "category": "kata",
+    "related": [
+      "kanku-dai",
+      "sho"
+    ],
+    "links": [
+      "kata/kanku-sho"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "enpi",
+    "kanji": "燕飛",
+    "kana": "えんぴ",
+    "romaji": "enpi (empi)",
+    "ru": "эмпи",
+    "ruAlt": [
+      "энпи",
+      "эмпи"
+    ],
+    "literal": "полёт ласточки",
+    "meaning": "Ката Shotokan с быстрыми сменами уровня и прыжком; окинавское название — Вансю.",
+    "category": "kata",
+    "context": "Не путать с эмпи (猿臂) — названием локтя в Shotokan: слова звучат одинаково, но пишутся разными иероглифами.",
+    "related": [
+      "empi"
+    ],
+    "links": [
+      "kata/enpi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "空手道型: 抜塞(大)/観空(大)/慈恩/燕飛 — запись в каталоге NDL",
+        "author": "日本空手協会師範会",
+        "year": 2019,
+        "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033353721"
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jion",
+    "kanji": "慈恩",
+    "kana": "じおん",
+    "romaji": "jion",
+    "ru": "дзион",
+    "ruAlt": [
+      "джион"
+    ],
+    "literal": "милосердие и благодарность (буддийский термин)",
+    "meaning": "Ката Shotokan, сохранившая своё окинавское название; иероглифы — буддийское понятие, встречающееся и в названиях храмов.",
+    "category": "kata",
+    "related": [
+      "jiin",
+      "jitte"
+    ],
+    "links": [
+      "kata/jion"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "空手道型: 抜塞(大)/観空(大)/慈恩/燕飛 — запись в каталоге NDL",
+        "author": "日本空手協会師範会",
+        "year": 2019,
+        "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033353721"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jiin",
+    "kanji": "慈陰",
+    "kana": "じいん",
+    "romaji": "jiin",
+    "ru": "дзиин",
+    "ruAlt": [
+      "джиин"
+    ],
+    "literal": "милосердие и сокрытое (по иероглифам)",
+    "meaning": "Ката Shotokan, родственная Дзион и Дзиттэ.",
+    "category": "kata",
+    "related": [
+      "jion",
+      "jitte"
+    ],
+    "links": [
+      "kata/jiin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jitte",
+    "kanji": "十手",
+    "kana": "じって",
+    "romaji": "jitte",
+    "ru": "дзиттэ",
+    "ruAlt": [
+      "джитте",
+      "дзюттэ"
+    ],
+    "literal": "десять рук",
+    "meaning": "Ката Shotokan; встречается произношение дзюттэ.",
+    "category": "kata",
+    "related": [
+      "jion",
+      "jiin"
+    ],
+    "links": [
+      "kata/jitte"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hangetsu",
+    "kanji": "半月",
+    "kana": "はんげつ",
+    "romaji": "hangetsu",
+    "ru": "хангэцу",
+    "ruAlt": [
+      "хангетсу",
+      "сэйсан"
+    ],
+    "literal": "полумесяц",
+    "meaning": "Ката Shotokan с медленными движениями и контролем дыхания, выполняемая в хангэцу-дати; окинавское название — Сэйсан.",
+    "category": "kata",
+    "related": [
+      "hangetsu-dachi"
+    ],
+    "links": [
+      "kata/hangetsu"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gankaku",
+    "kanji": "岩鶴",
+    "kana": "がんかく",
+    "romaji": "gankaku",
+    "ru": "ганкаку",
+    "ruAlt": [
+      "тинто"
+    ],
+    "literal": "журавль на скале",
+    "meaning": "Ката Shotokan со стойкой на одной ноге; окинавское название — Тинто.",
+    "category": "kata",
+    "related": [
+      "tsuru-ashi-dachi",
+      "sagi-ashi-dachi"
+    ],
+    "links": [
+      "kata/gankaku"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sochin",
+    "kanji": "壮鎮",
+    "kana": "そうちん",
+    "romaji": "sōchin",
+    "ru": "сотин",
+    "ruAlt": [
+      "сочин"
+    ],
+    "literal": "мощь и умиротворение (по иероглифам)",
+    "meaning": "Ката Shotokan, выполняемая преимущественно в фудо-дати (сотин-дати).",
+    "category": "kata",
+    "related": [
+      "sochin-dachi",
+      "fudo-dachi"
+    ],
+    "links": [
+      "kata/sochin"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nijushiho",
+    "kanji": "二十四歩",
+    "kana": "にじゅうしほ",
+    "romaji": "nijūshiho",
+    "ru": "нидзюсихо",
+    "ruAlt": [
+      "ниджюшихо",
+      "нисэйси"
+    ],
+    "literal": "двадцать четыре шага",
+    "meaning": "Ката Shotokan; окинавское название — Нисэйси.",
+    "category": "kata",
+    "related": [
+      "gojushiho-dai"
+    ],
+    "links": [
+      "kata/nijushiho"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "chinte",
+    "kanji": "珍手",
+    "kana": "ちんて",
+    "romaji": "chinte",
+    "ru": "тинтэ",
+    "ruAlt": [
+      "чинте"
+    ],
+    "literal": "необычные руки",
+    "meaning": "Ката Shotokan с необычными для этого стиля техниками открытой рукой и пальцами.",
+    "category": "kata",
+    "links": [
+      "kata/chinte"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "unsu",
+    "kanji": "雲手",
+    "kana": "うんす",
+    "romaji": "unsu",
+    "ru": "унсу",
+    "literal": "облачные руки",
+    "meaning": "Одна из самых сложных ката Shotokan, с прыжком с поворотом и ударами ногами из положения на полу.",
+    "category": "kata",
+    "links": [
+      "kata/unsu"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "meikyo",
+    "kanji": "明鏡",
+    "kana": "めいきょう",
+    "romaji": "meikyō",
+    "ru": "мэйкё",
+    "ruAlt": [
+      "мейке",
+      "рохай"
+    ],
+    "literal": "ясное зеркало",
+    "meaning": "Ката Shotokan; окинавское название — Рохай.",
+    "category": "kata",
+    "links": [
+      "kata/meikyo"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "wankan",
+    "kanji": "王冠",
+    "kana": "わんかん",
+    "romaji": "wankan",
+    "ru": "ванкан",
+    "literal": "корона",
+    "meaning": "Короткая ката Shotokan.",
+    "category": "kata",
+    "links": [
+      "kata/wankan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gojushiho-dai",
+    "kanji": "五十四歩大",
+    "kana": "ごじゅうしほだい",
+    "romaji": "gojūshiho dai",
+    "ru": "годзюсихо-дай",
+    "ruAlt": [
+      "годжюшихо дай",
+      "усэйси"
+    ],
+    "literal": "пятьдесят четыре шага, большая форма",
+    "meaning": "Старшая ката Shotokan; окинавское название — Усэйси. В Kyokushin родственная ката называется Сусихо (те же иероглифы 五十四歩).",
+    "category": "kata",
+    "related": [
+      "gojushiho-sho",
+      "sushiho",
+      "nijushiho"
+    ],
+    "links": [
+      "kata/gojushiho-dai"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gojushiho-sho",
+    "kanji": "五十四歩小",
+    "kana": "ごじゅうしほしょう",
+    "romaji": "gojūshiho shō",
+    "ru": "годзюсихо-сё",
+    "ruAlt": [
+      "годжюшихо шо"
+    ],
+    "literal": "пятьдесят четыре шага, малая форма",
+    "meaning": "Вторая ката пары Годзюсихо в Shotokan.",
+    "category": "kata",
+    "related": [
+      "gojushiho-dai"
+    ],
+    "links": [
+      "kata/gojushiho-sho"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ten-no-kata",
+    "kanji": "天の形",
+    "kana": "てんのかた",
+    "romaji": "ten no kata",
+    "ru": "тэн-но ката",
+    "ruAlt": [
+      "тен но ката"
+    ],
+    "literal": "форма неба",
+    "meaning": "Учебная форма Shotokan, состоящая из базовых техник, выполняемых в одиночку (омотэ) и с партнёром (ура).",
+    "category": "kata",
+    "related": [
+      "omote",
+      "ura"
+    ],
+    "links": [
+      "kata/ten-no-kata"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "taikyoku-sono-ichi",
+    "kanji": "太極その一",
+    "kana": "たいきょくそのいち",
+    "romaji": "taikyoku sono ichi",
+    "ru": "тайкёку соно ити",
+    "ruAlt": [
+      "тайкиоку соно ичи"
+    ],
+    "literal": "великий предел, номер один",
+    "meaning": "Первая ката серии Тайкёку в Kyokushin. Соответствует Тайкёку сёдан в Shotokan.",
+    "category": "kata",
+    "context": "В Kyokushin ката нумеруются словом «соно» («номер») с японскими числительными: соно ити, соно ни, соно сан. В положениях IKO встречается и запись «太極Ⅰ».",
+    "related": [
+      "taikyoku-shodan",
+      "taikyoku-sono-ni",
+      "sono"
+    ],
+    "links": [
+      "kata/taikyoku-sono-ichi"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "taikyoku-sono-ni",
+    "kanji": "太極その二",
+    "kana": "たいきょくそのに",
+    "romaji": "taikyoku sono ni",
+    "ru": "тайкёку соно ни",
+    "ruAlt": [
+      "тайкиоку соно ни"
+    ],
+    "literal": "великий предел, номер два",
+    "meaning": "Вторая ката серии Тайкёку в Kyokushin.",
+    "category": "kata",
+    "related": [
+      "taikyoku-sono-ichi",
+      "taikyoku-sono-san",
+      "taikyoku-nidan"
+    ],
+    "links": [
+      "kata/taikyoku-sono-ni"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "taikyoku-sono-san",
+    "kanji": "太極その三",
+    "kana": "たいきょくそのさん",
+    "romaji": "taikyoku sono san",
+    "ru": "тайкёку соно сан",
+    "ruAlt": [
+      "тайкиоку соно сан"
+    ],
+    "literal": "великий предел, номер три",
+    "meaning": "Третья ката серии Тайкёку в Kyokushin.",
+    "category": "kata",
+    "related": [
+      "taikyoku-sono-ni",
+      "taikyoku-sandan"
+    ],
+    "links": [
+      "kata/taikyoku-sono-san"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sokugi-taikyoku",
+    "kanji": "足技太極",
+    "kana": "そくぎたいきょく",
+    "romaji": "sokugi taikyoku",
+    "ru": "сокуги тайкёку",
+    "ruAlt": [
+      "сокуги тайкиоку"
+    ],
+    "literal": "тайкёку техник ног",
+    "meaning": "Вариант серии Тайкёку в Kyokushin, где удары руками заменены ударами ногами.",
+    "category": "kata",
+    "related": [
+      "taikyoku-sono-ichi"
+    ],
+    "links": [
+      "kata/sokugi-taikyoku"
+    ],
+    "sources": [
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "pinan",
+    "kanji": "平安",
+    "kana": "ぴなん",
+    "romaji": "pinan",
+    "ru": "пинан",
+    "ruAlt": [
+      "пинан"
+    ],
+    "literal": "мир и спокойствие",
+    "meaning": "Окинавское чтение названия серии из пяти ката; под этим названием серия изучается в Kyokushin (Пинан соно ити — соно го). В Shotokan та же серия называется Хэйан.",
+    "category": "kata",
+    "related": [
+      "heian",
+      "pinan-sono-ichi"
+    ],
+    "links": [
+      "kata/pinan-sono-ichi"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "pinan-sono-ichi",
+    "kanji": "平安その一",
+    "kana": "ぴなんそのいち",
+    "romaji": "pinan sono ichi",
+    "ru": "пинан соно ити",
+    "ruAlt": [
+      "пинан соно ичи"
+    ],
+    "literal": "мир и спокойствие, номер один",
+    "meaning": "Первая ката серии Пинан в Kyokushin; соответствует Хэйан нидан в Shotokan (порядок первых двух ката в Shotokan изменён).",
+    "category": "kata",
+    "related": [
+      "heian-nidan",
+      "pinan"
+    ],
+    "links": [
+      "kata/pinan-sono-ichi"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "pinan-sono-ni",
+    "kanji": "平安その二",
+    "kana": "ぴなんそのに",
+    "romaji": "pinan sono ni",
+    "ru": "пинан соно ни",
+    "literal": "мир и спокойствие, номер два",
+    "meaning": "Вторая ката серии Пинан в Kyokushin; соответствует Хэйан сёдан.",
+    "category": "kata",
+    "related": [
+      "heian-shodan",
+      "pinan"
+    ],
+    "links": [
+      "kata/pinan-sono-ni"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "pinan-sono-san",
+    "kanji": "平安その三",
+    "kana": "ぴなんそのさん",
+    "romaji": "pinan sono san",
+    "ru": "пинан соно сан",
+    "literal": "мир и спокойствие, номер три",
+    "meaning": "Третья ката серии Пинан в Kyokushin.",
+    "category": "kata",
+    "related": [
+      "heian-sandan"
+    ],
+    "links": [
+      "kata/pinan-sono-san"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "pinan-sono-yon",
+    "kanji": "平安その四",
+    "kana": "ぴなんそのよん",
+    "romaji": "pinan sono yon",
+    "ru": "пинан соно ён",
+    "ruAlt": [
+      "пинан соно йон"
+    ],
+    "literal": "мир и спокойствие, номер четыре",
+    "meaning": "Четвёртая ката серии Пинан в Kyokushin.",
+    "category": "kata",
+    "related": [
+      "heian-yondan"
+    ],
+    "links": [
+      "kata/pinan-sono-yon"
+    ],
+    "sources": [
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "pinan-sono-go",
+    "kanji": "平安その五",
+    "kana": "ぴなんそのご",
+    "romaji": "pinan sono go",
+    "ru": "пинан соно го",
+    "literal": "мир и спокойствие, номер пять",
+    "meaning": "Пятая ката серии Пинан в Kyokushin.",
+    "category": "kata",
+    "related": [
+      "heian-godan"
+    ],
+    "links": [
+      "kata/pinan-sono-go"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sanchin",
+    "kanji": "三戦",
+    "kana": "さんちん",
+    "romaji": "sanchin",
+    "ru": "сантин",
+    "ruAlt": [
+      "санчин"
+    ],
+    "literal": "три битвы",
+    "meaning": "Ката окинавской традиции Наха-тэ, выполняемая в сантин-дати с напряжением мышц и силовым дыханием. Одна из основных ката Kyokushin.",
+    "category": "kata",
+    "related": [
+      "sanchin-dachi",
+      "tensho",
+      "ibuki"
+    ],
+    "links": [
+      "kata/sanchin"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tensho",
+    "kanji": "転掌",
+    "kana": "てんしょう",
+    "romaji": "tenshō",
+    "ru": "тэнсё",
+    "ruAlt": [
+      "теншо",
+      "тенсё"
+    ],
+    "literal": "вращающиеся ладони",
+    "meaning": "Ката Kyokushin с плавными круговыми движениями открытых рук, выполняемая с контролем дыхания.",
+    "category": "kata",
+    "related": [
+      "sanchin",
+      "mawashi-uke"
+    ],
+    "links": [
+      "kata/tensho"
+    ],
+    "sources": [
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yantsu",
+    "kanji": "安三",
+    "kana": "やんつー",
+    "romaji": "yantsu",
+    "ru": "янцу",
+    "ruAlt": [
+      "янцу",
+      "янсу"
+    ],
+    "literal": "спокойствие и три (по иероглифам)",
+    "meaning": "Ката Kyokushin; в англоязычной литературе встречается и написание Yansu.",
+    "category": "kata",
+    "links": [
+      "kata/yantsu"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tsuki-no-kata",
+    "kanji": "突きの型",
+    "kana": "つきのかた",
+    "romaji": "tsuki no kata",
+    "ru": "цуки-но ката",
+    "ruAlt": [
+      "цуки но ката"
+    ],
+    "literal": "ката ударов кулаком",
+    "meaning": "Ката Kyokushin, составленная из различных ударов кулаком.",
+    "category": "kata",
+    "related": [
+      "tsuki"
+    ],
+    "links": [
+      "kata/tsuki-no-kata"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gekisai-dai",
+    "kanji": "撃砕大",
+    "kana": "げきさいだい",
+    "romaji": "gekisai dai",
+    "ru": "гэкисай-дай",
+    "ruAlt": [
+      "гекисай дай"
+    ],
+    "literal": "атаковать и сокрушить, большая форма",
+    "meaning": "Ката Kyokushin, восходящая к окинавской традиции Наха-тэ.",
+    "category": "kata",
+    "related": [
+      "gekisai-sho"
+    ],
+    "links": [
+      "kata/gekisai-dai"
+    ],
+    "sources": [
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gekisai-sho",
+    "kanji": "撃砕小",
+    "kana": "げきさいしょう",
+    "romaji": "gekisai shō",
+    "ru": "гэкисай-сё",
+    "ruAlt": [
+      "гекисай шо"
+    ],
+    "literal": "атаковать и сокрушить, малая форма",
+    "meaning": "Вторая ката пары Гэкисай в Kyokushin.",
+    "category": "kata",
+    "related": [
+      "gekisai-dai",
+      "sho"
+    ],
+    "links": [
+      "kata/gekisai-sho"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "saiha",
+    "kanji": "最破",
+    "kana": "さいは",
+    "romaji": "saiha",
+    "ru": "сайха",
+    "literal": "предельное сокрушение",
+    "meaning": "Ката Kyokushin. В Годзю-рю родственная ката называется Сайфа и пишется иначе — 砕破.",
+    "category": "kata",
+    "links": [
+      "kata/saiha"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "seienchin",
+    "kanji": "征遠鎮",
+    "kana": "せいえんちん",
+    "romaji": "seienchin",
+    "ru": "сэйэнтин",
+    "ruAlt": [
+      "сейенчин"
+    ],
+    "literal": "покорить далёкое и усмирить (по иероглифам)",
+    "meaning": "Ката Kyokushin, восходящая к окинавской традиции Наха-тэ.",
+    "category": "kata",
+    "links": [
+      "kata/seienchin"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "garyu",
+    "kanji": "臥竜",
+    "kana": "がりゅう",
+    "romaji": "garyū",
+    "ru": "гарю",
+    "literal": "лежащий дракон",
+    "meaning": "Ката Kyokushin.",
+    "category": "kata",
+    "links": [
+      "kata/garyu"
+    ],
+    "sources": [
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "seipai",
+    "kanji": "十八",
+    "kana": "せいぱい",
+    "romaji": "seipai",
+    "ru": "сэйпай",
+    "ruAlt": [
+      "сейпай"
+    ],
+    "literal": "восемнадцать",
+    "meaning": "Ката Kyokushin; иероглифы 十八 читаются по-китайски, а не по-японски («дзюхати»).",
+    "category": "kata",
+    "links": [
+      "kata/seipai"
+    ],
+    "sources": [
+      {
+        "title": "第1回関西空手道型大会 開催要項 (Положение о 1-м турнире по ката Кансай)",
+        "author": "IKO Kyokushinkaikan, Kansai Sohonbu",
+        "year": 2024,
+        "url": "https://kyokushin-kansai.com/wp-content/uploads/2024/08/5aae245880de6b67240268b25ab809ef.pdf"
+      },
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sushiho",
+    "kanji": "五十四歩",
+    "kana": "すーしーほ",
+    "romaji": "sushiho",
+    "ru": "сусихо",
+    "ruAlt": [
+      "сушихо"
+    ],
+    "literal": "пятьдесят четыре шага",
+    "meaning": "Ката Kyokushin. Пишется теми же иероглифами, что и Годзюсихо в Shotokan, но читается иначе.",
+    "category": "kata",
+    "related": [
+      "gojushiho-dai"
+    ],
+    "links": [
+      "kata/sushiho"
+    ],
+    "sources": [
+      {
+        "title": "Kyokushin Kata (極真型)",
+        "author": "US Kyokushin",
+        "url": "https://uskyokushin.com/kyokushin-kata"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

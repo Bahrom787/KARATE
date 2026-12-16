@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "kobushi",
+    "kanji": "拳",
+    "kana": "こぶし",
+    "romaji": "kobushi",
+    "ru": "кобуси",
+    "ruAlt": [
+      "кобуши"
+    ],
+    "literal": "кулак",
+    "meaning": "Кулак; в составных словах читается «кэн»: сэйкэн, уракэн, иппонкэн.",
+    "category": "body",
+    "related": [
+      "seiken",
+      "uraken"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "seiken",
+    "kanji": "正拳",
+    "kana": "せいけん",
+    "romaji": "seiken",
+    "ru": "сэйкэн",
+    "ruAlt": [
+      "сейкен"
+    ],
+    "literal": "правильный (основной) кулак",
+    "meaning": "Ударная поверхность прямого удара — костяшки указательного и среднего пальцев. В Kyokushin так называют и сам базовый удар (сэйкэн цуки).",
+    "category": "body",
+    "related": [
+      "kobushi",
+      "tsuki"
+    ],
+    "links": [
+      "kihon/seiken"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "uraken",
+    "kanji": "裏拳",
+    "kana": "うらけん",
+    "romaji": "uraken",
+    "ru": "уракэн",
+    "ruAlt": [
+      "уракен"
+    ],
+    "literal": "обратный кулак",
+    "meaning": "Тыльная сторона кулака — поверхность удара уракэн-ути.",
+    "category": "body",
+    "related": [
+      "uraken-uchi",
+      "kobushi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tettsui",
+    "kanji": "鉄槌",
+    "kana": "てっつい",
+    "romaji": "tettsui",
+    "ru": "тэццуй",
+    "ruAlt": [
+      "теттсуи",
+      "тетцуй"
+    ],
+    "literal": "железный молот",
+    "meaning": "Нижняя (мякотная) сторона сжатого кулака. В учебных материалах JKA эта поверхность названа 槌拳 (цуйкэн), в Kyokushin также встречается название кэнцуй (拳槌).",
+    "category": "body",
+    "related": [
+      "tettsui-uchi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shuto",
+    "kanji": "手刀",
+    "kana": "しゅとう",
+    "romaji": "shutō",
+    "ru": "сюто",
+    "ruAlt": [
+      "шуто"
+    ],
+    "literal": "рука-меч",
+    "meaning": "Внешнее ребро открытой ладони (со стороны мизинца).",
+    "category": "body",
+    "related": [
+      "shuto-uchi",
+      "shuto-uke",
+      "haito"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "haito",
+    "kanji": "背刀",
+    "kana": "はいとう",
+    "romaji": "haitō",
+    "ru": "хайто",
+    "ruAlt": [
+      "хайто"
+    ],
+    "literal": "обратный меч",
+    "meaning": "Внутреннее ребро ладони со стороны большого пальца (большой палец прижат).",
+    "category": "body",
+    "related": [
+      "haito-uchi",
+      "shuto"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nukite",
+    "kanji": "貫手",
+    "kana": "ぬきて",
+    "romaji": "nukite",
+    "ru": "нукитэ",
+    "ruAlt": [
+      "нуките"
+    ],
+    "literal": "пронзающая рука",
+    "meaning": "Тычок кончиками выпрямленных пальцев.",
+    "category": "body",
+    "related": [
+      "ippon-nukite",
+      "nihon-nukite"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ippon-nukite",
+    "kanji": "一本貫手",
+    "kana": "いっぽんぬきて",
+    "romaji": "ippon nukite",
+    "ru": "иппон-нукитэ",
+    "ruAlt": [
+      "иппон нуките"
+    ],
+    "literal": "тычок одним пальцем",
+    "meaning": "Тычок вытянутым указательным пальцем.",
+    "category": "body",
+    "related": [
+      "nukite",
+      "nihon-nukite"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nihon-nukite",
+    "kanji": "二本貫手",
+    "kana": "にほんぬきて",
+    "romaji": "nihon nukite",
+    "ru": "нихон-нукитэ",
+    "ruAlt": [
+      "нихон нуките"
+    ],
+    "literal": "тычок двумя пальцами",
+    "meaning": "Тычок вытянутыми указательным и средним пальцами.",
+    "category": "body",
+    "related": [
+      "nukite",
+      "ippon-nukite"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hiraken",
+    "kanji": "平拳",
+    "kana": "ひらけん",
+    "romaji": "hiraken",
+    "ru": "хиракэн",
+    "ruAlt": [
+      "хиракен"
+    ],
+    "literal": "плоский кулак",
+    "meaning": "Полусжатый кулак: удар наносится вторыми фалангами пальцев.",
+    "category": "body",
+    "related": [
+      "kobushi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ippon-ken",
+    "kanji": "一本拳",
+    "kana": "いっぽんけん",
+    "romaji": "ippon-ken",
+    "ru": "иппон-кэн",
+    "ruAlt": [
+      "иппон кен"
+    ],
+    "literal": "кулак одного (пальца)",
+    "meaning": "Кулак с выдвинутой средней фалангой указательного пальца.",
+    "category": "body",
+    "related": [
+      "nakadaka-ippon-ken"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nakadaka-ippon-ken",
+    "kanji": "中高一本拳",
+    "kana": "なかだかいっぽんけん",
+    "romaji": "nakadaka ippon-ken",
+    "ru": "накадака иппон-кэн",
+    "ruAlt": [
+      "накадака иппон кен"
+    ],
+    "literal": "кулак с выдвинутым средним (пальцем)",
+    "meaning": "Кулак с выдвинутой средней фалангой среднего пальца.",
+    "category": "body",
+    "related": [
+      "ippon-ken"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kumade",
+    "kanji": "熊手",
+    "kana": "くまで",
+    "romaji": "kumade",
+    "ru": "кумадэ",
+    "ruAlt": [
+      "кумаде"
+    ],
+    "literal": "медвежья лапа",
+    "meaning": "Полусогнутые пальцы, прижатые друг к другу; удар основанием ладони и фалангами.",
+    "category": "body",
+    "related": [
+      "shotei"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "keito",
+    "kanji": "鶏頭",
+    "kana": "けいとう",
+    "romaji": "keitō",
+    "ru": "кэйто",
+    "ruAlt": [
+      "кейто"
+    ],
+    "literal": "голова петуха",
+    "meaning": "Ударная поверхность — основание большого пальца у согнутой кисти.",
+    "category": "body",
+    "related": [
+      "washide",
+      "kakuto"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "washide",
+    "kanji": "鷲手",
+    "kana": "わしで",
+    "romaji": "washide",
+    "ru": "васидэ",
+    "ruAlt": [
+      "вашиде"
+    ],
+    "literal": "лапа орла",
+    "meaning": "Пальцы собраны в «клюв»: удар их сведёнными кончиками.",
+    "category": "body",
+    "related": [
+      "keito"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kakuto",
+    "kanji": "鶴頭",
+    "kana": "かくとう",
+    "romaji": "kakutō",
+    "ru": "какуто",
+    "literal": "голова журавля",
+    "meaning": "Тыльная сторона согнутого запястья; используется для ударов и защит.",
+    "category": "body",
+    "related": [
+      "koken",
+      "keito"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "koken",
+    "kanji": "弧拳",
+    "kana": "こけん",
+    "romaji": "koken",
+    "ru": "кокэн",
+    "ruAlt": [
+      "кокен"
+    ],
+    "literal": "дуговой кулак",
+    "meaning": "Термин Kyokushin: тыльная сторона согнутого запястья (близко к какуто), используемая для защиты и ударов.",
+    "category": "body",
+    "related": [
+      "kakuto"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shotei",
+    "kanji": "掌底",
+    "kana": "しょうてい",
+    "romaji": "shōtei",
+    "ru": "сётэй",
+    "ruAlt": [
+      "шотей",
+      "тэйсё"
+    ],
+    "literal": "основание ладони",
+    "meaning": "Основание ладони; ударная поверхность и средство защиты. В учебных материалах JKA — 掌底; в англоязычной литературе по Shotokan часто называется teishō.",
+    "category": "body",
+    "related": [
+      "mawashi-uke",
+      "kumade"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shuhai",
+    "kanji": "手背",
+    "kana": "しゅはい",
+    "romaji": "shuhai",
+    "ru": "сюхай",
+    "ruAlt": [
+      "шухай",
+      "хайсю"
+    ],
+    "literal": "тыльная сторона кисти",
+    "meaning": "Тыльная сторона открытой кисти; в учебных материалах JKA — 手背. В других источниках встречается название хайсю (背手).",
+    "category": "body",
+    "related": [
+      "haito"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "seiryuto",
+    "kanji": "青竜刀",
+    "kana": "せいりゅうとう",
+    "romaji": "seiryūtō",
+    "ru": "сэйрюто",
+    "ruAlt": [
+      "сейрюто"
+    ],
+    "literal": "меч синего дракона (китайская алебарда)",
+    "meaning": "Нижнее основание ребра ладони при согнутом запястье; название по изогнутому клинку.",
+    "category": "body",
+    "related": [
+      "shuto"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "zenwan",
+    "kanji": "前腕",
+    "kana": "ぜんわん",
+    "romaji": "zenwan",
+    "ru": "дзэнван",
+    "ruAlt": [
+      "зенван"
+    ],
+    "literal": "предплечье",
+    "meaning": "Предплечье — основная защитная поверхность в укэ-вадза.",
+    "category": "body",
+    "related": [
+      "haiwan",
+      "ude-uke"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "haiwan",
+    "kanji": "背腕",
+    "kana": "はいわん",
+    "romaji": "haiwan",
+    "ru": "хайван",
+    "literal": "тыльная сторона руки",
+    "meaning": "Тыльная (верхняя) сторона предплечья.",
+    "category": "body",
+    "related": [
+      "haiwan-uke",
+      "zenwan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ude",
+    "kanji": "腕",
+    "kana": "うで",
+    "romaji": "ude",
+    "ru": "удэ",
+    "ruAlt": [
+      "уде"
+    ],
+    "literal": "рука (от плеча до кисти)",
+    "meaning": "Рука; в названиях защит — предплечье (удэ-укэ).",
+    "category": "body",
+    "related": [
+      "ude-uke",
+      "zenwan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "empi",
+    "kanji": "猿臂",
+    "kana": "えんぴ",
+    "romaji": "empi",
+    "ru": "эмпи",
+    "ruAlt": [
+      "энпи"
+    ],
+    "literal": "обезьянья рука (длинная рука)",
+    "meaning": "Название локтя в Shotokan, особенно в слове эмпи-ути. В словаре JMdict 猿臂 — книжное «длинная рука (как у обезьяны)».",
+    "category": "body",
+    "context": "Омофон ката Эмпи (燕飛, «полёт ласточки»), но пишется иначе.",
+    "related": [
+      "hiji",
+      "empi-uchi",
+      "enpi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org: 猿臂",
+        "url": "https://jisho.org/search/猿臂"
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hiji",
+    "kanji": "肘",
+    "kana": "ひじ",
+    "romaji": "hiji",
+    "ru": "хидзи",
+    "ruAlt": [
+      "хиджи"
+    ],
+    "literal": "локоть",
+    "meaning": "Локоть; в Kyokushin — основное название (хидзи-атэ).",
+    "category": "body",
+    "related": [
+      "empi",
+      "hiji-ate"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "josokutei",
+    "kanji": "上足底",
+    "kana": "じょうそくてい",
+    "romaji": "jōsokutei",
+    "ru": "дзёсокутэй",
+    "ruAlt": [
+      "джосокутей"
+    ],
+    "literal": "верхняя часть подошвы",
+    "meaning": "Подушечка стопы — ударная поверхность маэ-гэри и маваси-гэри. В учебных материалах JKA та же поверхность называется 虎趾 (коси).",
+    "category": "body",
+    "related": [
+      "chusoku",
+      "mae-geri",
+      "sokutei"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "chusoku",
+    "kanji": "中足",
+    "kana": "ちゅうそく",
+    "romaji": "chūsoku",
+    "ru": "тюсоку",
+    "ruAlt": [
+      "чусоку"
+    ],
+    "literal": "середина стопы",
+    "meaning": "Термин Kyokushin для подушечки стопы, ударной поверхности маэ-гэри.",
+    "category": "body",
+    "related": [
+      "josokutei",
+      "mae-geri"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sokuto",
+    "kanji": "足刀",
+    "kana": "そくとう",
+    "romaji": "sokutō",
+    "ru": "сокуто",
+    "literal": "нога-меч",
+    "meaning": "Внешнее ребро стопы — ударная поверхность ёко-гэри.",
+    "category": "body",
+    "related": [
+      "yoko-geri-keage",
+      "yoko-geri-kekomi",
+      "shuto"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kakato",
+    "kanji": "踵",
+    "kana": "かかと",
+    "romaji": "kakato",
+    "ru": "какато",
+    "literal": "пятка",
+    "meaning": "Пятка — ударная поверхность усиро-гэри, какато-отоси и фумикоми. В материалах JKA выделяется и 円踵 (энсё) — задняя закруглённая часть пятки.",
+    "category": "body",
+    "related": [
+      "ushiro-geri",
+      "kakato-otoshi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "haisoku",
+    "kanji": "背足",
+    "kana": "はいそく",
+    "romaji": "haisoku",
+    "ru": "хайсоку",
+    "literal": "тыльная сторона стопы",
+    "meaning": "Подъём стопы — одна из ударных поверхностей маваси-гэри.",
+    "category": "body",
+    "related": [
+      "mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sokutei",
+    "kanji": "足底",
+    "kana": "そくてい",
+    "romaji": "sokutei",
+    "ru": "сокутэй",
+    "ruAlt": [
+      "сокутей"
+    ],
+    "literal": "подошва",
+    "meaning": "Подошва стопы — поверхность толкающих ударов и защит ногой.",
+    "category": "body",
+    "related": [
+      "josokutei",
+      "mikazuki-geri"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tsumasaki",
+    "kanji": "爪先",
+    "kana": "つまさき",
+    "romaji": "tsumasaki",
+    "ru": "цумасаки",
+    "literal": "кончики пальцев ног",
+    "meaning": "Кончики пальцев стопы.",
+    "category": "body",
+    "related": [
+      "josokutei"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hiza",
+    "kanji": "膝",
+    "kana": "ひざ",
+    "romaji": "hiza",
+    "ru": "хидза",
+    "ruAlt": [
+      "хиза"
+    ],
+    "literal": "колено",
+    "meaning": "Колено — ударная поверхность хидза-гэри. В материалах JKA названа и форма 膝槌 (сиццуй).",
+    "category": "body",
+    "related": [
+      "hiza-geri"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sune",
+    "kanji": "脛",
+    "kana": "すね",
+    "romaji": "sune",
+    "ru": "сунэ",
+    "ruAlt": [
+      "суне"
+    ],
+    "literal": "голень",
+    "meaning": "Голень — ударная поверхность гэдан маваси-гэри в Kyokushin.",
+    "category": "body",
+    "related": [
+      "gedan-mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "atama",
+    "kanji": "頭",
+    "kana": "あたま",
+    "romaji": "atama",
+    "ru": "атама",
+    "literal": "голова",
+    "meaning": "Голова; в спортивных правилах — зона дзёдан.",
+    "category": "body",
+    "related": [
+      "ganmen",
+      "jodan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ganmen",
+    "kanji": "顔面",
+    "kana": "がんめん",
+    "romaji": "ganmen",
+    "ru": "гаммэн",
+    "ruAlt": [
+      "ганмен"
+    ],
+    "literal": "лицо",
+    "meaning": "Лицо. В правилах Kyokushin удары руками в лицо (гаммэн) запрещены, удары ногами в голову разрешены.",
+    "category": "body",
+    "related": [
+      "atama",
+      "hansoku"
+    ],
+    "sources": [
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kubi",
+    "kanji": "首",
+    "kana": "くび",
+    "romaji": "kubi",
+    "ru": "куби",
+    "literal": "шея",
+    "meaning": "Шея.",
+    "category": "body",
+    "related": [
+      "atama"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mune",
+    "kanji": "胸",
+    "kana": "むね",
+    "romaji": "mune",
+    "ru": "мунэ",
+    "ruAlt": [
+      "муне"
+    ],
+    "literal": "грудь",
+    "meaning": "Грудь; часть зоны тюдан.",
+    "category": "body",
+    "related": [
+      "chudan",
+      "hara"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hara",
+    "kanji": "腹",
+    "kana": "はら",
+    "romaji": "hara",
+    "ru": "хара",
+    "literal": "живот",
+    "meaning": "Живот; в будо — также центр тела и духа (ср. тандэн).",
+    "category": "body",
+    "related": [
+      "tanden",
+      "chudan"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "wakibara",
+    "kanji": "脇腹",
+    "kana": "わきばら",
+    "romaji": "wakibara",
+    "ru": "вакибара",
+    "literal": "бок",
+    "meaning": "Боковая часть корпуса.",
+    "category": "body",
+    "related": [
+      "hara"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kinteki",
+    "kanji": "金的",
+    "kana": "きんてき",
+    "romaji": "kinteki",
+    "ru": "кинтэки",
+    "ruAlt": [
+      "кинтеки"
+    ],
+    "literal": "пах",
+    "meaning": "Пах. Удары в пах запрещены правилами соревнований (в Kyokushin — кинтэки-гэри как нарушение).",
+    "category": "body",
+    "related": [
+      "hansoku",
+      "gedan"
+    ],
+    "sources": [
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "The 11th World Karate Championship — Competition Rules (World Karate Organization Competition Rules)",
+        "author": "World Karate Organization Shinkyokushinkai",
+        "url": "https://www.wko.or.jp/wp-content/uploads/2015/10/The-11th-World-Karate-Championship-Competition-Rules.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "koshi",
+    "kanji": "腰",
+    "kana": "こし",
+    "romaji": "koshi",
+    "ru": "коси",
+    "ruAlt": [
+      "коши"
+    ],
+    "literal": "поясница, бёдра",
+    "meaning": "Поясница и таз; работа бёдрами (вращение коси) — источник силы большинства техник.",
+    "category": "body",
+    "related": [
+      "hara",
+      "tanden"
+    ],
+    "sources": [
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "senaka",
+    "kanji": "背中",
+    "kana": "せなか",
+    "romaji": "senaka",
+    "ru": "сэнака",
+    "ruAlt": [
+      "сенака"
+    ],
+    "literal": "спина",
+    "meaning": "Спина.",
+    "category": "body",
+    "related": [
+      "koshi"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "momo",
+    "kanji": "腿",
+    "kana": "もも",
+    "romaji": "momo",
+    "ru": "момо",
+    "literal": "бедро",
+    "meaning": "Бедро — основная цель гэдан маваси-гэри в полноконтактном кумитэ.",
+    "category": "body",
+    "related": [
+      "gedan-mawashi-geri",
+      "sune"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "te",
+    "kanji": "手",
+    "kana": "て",
+    "romaji": "te",
+    "ru": "тэ",
+    "ruAlt": [
+      "те"
+    ],
+    "literal": "рука, кисть; техника",
+    "meaning": "Рука или кисть; в старых названиях — «техника, искусство» (Окинава-тэ, Сюри-тэ, Наха-тэ) и вторая часть слова «каратэ».",
+    "category": "body",
+    "related": [
+      "karate",
+      "tode"
+    ],
+    "links": [
+      "history/okinawa-te",
+      "history/shuri-te",
+      "history/naha-te"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

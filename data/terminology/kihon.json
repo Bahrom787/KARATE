@@ -1,0 +1,2161 @@
+[
+  {
+    "id": "kihon",
+    "kanji": "基本",
+    "kana": "きほん",
+    "romaji": "kihon",
+    "ru": "кихон",
+    "literal": "основа",
+    "meaning": "Базовая техника — стойки, удары, защиты и перемещения, отрабатываемые отдельно и в связках. Одна из трёх основ тренировки наряду с ката и кумитэ.",
+    "category": "kihon",
+    "related": [
+      "kata",
+      "kumite",
+      "tachi"
+    ],
+    "links": [
+      "kihon/overview"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kata Competition Rules, version 2024.0",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt95fc27277dc6c3ca/65b2a71f5cdaec30633b7983/WKF_Kata_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tsuki",
+    "kanji": "突き",
+    "kana": "つき",
+    "romaji": "tsuki (-zuki)",
+    "ru": "цуки (-дзуки)",
+    "ruAlt": [
+      "цуки",
+      "зуки"
+    ],
+    "literal": "толчок, прямой удар",
+    "meaning": "Прямой удар кулаком. В составных названиях «ц» озвончается: ой-дзуки, гяку-дзуки. В Kyokushin озвончение часто не делают: «сэйкэн цуки», «сита цуки».",
+    "category": "kihon",
+    "related": [
+      "oi-zuki",
+      "gyaku-zuki",
+      "seiken"
+    ],
+    "links": [
+      "kihon/tsuki"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "uchi",
+    "kanji": "打ち",
+    "kana": "うち",
+    "romaji": "uchi",
+    "ru": "ути",
+    "ruAlt": [
+      "учи"
+    ],
+    "literal": "удар (с размахом)",
+    "meaning": "Удар с размахом, наносимый по дуге: уракэн-, сюто-, тэццуй-ути и др. Не путать с 内 (ути) — «внутренний».",
+    "category": "kihon",
+    "related": [
+      "uraken-uchi",
+      "shuto-uchi",
+      "tettsui-uchi"
+    ],
+    "links": [
+      "kihon/uchi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "uke",
+    "kanji": "受け",
+    "kana": "うけ",
+    "romaji": "uke",
+    "ru": "укэ",
+    "ruAlt": [
+      "уке"
+    ],
+    "literal": "принимать, встречать",
+    "meaning": "Защитная техника (блок). Тем же словом называют партнёра, принимающего атаку в упражнениях кумитэ.",
+    "category": "kihon",
+    "related": [
+      "age-uke",
+      "gedan-barai",
+      "soto-uke",
+      "uchi-uke"
+    ],
+    "links": [
+      "kihon/uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "keri",
+    "kanji": "蹴り",
+    "kana": "けり",
+    "romaji": "keri (-geri)",
+    "ru": "кэри (-гэри)",
+    "ruAlt": [
+      "кери",
+      "гери"
+    ],
+    "literal": "удар ногой",
+    "meaning": "Удар ногой. В составных словах «к» озвончается: маэ-гэри, маваси-гэри.",
+    "category": "kihon",
+    "related": [
+      "mae-geri",
+      "mawashi-geri",
+      "keage",
+      "kekomi"
+    ],
+    "links": [
+      "kihon/geri"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "oi-zuki",
+    "kanji": "追い突き",
+    "kana": "おいづき",
+    "romaji": "oi-zuki",
+    "ru": "ой-дзуки",
+    "ruAlt": [
+      "ой-цуки",
+      "ои дзуки"
+    ],
+    "literal": "догоняющий удар",
+    "meaning": "Прямой удар кулаком одноимённой рукой с шагом вперёд: рука и выдвигаемая нога — одной стороны. Другое название — дзюн-дзуки (順突き).",
+    "category": "kihon",
+    "related": [
+      "gyaku-zuki",
+      "tsuki"
+    ],
+    "links": [
+      "kihon/oi-zuki"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gyaku-zuki",
+    "kanji": "逆突き",
+    "kana": "ぎゃくづき",
+    "romaji": "gyaku-zuki",
+    "ru": "гяку-дзуки",
+    "ruAlt": [
+      "гьяку цуки",
+      "гяку-цуки"
+    ],
+    "literal": "обратный удар",
+    "meaning": "Прямой удар разноимённой рукой: бьёт рука, противоположная выставленной вперёд ноге. Одна из основных результативных техник спортивного кумитэ.",
+    "category": "kihon",
+    "related": [
+      "oi-zuki",
+      "kizami-zuki"
+    ],
+    "links": [
+      "kihon/gyaku-zuki"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kizami-zuki",
+    "kanji": "刻み突き",
+    "kana": "きざみづき",
+    "romaji": "kizami-zuki",
+    "ru": "кидзами-дзуки",
+    "ruAlt": [
+      "кизами цуки"
+    ],
+    "literal": "«рубящий», короткий удар",
+    "meaning": "Прямой удар передней рукой без шага или с подшагом; используется для опережения и в комбинациях.",
+    "category": "kihon",
+    "related": [
+      "gyaku-zuki"
+    ],
+    "links": [
+      "kihon/kizami-zuki"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ura-zuki",
+    "kanji": "裏突き",
+    "kana": "うらづき",
+    "romaji": "ura-zuki",
+    "ru": "ура-дзуки",
+    "ruAlt": [
+      "ура цуки"
+    ],
+    "literal": "обратный (перевёрнутый) удар",
+    "meaning": "Короткий прямой удар кулаком ладонью вверх на ближней дистанции.",
+    "category": "kihon",
+    "related": [
+      "tate-zuki",
+      "ura"
+    ],
+    "links": [
+      "kihon/ura-zuki"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "age-zuki",
+    "kanji": "揚げ突き",
+    "kana": "あげづき",
+    "romaji": "age-zuki",
+    "ru": "агэ-дзуки",
+    "ruAlt": [
+      "аге цуки"
+    ],
+    "literal": "поднимающийся удар",
+    "meaning": "Удар кулаком снизу вверх по дуге в верхний уровень. В Kyokushin — «агэ цуки», записывается также 上げ突き.",
+    "category": "kihon",
+    "related": [
+      "shita-zuki",
+      "age-uke"
+    ],
+    "links": [
+      "kihon/age-zuki"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shita-zuki",
+    "kanji": "下突き",
+    "kana": "したづき",
+    "romaji": "shita-zuki",
+    "ru": "сита-дзуки",
+    "ruAlt": [
+      "шита цуки",
+      "сита цуки"
+    ],
+    "literal": "нижний удар",
+    "meaning": "Короткий удар кулаком снизу ладонью вверх в средний уровень. В полноконтактном кумитэ Kyokushin — одна из основных техник ближнего боя.",
+    "category": "kihon",
+    "related": [
+      "age-zuki",
+      "ura-zuki"
+    ],
+    "links": [
+      "kihon/shita-zuki"
+    ],
+    "sources": [
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tate-zuki",
+    "kanji": "縦突き",
+    "kana": "たてづき",
+    "romaji": "tate-zuki",
+    "ru": "татэ-дзуки",
+    "ruAlt": [
+      "тате цуки"
+    ],
+    "literal": "вертикальный удар",
+    "meaning": "Прямой удар кулаком, развёрнутым вертикально (большим пальцем вверх).",
+    "category": "kihon",
+    "related": [
+      "ura-zuki"
+    ],
+    "links": [
+      "kihon/tate-zuki"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "morote-zuki",
+    "kanji": "諸手突き",
+    "kana": "もろてづき",
+    "romaji": "morote-zuki",
+    "ru": "моротэ-дзуки",
+    "ruAlt": [
+      "мороте цуки"
+    ],
+    "literal": "удар обеими руками",
+    "meaning": "Одновременный прямой удар двумя кулаками.",
+    "category": "kihon",
+    "related": [
+      "yama-zuki",
+      "morote-uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yama-zuki",
+    "kanji": "山突き",
+    "kana": "やまづき",
+    "romaji": "yama-zuki",
+    "ru": "яма-дзуки",
+    "ruAlt": [
+      "яма цуки"
+    ],
+    "literal": "удар «гора»",
+    "meaning": "Одновременный удар двумя руками на разные уровни: руки образуют контур иероглифа 山. Встречается, например, в Бассай-дай.",
+    "category": "kihon",
+    "related": [
+      "morote-zuki",
+      "bassai-dai"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mawashi-zuki",
+    "kanji": "回し突き",
+    "kana": "まわしづき",
+    "romaji": "mawashi-zuki",
+    "ru": "маваси-дзуки",
+    "ruAlt": [
+      "маваши цуки"
+    ],
+    "literal": "круговой удар кулаком",
+    "meaning": "Удар кулаком по дуге сбоку.",
+    "category": "kihon",
+    "related": [
+      "tsuki",
+      "mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kagi-zuki",
+    "kanji": "鉤突き",
+    "kana": "かぎづき",
+    "romaji": "kagi-zuki",
+    "ru": "каги-дзуки",
+    "ruAlt": [
+      "каги цуки"
+    ],
+    "literal": "удар-крюк",
+    "meaning": "Удар кулаком вбок, при котором предплечье проходит параллельно груди; характерен для ката Тэкки.",
+    "category": "kihon",
+    "related": [
+      "tekki-shodan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "uraken-uchi",
+    "kanji": "裏拳打ち",
+    "kana": "うらけんうち",
+    "romaji": "uraken-uchi",
+    "ru": "уракэн-ути",
+    "ruAlt": [
+      "уракен учи"
+    ],
+    "literal": "удар тыльной стороной кулака",
+    "meaning": "Удар тыльной стороной кулака с хлёстом в локте. В Kyokushin изучают несколько вариантов этого удара, различающихся направлением.",
+    "category": "kihon",
+    "related": [
+      "uraken"
+    ],
+    "links": [
+      "kihon/uraken-uchi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shuto-uchi",
+    "kanji": "手刀打ち",
+    "kana": "しゅとううち",
+    "romaji": "shutō-uchi",
+    "ru": "сюто-ути",
+    "ruAlt": [
+      "шуто учи"
+    ],
+    "literal": "удар «рукой-мечом»",
+    "meaning": "Удар ребром ладони (сюто) по дуге снаружи внутрь или изнутри наружу.",
+    "category": "kihon",
+    "related": [
+      "shuto",
+      "shuto-uke",
+      "haito-uchi"
+    ],
+    "links": [
+      "kihon/shuto-uchi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "empi-uchi",
+    "kanji": "猿臂打ち",
+    "kana": "えんぴうち",
+    "romaji": "empi-uchi",
+    "ru": "эмпи-ути",
+    "ruAlt": [
+      "энпи учи",
+      "эмпи учи"
+    ],
+    "literal": "удар локтем",
+    "meaning": "Удар локтем в разных направлениях — вперёд, вверх, вбок, назад, вниз. В Kyokushin соответствующая техника называется хидзи-атэ.",
+    "category": "kihon",
+    "related": [
+      "empi",
+      "hiji-ate",
+      "hiji"
+    ],
+    "links": [
+      "kihon/empi-uchi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hiji-ate",
+    "kanji": "肘当て",
+    "kana": "ひじあて",
+    "romaji": "hiji-ate",
+    "ru": "хидзи-атэ",
+    "ruAlt": [
+      "хиджи ате"
+    ],
+    "literal": "удар локтем",
+    "meaning": "Название ударов локтем в Kyokushin (в Shotokan — эмпи-ути).",
+    "category": "kihon",
+    "related": [
+      "empi-uchi",
+      "hiji"
+    ],
+    "links": [
+      "kihon/empi-uchi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tettsui-uchi",
+    "kanji": "鉄槌打ち",
+    "kana": "てっついうち",
+    "romaji": "tettsui-uchi",
+    "ru": "тэццуй-ути",
+    "ruAlt": [
+      "теттсуи учи",
+      "тетцуй учи"
+    ],
+    "literal": "удар «железным молотом»",
+    "meaning": "Удар нижней стороной сжатого кулака, как молотом.",
+    "category": "kihon",
+    "related": [
+      "tettsui"
+    ],
+    "links": [
+      "kihon/tettsui-uchi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "haito-uchi",
+    "kanji": "背刀打ち",
+    "kana": "はいとううち",
+    "romaji": "haitō-uchi",
+    "ru": "хайто-ути",
+    "ruAlt": [
+      "хайто учи"
+    ],
+    "literal": "удар «обратным мечом»",
+    "meaning": "Удар внутренним (со стороны большого пальца) ребром ладони по дуге.",
+    "category": "kihon",
+    "related": [
+      "haito",
+      "shuto-uchi"
+    ],
+    "links": [
+      "kihon/haito-uchi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "age-uke",
+    "kanji": "揚げ受け",
+    "kana": "あげうけ",
+    "romaji": "age-uke",
+    "ru": "агэ-укэ",
+    "ruAlt": [
+      "аге уке",
+      "агэ укэ"
+    ],
+    "literal": "поднимающийся блок",
+    "meaning": "Защита предплечьем вверх от атак в верхний уровень. В учебных материалах JKA — 上段揚げ受け. В Kyokushin аналогичная защита называется дзёдан-укэ.",
+    "category": "kihon",
+    "related": [
+      "jodan-uke",
+      "gedan-barai"
+    ],
+    "links": [
+      "kihon/age-uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jodan-uke",
+    "kanji": "上段受け",
+    "kana": "じょうだんうけ",
+    "romaji": "jōdan-uke",
+    "ru": "дзёдан-укэ",
+    "ruAlt": [
+      "джодан уке"
+    ],
+    "literal": "блок верхнего уровня",
+    "meaning": "Название защиты предплечьем вверх в Kyokushin (в Shotokan — агэ-укэ).",
+    "category": "kihon",
+    "related": [
+      "age-uke",
+      "jodan"
+    ],
+    "links": [
+      "kihon/age-uke"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gedan-barai",
+    "kanji": "下段払い",
+    "kana": "げだんばらい",
+    "romaji": "gedan-barai",
+    "ru": "гэдан-барай",
+    "ruAlt": [
+      "гедан барай"
+    ],
+    "literal": "отметание на нижнем уровне",
+    "meaning": "Защита, отметающая атаку на нижний уровень движением предплечья сверху вниз. Начальная техника множества ката.",
+    "category": "kihon",
+    "related": [
+      "age-uke",
+      "gedan"
+    ],
+    "links": [
+      "kihon/gedan-barai"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "soto-uke",
+    "kanji": "外受け",
+    "kana": "そとうけ",
+    "romaji": "soto-uke",
+    "ru": "сото-укэ",
+    "ruAlt": [
+      "сото уке"
+    ],
+    "literal": "внешний блок",
+    "meaning": "Защита предплечьем на среднем уровне. В Shotokan (сото-удэ-укэ) рука идёт снаружи внутрь. В Kyokushin и ряде других школ название обратное: сото-укэ — движение изнутри наружу.",
+    "category": "kihon",
+    "context": "Названия «сото» и «ути» в разных школах описывают разное: сторону, с которой начинается движение, или направление самого движения. Поэтому одна и та же техника в Shotokan и Kyokushin может называться противоположными словами. Нужно уточнять, о какой школе идёт речь.",
+    "related": [
+      "uchi-uke",
+      "ude-uke"
+    ],
+    "links": [
+      "kihon/soto-uke",
+      "comparison/terminology-differences"
+    ],
+    "sources": [
+      {
+        "title": "Soto uke",
+        "author": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Soto_uke"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "uchi-uke",
+    "kanji": "内受け",
+    "kana": "うちうけ",
+    "romaji": "uchi-uke",
+    "ru": "ути-укэ",
+    "ruAlt": [
+      "учи уке"
+    ],
+    "literal": "внутренний блок",
+    "meaning": "Защита предплечьем на среднем уровне. В Shotokan (ути-удэ-укэ) рука идёт изнутри наружу; в Kyokushin ути-укэ называют движение снаружи внутрь — то есть названия по сравнению с Shotokan перевёрнуты.",
+    "category": "kihon",
+    "context": "См. сото-укэ: инверсия названий — частая причина путаницы при сравнении программ Shotokan и Kyokushin.",
+    "related": [
+      "soto-uke",
+      "ude-uke"
+    ],
+    "links": [
+      "kihon/uchi-uke",
+      "comparison/terminology-differences"
+    ],
+    "sources": [
+      {
+        "title": "Soto uke",
+        "author": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Soto_uke"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ude-uke",
+    "kanji": "腕受け",
+    "kana": "うでうけ",
+    "romaji": "ude-uke",
+    "ru": "удэ-укэ",
+    "ruAlt": [
+      "уде уке"
+    ],
+    "literal": "блок предплечьем",
+    "meaning": "Общее название защит предплечьем; в учебных материалах JKA — 中段腕受け. Части предплечья различаются как омотэ-ван (внешняя сторона) и ура-ван (внутренняя).",
+    "category": "kihon",
+    "related": [
+      "soto-uke",
+      "uchi-uke",
+      "zenwan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shuto-uke",
+    "kanji": "手刀受け",
+    "kana": "しゅとううけ",
+    "romaji": "shutō-uke",
+    "ru": "сюто-укэ",
+    "ruAlt": [
+      "шуто уке"
+    ],
+    "literal": "блок ребром ладони",
+    "meaning": "Защита ребром открытой ладони, классически — в кокуцу-дати. В учебных материалах JKA — 中段手刀受け.",
+    "category": "kihon",
+    "related": [
+      "shuto",
+      "kokutsu-dachi"
+    ],
+    "links": [
+      "kihon/shuto-uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "juji-uke",
+    "kanji": "十字受け",
+    "kana": "じゅうじうけ",
+    "romaji": "jūji-uke",
+    "ru": "дзюдзи-укэ",
+    "ruAlt": [
+      "джуджи уке"
+    ],
+    "literal": "крестовой блок",
+    "meaning": "Защита скрещёнными предплечьями вверх или вниз; название от иероглифа 十.",
+    "category": "kihon",
+    "related": [
+      "morote-uke"
+    ],
+    "links": [
+      "kihon/juji-uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "morote-uke",
+    "kanji": "諸手受け",
+    "kana": "もろてうけ",
+    "romaji": "morote-uke",
+    "ru": "моротэ-укэ",
+    "ruAlt": [
+      "мороте уке"
+    ],
+    "literal": "блок обеими руками",
+    "meaning": "Усиленная защита, при которой вторая рука поддерживает блокирующее предплечье.",
+    "category": "kihon",
+    "related": [
+      "juji-uke",
+      "morote-zuki"
+    ],
+    "links": [
+      "kihon/morote-uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kakiwake-uke",
+    "kanji": "掻き分け受け",
+    "kana": "かきわけうけ",
+    "romaji": "kakiwake-uke",
+    "ru": "какивакэ-укэ",
+    "ruAlt": [
+      "какиваке уке"
+    ],
+    "literal": "разводящий блок",
+    "meaning": "Защита двумя руками, разводящими захват или атаку в стороны.",
+    "category": "kihon",
+    "related": [
+      "morote-uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nagashi-uke",
+    "kanji": "流し受け",
+    "kana": "ながしうけ",
+    "romaji": "nagashi-uke",
+    "ru": "нагаси-укэ",
+    "ruAlt": [
+      "нагаши уке"
+    ],
+    "literal": "отводящий блок",
+    "meaning": "Защита открытой ладонью, «сбрасывающая» атаку в сторону без жёсткого столкновения.",
+    "category": "kihon",
+    "related": [
+      "osae-uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "sukui-uke",
+    "kanji": "掬い受け",
+    "kana": "すくいうけ",
+    "romaji": "sukui-uke",
+    "ru": "сукуи-укэ",
+    "ruAlt": [
+      "скуи уке"
+    ],
+    "literal": "зачерпывающий блок",
+    "meaning": "Защита от удара ногой, при которой рука подхватывает ногу снизу движением «черпака».",
+    "category": "kihon",
+    "related": [
+      "gedan-barai"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "osae-uke",
+    "kanji": "押さえ受け",
+    "kana": "おさえうけ",
+    "romaji": "osae-uke",
+    "ru": "осаэ-укэ",
+    "ruAlt": [
+      "осае уке"
+    ],
+    "literal": "прижимающий блок",
+    "meaning": "Защита ладонью сверху вниз, прижимающая атакующую руку.",
+    "category": "kihon",
+    "related": [
+      "nagashi-uke"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kake-uke",
+    "kanji": "掛け受け",
+    "kana": "かけうけ",
+    "romaji": "kake-uke",
+    "ru": "какэ-укэ",
+    "ruAlt": [
+      "каке уке"
+    ],
+    "literal": "зацепляющий блок",
+    "meaning": "Защита согнутой кистью, которая «зацепляет» атакующую руку и позволяет её захватить.",
+    "category": "kihon",
+    "related": [
+      "kake-dachi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "haiwan-uke",
+    "kanji": "背腕受け",
+    "kana": "はいわんうけ",
+    "romaji": "haiwan-uke",
+    "ru": "хайван-укэ",
+    "ruAlt": [
+      "хайван уке"
+    ],
+    "literal": "блок тыльной стороной предплечья",
+    "meaning": "Защита тыльной (верхней) стороной предплечья.",
+    "category": "kihon",
+    "related": [
+      "haiwan"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mawashi-uke",
+    "kanji": "回し受け",
+    "kana": "まわしうけ",
+    "romaji": "mawashi-uke",
+    "ru": "маваси-укэ",
+    "ruAlt": [
+      "маваши уке"
+    ],
+    "literal": "круговой блок",
+    "meaning": "Круговая защита обеими открытыми руками одновременно, перекрывающая верхний и нижний уровни. Характерна для Kyokushin (ката Тэнсё и кихон).",
+    "category": "kihon",
+    "related": [
+      "tensho",
+      "shotei"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mae-geri",
+    "kanji": "前蹴り",
+    "kana": "まえげり",
+    "romaji": "mae-geri",
+    "ru": "маэ-гэри",
+    "ruAlt": [
+      "мае гери"
+    ],
+    "literal": "передний удар ногой",
+    "meaning": "Прямой удар ногой вперёд подушечкой стопы. Различают хлёсткий (кэагэ) и толкающий (кэкоми) варианты.",
+    "category": "kihon",
+    "related": [
+      "keage",
+      "kekomi",
+      "josokutei",
+      "chusoku"
+    ],
+    "links": [
+      "kihon/mae-geri"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mae-keage",
+    "kanji": "前蹴上げ",
+    "kana": "まえけあげ",
+    "romaji": "mae-keage",
+    "ru": "маэ-кэагэ",
+    "ruAlt": [
+      "мае кеаге"
+    ],
+    "literal": "подъём ноги махом вперёд",
+    "meaning": "Прямой мах выпрямленной ногой вперёд-вверх; в Kyokushin — упражнение на растяжку и динамику, входящее в кихон.",
+    "category": "kihon",
+    "related": [
+      "mae-geri",
+      "keage"
+    ],
+    "links": [
+      "kihon/mae-keage"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mawashi-geri",
+    "kanji": "回し蹴り",
+    "kana": "まわしげり",
+    "romaji": "mawashi-geri",
+    "ru": "маваси-гэри",
+    "ruAlt": [
+      "маваши гери"
+    ],
+    "literal": "круговой удар ногой",
+    "meaning": "Удар ногой по дуге сбоку подушечкой стопы или подъёмом. В спортивных правилах WKF удар ногой в голову оценивается в 3 балла (иппон).",
+    "category": "kihon",
+    "related": [
+      "gedan-mawashi-geri",
+      "ura-mawashi-geri",
+      "haisoku"
+    ],
+    "links": [
+      "kihon/mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "gedan-mawashi-geri",
+    "kanji": "下段回し蹴り",
+    "kana": "げだんまわしげり",
+    "romaji": "gedan mawashi-geri",
+    "ru": "гэдан маваси-гэри",
+    "ruAlt": [
+      "гедан маваши гери",
+      "лоу-кик"
+    ],
+    "literal": "круговой удар ногой на нижнем уровне",
+    "meaning": "Круговой удар голенью по бедру соперника. Одна из основных техник полноконтактного кумитэ Kyokushin.",
+    "category": "kihon",
+    "related": [
+      "mawashi-geri",
+      "sune",
+      "momo"
+    ],
+    "sources": [
+      {
+        "title": "I.K.O. Competition Rules (ред. июль 2021)",
+        "author": "International Karate Organization Kyokushinkaikan",
+        "year": 2021,
+        "url": "https://rnfkk.ru/files/textfiles/2021/493a10c24641d71f940de7483130281a.pdf"
+      },
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "uchi-mawashi-geri",
+    "kanji": "内回し蹴り",
+    "kana": "うちまわしげり",
+    "romaji": "uchi-mawashi-geri",
+    "ru": "ути-маваси-гэри",
+    "ruAlt": [
+      "учи маваши гери"
+    ],
+    "literal": "круговой удар ногой внутрь",
+    "meaning": "Удар выпрямленной ногой по дуге снаружи внутрь; термин кихон Kyokushin.",
+    "category": "kihon",
+    "related": [
+      "soto-mawashi-geri",
+      "mikazuki-geri"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "soto-mawashi-geri",
+    "kanji": "外回し蹴り",
+    "kana": "そとまわしげり",
+    "romaji": "soto-mawashi-geri",
+    "ru": "сото-маваси-гэри",
+    "ruAlt": [
+      "сото маваши гери"
+    ],
+    "literal": "круговой удар ногой наружу",
+    "meaning": "Удар выпрямленной ногой по дуге изнутри наружу; термин кихон Kyokushin.",
+    "category": "kihon",
+    "related": [
+      "uchi-mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yoko-geri-keage",
+    "kanji": "横蹴り蹴上げ",
+    "kana": "よこげりけあげ",
+    "romaji": "yoko-geri keage",
+    "ru": "ёко-гэри кэагэ",
+    "ruAlt": [
+      "йоко гери кеаге"
+    ],
+    "literal": "боковой удар ногой, хлёсткий",
+    "meaning": "Хлёсткий удар ребром стопы вбок-вверх с быстрым возвратом ноги.",
+    "category": "kihon",
+    "related": [
+      "yoko-geri-kekomi",
+      "keage",
+      "sokuto"
+    ],
+    "links": [
+      "kihon/yoko-geri-keage"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "yoko-geri-kekomi",
+    "kanji": "横蹴り蹴込み",
+    "kana": "よこげりけこみ",
+    "romaji": "yoko-geri kekomi",
+    "ru": "ёко-гэри кэкоми",
+    "ruAlt": [
+      "йоко гери кекоми"
+    ],
+    "literal": "боковой удар ногой, проникающий",
+    "meaning": "Толкающий (проникающий) удар ребром стопы вбок с полным выпрямлением ноги.",
+    "category": "kihon",
+    "related": [
+      "yoko-geri-keage",
+      "kekomi",
+      "sokuto"
+    ],
+    "links": [
+      "kihon/yoko-geri-kekomi"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ushiro-geri",
+    "kanji": "後ろ蹴り",
+    "kana": "うしろげり",
+    "romaji": "ushiro-geri",
+    "ru": "усиро-гэри",
+    "ruAlt": [
+      "уширо гери"
+    ],
+    "literal": "удар ногой назад",
+    "meaning": "Прямой удар пяткой назад, часто с разворотом корпуса.",
+    "category": "kihon",
+    "related": [
+      "ushiro-mawashi-geri",
+      "kakato"
+    ],
+    "links": [
+      "kihon/ushiro-geri"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ushiro-mawashi-geri",
+    "kanji": "後ろ回し蹴り",
+    "kana": "うしろまわしげり",
+    "romaji": "ushiro-mawashi-geri",
+    "ru": "усиро-маваси-гэри",
+    "ruAlt": [
+      "уширо маваши гери"
+    ],
+    "literal": "круговой удар ногой с разворотом назад",
+    "meaning": "Удар пяткой или подошвой по дуге с разворотом корпуса.",
+    "category": "kihon",
+    "related": [
+      "ushiro-geri",
+      "ura-mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ura-mawashi-geri",
+    "kanji": "裏回し蹴り",
+    "kana": "うらまわしげり",
+    "romaji": "ura-mawashi-geri",
+    "ru": "ура-маваси-гэри",
+    "ruAlt": [
+      "ура маваши гери"
+    ],
+    "literal": "обратный круговой удар ногой",
+    "meaning": "Удар по дуге в обратном направлении (пяткой или подошвой), без полного разворота корпуса.",
+    "category": "kihon",
+    "related": [
+      "mawashi-geri",
+      "ushiro-mawashi-geri"
+    ],
+    "links": [
+      "kihon/ura-mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kakato-otoshi",
+    "kanji": "踵落とし",
+    "kana": "かかとおとし",
+    "romaji": "kakato-otoshi",
+    "ru": "какато-отоси",
+    "ruAlt": [
+      "какато отоши",
+      "какато гери"
+    ],
+    "literal": "опускание пятки",
+    "meaning": "Удар пяткой сверху вниз после высокого маха ногой.",
+    "category": "kihon",
+    "related": [
+      "kakato"
+    ],
+    "links": [
+      "kihon/kakato-otoshi"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "hiza-geri",
+    "kanji": "膝蹴り",
+    "kana": "ひざげり",
+    "romaji": "hiza-geri",
+    "ru": "хидза-гэри",
+    "ruAlt": [
+      "хиза гери"
+    ],
+    "literal": "удар коленом",
+    "meaning": "Удар коленом вверх или по дуге на ближней дистанции.",
+    "category": "kihon",
+    "related": [
+      "hiza"
+    ],
+    "links": [
+      "kihon/hiza-geri"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mikazuki-geri",
+    "kanji": "三日月蹴り",
+    "kana": "みかづきげり",
+    "romaji": "mikazuki-geri",
+    "ru": "микадзуки-гэри",
+    "ruAlt": [
+      "микадзуки гери"
+    ],
+    "literal": "удар «полумесяц»",
+    "meaning": "Удар подошвой по дуге внутрь, описывающий траекторию серпа луны; в ката используется и как защита ногой.",
+    "category": "kihon",
+    "related": [
+      "uchi-mawashi-geri"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "fumikomi",
+    "kanji": "踏み込み",
+    "kana": "ふみこみ",
+    "romaji": "fumikomi",
+    "ru": "фумикоми",
+    "literal": "вшагивание, притопывание",
+    "meaning": "Мощный шаг-притоп, а также удар ногой сверху вниз ребром стопы или пяткой (фумикоми-гэри). В учебных материалах JKA встречается и как способ перемещения.",
+    "category": "kihon",
+    "related": [
+      "fumidashi",
+      "sokuto"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nidan-geri",
+    "kanji": "二段蹴り",
+    "kana": "にだんげり",
+    "romaji": "nidan-geri",
+    "ru": "нидан-гэри",
+    "ruAlt": [
+      "нидан гери"
+    ],
+    "literal": "удар ногами в два уровня",
+    "meaning": "Удар двумя ногами поочерёдно в прыжке.",
+    "category": "kihon",
+    "related": [
+      "tobi-geri"
+    ],
+    "sources": [
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tobi-geri",
+    "kanji": "飛び蹴り",
+    "kana": "とびげり",
+    "romaji": "tobi-geri",
+    "ru": "тоби-гэри",
+    "ruAlt": [
+      "тоби гери"
+    ],
+    "literal": "удар ногой в прыжке",
+    "meaning": "Общее название ударов ногами в прыжке.",
+    "category": "kihon",
+    "related": [
+      "nidan-geri"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ashi-barai",
+    "kanji": "足払い",
+    "kana": "あしばらい",
+    "romaji": "ashi-barai",
+    "ru": "аси-барай",
+    "ruAlt": [
+      "аши барай"
+    ],
+    "literal": "подсечка ноги",
+    "meaning": "Подсечка, выбивающая опорную ногу соперника; по правилам кумитэ WKF техника, проведённая по сопернику, который после подсечки коснулся татами не только стопами, оценивается в 3 балла (иппон).",
+    "category": "kihon",
+    "related": [
+      "nage-waza"
+    ],
+    "sources": [
+      {
+        "title": "WKF Kumite Competition Rules 2024",
+        "author": "World Karate Federation",
+        "year": 2024,
+        "url": "https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf"
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Best Karate, Vol. 1: Comprehensive (Kodansha International)",
+        "author": "Masatoshi Nakayama",
+        "year": 1977
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]

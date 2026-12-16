@@ -1,0 +1,764 @@
+[
+  {
+    "id": "karate",
+    "kanji": "空手",
+    "kana": "からて",
+    "romaji": "karate",
+    "ru": "каратэ",
+    "ruAlt": [
+      "карате"
+    ],
+    "literal": "пустая рука",
+    "meaning": "Японское боевое искусство, развившееся на Окинаве. Современная запись 空手 («пустая рука») утвердилась в 1930-е годы; раньше название записывали как 唐手 («китайская рука»).",
+    "category": "philosophy",
+    "related": [
+      "tode",
+      "kara",
+      "karate-do"
+    ],
+    "links": [
+      "history/name-change-kara-te",
+      "history/origins"
+    ],
+    "sources": [
+      {
+        "title": "Karate-dō: My Way of Life (Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1975
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kara",
+    "kanji": "空",
+    "kana": "から",
+    "romaji": "kara",
+    "ru": "кара",
+    "literal": "пустой; пустота",
+    "meaning": "Иероглиф «пустота». Гитин Фунакоси объяснял его и буквально — «без оружия», и в буддийском смысле — как свободу ума от эгоизма и дурных мыслей.",
+    "category": "philosophy",
+    "related": [
+      "karate",
+      "tode"
+    ],
+    "links": [
+      "philosophy/kara-meaning"
+    ],
+    "sources": [
+      {
+        "title": "Karate-dō: My Way of Life (Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1975
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "tode",
+    "kanji": "唐手",
+    "kana": "とうで / からて",
+    "romaji": "tōde (karate)",
+    "ru": "тодэ",
+    "ruAlt": [
+      "туди",
+      "тоде"
+    ],
+    "literal": "китайская (танская) рука",
+    "meaning": "Прежняя запись названия каратэ; иероглиф 唐 обозначал Китай эпохи Тан и шире — Китай вообще. Читалась как «тодэ» (окин. «туди») и как «каратэ».",
+    "category": "philosophy",
+    "related": [
+      "karate",
+      "kara"
+    ],
+    "links": [
+      "history/name-change-kara-te",
+      "history/tode-and-kobudo"
+    ],
+    "sources": [
+      {
+        "title": "Karate-dō: My Way of Life (Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1975
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "karate-do",
+    "kanji": "空手道",
+    "kana": "からてどう",
+    "romaji": "karatedō",
+    "ru": "каратэ-до",
+    "ruAlt": [
+      "карате-до"
+    ],
+    "literal": "путь пустой руки",
+    "meaning": "Каратэ, понимаемое как путь самосовершенствования, а не только как техника боя. Суффикс «-до» сближает его с другими японскими будо.",
+    "category": "philosophy",
+    "related": [
+      "do",
+      "budo",
+      "karate"
+    ],
+    "links": [
+      "philosophy/karate-do"
+    ],
+    "sources": [
+      {
+        "title": "Karate-dō: My Way of Life (Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1975
+      },
+      {
+        "title": "Karate-dō Kyōhan: The Master Text (пер. Tsutomu Ohshima; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 1973
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "do",
+    "kanji": "道",
+    "kana": "どう",
+    "romaji": "dō",
+    "ru": "до",
+    "literal": "путь",
+    "meaning": "«Путь» — понятие, превращающее искусство в способ жизни и воспитания (каратэ-до, дзюдо, кэндо).",
+    "category": "philosophy",
+    "related": [
+      "karate-do",
+      "budo",
+      "dojo"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "budo",
+    "kanji": "武道",
+    "kana": "ぶどう",
+    "romaji": "budō",
+    "ru": "будо",
+    "literal": "воинский путь",
+    "meaning": "Общее название японских боевых искусств, понимаемых как путь воспитания.",
+    "category": "philosophy",
+    "related": [
+      "bushido",
+      "do",
+      "karate-do"
+    ],
+    "links": [
+      "philosophy/budo"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "bushido",
+    "kanji": "武士道",
+    "kana": "ぶしどう",
+    "romaji": "bushidō",
+    "ru": "бусидо",
+    "ruAlt": [
+      "бушидо"
+    ],
+    "literal": "путь воина",
+    "meaning": "Этический кодекс японского воинского сословия; в каратэ на него ссылаются как на источник идеалов верности, мужества и самодисциплины.",
+    "category": "philosophy",
+    "related": [
+      "budo"
+    ],
+    "links": [
+      "philosophy/bushido"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "dojo-kun",
+    "kanji": "道場訓",
+    "kana": "どうじょうくん",
+    "romaji": "dōjō kun",
+    "ru": "додзё-кун",
+    "ruAlt": [
+      "доджо кун"
+    ],
+    "literal": "наставления додзё",
+    "meaning": "Свод принципов, которые хором произносят в конце тренировки. Каждая строка начинается словом «хитоцу». У Shotokan (JKA) и Kyokushin свои тексты.",
+    "category": "philosophy",
+    "context": "Додзё-кун JKA состоит из пяти положений: стремиться к совершенствованию характера (人格完成), хранить путь искренности, воспитывать дух усердия, почитать этикет, сдерживать безрассудную храбрость.",
+    "related": [
+      "hitotsu",
+      "niju-kun",
+      "jinkaku-kansei"
+    ],
+    "links": [
+      "philosophy/dojo-kun"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "niju-kun",
+    "kanji": "二十訓",
+    "kana": "にじゅうくん",
+    "romaji": "nijū kun",
+    "ru": "нидзю-кун",
+    "ruAlt": [
+      "ниджу кун"
+    ],
+    "literal": "двадцать наставлений",
+    "meaning": "Двадцать принципов каратэ Гитина Фунакоси (полное название — Сёто нидзю-кун, 松濤二十訓).",
+    "category": "philosophy",
+    "related": [
+      "dojo-kun",
+      "karate-ni-sente-nashi",
+      "niju"
+    ],
+    "links": [
+      "philosophy/niju-kun",
+      "library/twenty-guiding-principles"
+    ],
+    "sources": [
+      {
+        "title": "The Twenty Guiding Principles of Karate (пер. John Teramoto; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 2003
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "karate-ni-sente-nashi",
+    "kanji": "空手に先手なし",
+    "kana": "からてにせんてなし",
+    "romaji": "karate ni sente nashi",
+    "ru": "каратэ ни сэнтэ наси",
+    "ruAlt": [
+      "карате ни сенте наши"
+    ],
+    "literal": "в каратэ нет первого удара",
+    "meaning": "Второй из двадцати принципов Фунакоси: каратэ не начинает нападение первым. Выражает оборонительный и нравственный характер искусства.",
+    "category": "philosophy",
+    "related": [
+      "niju-kun",
+      "sen"
+    ],
+    "links": [
+      "philosophy/karate-ni-sente-nashi"
+    ],
+    "sources": [
+      {
+        "title": "The Twenty Guiding Principles of Karate (пер. John Teramoto; Kodansha International)",
+        "author": "Gichin Funakoshi",
+        "year": 2003
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "zanshin",
+    "kanji": "残心",
+    "kana": "ざんしん",
+    "romaji": "zanshin",
+    "ru": "дзансин",
+    "ruAlt": [
+      "заншин"
+    ],
+    "literal": "оставшийся (не ослабленный) дух",
+    "meaning": "Сохранение бдительности и готовности после выполнения техники. В правилах JKA для ката — один из критериев оценки.",
+    "category": "philosophy",
+    "related": [
+      "mushin",
+      "kime",
+      "chakugan"
+    ],
+    "links": [
+      "philosophy/zanshin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org: 残心",
+        "url": "https://jisho.org/search/残心"
+      },
+      {
+        "title": "Tournament Rules & Regulations (rev. 31.08.2015)",
+        "author": "Japan Karate Association",
+        "year": 2015,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/04/Tournament-Rules-Regulations-Text-2015rev.pdf"
+      },
+      {
+        "title": "講習教材 (Учебные материалы для семинаров; ред. 2008)",
+        "author": "Japan Karate Association, Technical Bureau",
+        "year": 2008,
+        "url": "https://www.jka.or.jp/wp/wp-content/uploads/2017/05/84da10ac2cc10256958370143349d4d1.pdf"
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "mushin",
+    "kanji": "無心",
+    "kana": "むしん",
+    "romaji": "mushin",
+    "ru": "мусин",
+    "ruAlt": [
+      "мушин"
+    ],
+    "literal": "без ума (без мыслей)",
+    "meaning": "Состояние ума, свободного от отвлекающих мыслей и страха, при котором действие возникает естественно.",
+    "category": "philosophy",
+    "related": [
+      "zanshin",
+      "fudoshin",
+      "heijoshin"
+    ],
+    "links": [
+      "philosophy/mushin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shoshin",
+    "kanji": "初心",
+    "kana": "しょしん",
+    "romaji": "shoshin",
+    "ru": "сёсин",
+    "ruAlt": [
+      "шошин"
+    ],
+    "literal": "начальный ум",
+    "meaning": "Ум начинающего — открытость и готовность учиться, которые важно сохранять на любом уровне.",
+    "category": "philosophy",
+    "related": [
+      "mushin"
+    ],
+    "links": [
+      "philosophy/shoshin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "fudoshin",
+    "kanji": "不動心",
+    "kana": "ふどうしん",
+    "romaji": "fudōshin",
+    "ru": "фудосин",
+    "ruAlt": [
+      "фудошин"
+    ],
+    "literal": "непоколебимый ум",
+    "meaning": "Невозмутимость, устойчивость духа перед опасностью и давлением.",
+    "category": "philosophy",
+    "related": [
+      "fudo-dachi",
+      "heijoshin",
+      "mushin"
+    ],
+    "links": [
+      "philosophy/fudoshin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "heijoshin",
+    "kanji": "平常心",
+    "kana": "へいじょうしん",
+    "romaji": "heijōshin",
+    "ru": "хэйдзёсин",
+    "ruAlt": [
+      "хейджошин"
+    ],
+    "literal": "обычный ум",
+    "meaning": "Спокойствие и ясность ума, сохраняемые в любой ситуации — на тренировке, в поединке и в жизни.",
+    "category": "philosophy",
+    "related": [
+      "fudoshin",
+      "mushin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shin-gi-tai",
+    "kanji": "心技体",
+    "kana": "しんぎたい",
+    "romaji": "shin gi tai",
+    "ru": "син-ги-тай",
+    "ruAlt": [
+      "шин ги тай"
+    ],
+    "literal": "дух, техника, тело",
+    "meaning": "Принцип единства духа, техники и физической подготовки, принятый во многих японских будо.",
+    "category": "philosophy",
+    "related": [
+      "ki",
+      "kokoro",
+      "waza"
+    ],
+    "links": [
+      "philosophy/shin-gi-tai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "ki",
+    "kanji": "気",
+    "kana": "き",
+    "romaji": "ki",
+    "ru": "ки",
+    "literal": "дух, энергия, дыхание",
+    "meaning": "Многозначное понятие: жизненная энергия, дух, настрой. Входит в слова киай (気合) и кихаку (気魄).",
+    "category": "philosophy",
+    "related": [
+      "kiai",
+      "kihaku",
+      "shin-gi-tai"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kokoro",
+    "kanji": "心",
+    "kana": "こころ",
+    "romaji": "kokoro",
+    "ru": "кокоро",
+    "literal": "сердце, ум, душа",
+    "meaning": "Сердце и ум как единое целое; в чтении «син» — первая часть формулы син-ги-тай.",
+    "category": "philosophy",
+    "related": [
+      "shin-gi-tai",
+      "mushin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "seishin",
+    "kanji": "精神",
+    "kana": "せいしん",
+    "romaji": "seishin",
+    "ru": "сэйсин",
+    "ruAlt": [
+      "сейшин"
+    ],
+    "literal": "дух",
+    "meaning": "Дух, внутренняя сила. Слово входит в Додзё-кун JKA («воспитывать дух усердия»).",
+    "category": "philosophy",
+    "related": [
+      "dojo-kun",
+      "kokoro"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shugyo",
+    "kanji": "修行",
+    "kana": "しゅぎょう",
+    "romaji": "shugyō",
+    "ru": "сюгё",
+    "ruAlt": [
+      "шугё"
+    ],
+    "literal": "суровая практика, подвижничество",
+    "meaning": "Длительное и требовательное к себе обучение; изначально — буддийская аскеза.",
+    "category": "philosophy",
+    "related": [
+      "keiko",
+      "kufu"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kufu",
+    "kanji": "工夫",
+    "kana": "くふう",
+    "romaji": "kufū",
+    "ru": "куфу",
+    "literal": "изобретательность, поиск способа",
+    "meaning": "Самостоятельный поиск и осмысление техники, а не механическое повторение.",
+    "category": "philosophy",
+    "related": [
+      "shugyo",
+      "shu-ha-ri"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "reigi",
+    "kanji": "礼儀",
+    "kana": "れいぎ",
+    "romaji": "reigi",
+    "ru": "рэйги",
+    "ruAlt": [
+      "рейги"
+    ],
+    "literal": "этикет, вежливость",
+    "meaning": "Этикет и уважение к другим; в Додзё-кун JKA — «почитать этикет».",
+    "category": "philosophy",
+    "related": [
+      "rei",
+      "dojo-kun"
+    ],
+    "links": [
+      "philosophy/respect"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "makoto",
+    "kanji": "誠",
+    "kana": "まこと",
+    "romaji": "makoto",
+    "ru": "макото",
+    "literal": "искренность, правдивость",
+    "meaning": "Искренность; «путь искренности» (誠の道) упомянут в Додзё-кун JKA.",
+    "category": "philosophy",
+    "related": [
+      "dojo-kun"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "nintai",
+    "kanji": "忍耐",
+    "kana": "にんたい",
+    "romaji": "nintai",
+    "ru": "нинтай",
+    "literal": "терпение, стойкость",
+    "meaning": "Терпение и выдержка. Иероглиф 忍 входит и в слово осу (押忍).",
+    "category": "philosophy",
+    "related": [
+      "osu"
+    ],
+    "links": [
+      "philosophy/self-discipline"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "shu-ha-ri",
+    "kanji": "守破離",
+    "kana": "しゅはり",
+    "romaji": "shu ha ri",
+    "ru": "сю-ха-ри",
+    "ruAlt": [
+      "шу ха ри"
+    ],
+    "literal": "соблюдать, нарушать, отделяться",
+    "meaning": "Три стадии обучения в японских искусствах: точно следовать форме учителя, затем выходить за её рамки и наконец создавать своё.",
+    "category": "philosophy",
+    "related": [
+      "kufu",
+      "shoshin"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "bunbu-ryodo",
+    "kanji": "文武両道",
+    "kana": "ぶんぶりょうどう",
+    "romaji": "bunbu ryōdō",
+    "ru": "бумбу рёдо",
+    "ruAlt": [
+      "бунбу рёдо"
+    ],
+    "literal": "оба пути: словесности и воинского",
+    "meaning": "Идеал гармоничного развития: сочетание образованности и воинского искусства.",
+    "category": "philosophy",
+    "related": [
+      "budo"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "jinkaku-kansei",
+    "kanji": "人格完成",
+    "kana": "じんかくかんせい",
+    "romaji": "jinkaku kansei",
+    "ru": "дзинкаку кансэй",
+    "ruAlt": [
+      "джинкаку кансей"
+    ],
+    "literal": "завершённость (совершенствование) личности",
+    "meaning": "Совершенствование характера — первое положение Додзё-кун JKA и главная цель каратэ-до в понимании Shotokan.",
+    "category": "philosophy",
+    "related": [
+      "dojo-kun",
+      "karate-do"
+    ],
+    "links": [
+      "philosophy/dojo-kun"
+    ],
+    "sources": [
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  },
+  {
+    "id": "kyokushin",
+    "kanji": "極真",
+    "kana": "きょくしん",
+    "romaji": "kyokushin",
+    "ru": "кёкусин",
+    "ruAlt": [
+      "киокушин",
+      "киокусин"
+    ],
+    "literal": "предельная истина",
+    "meaning": "Название стиля, основанного Масутацу Оямой: «достижение предельной истины».",
+    "category": "philosophy",
+    "related": [
+      "kyokushinkai",
+      "kyokushin-kaikan"
+    ],
+    "links": [
+      "kyokushinkai/name-kyokushin"
+    ],
+    "sources": [
+      {
+        "title": "This Is Karate (Japan Publications)",
+        "author": "Masutatsu Oyama",
+        "year": 1965
+      },
+      {
+        "title": "Jisho.org — японско-английский онлайн-словарь (данные JMdict)",
+        "url": "https://jisho.org/"
+      }
+    ]
+  }
+]
