@@ -46,6 +46,7 @@ npm run dev            # разработка (сначала подготавл
 npm run build          # проверка контента + шрифты + next build + индекс Pagefind → out/
 npm run start          # раздача готового out/ (npx serve)
 npm run content:check  # frontmatter, <Ref n>, <Callout>, компиляция MDX
+npm run sources:check  # структура источников: статьи, хронология, словарь
 npm run links:check    # битые внутренние ссылки и якоря (после сборки)
 npm run registry       # реестр материалов docs/REGISTRY.md
 npm run lint           # ESLint (eslint-config-next: core-web-vitals + typescript)
@@ -54,6 +55,9 @@ npm test               # тесты: синонимы поиска, провер
 npm run fonts          # пересобрать подмножества японских шрифтов
 npm run icons          # пересобрать PNG-иконки (только node:zlib)
 ```
+
+Эти же проверки запускает GitHub Actions (`.github/workflows/ci.yml`) на каждый
+pull request и push в `main`: lint, типы, тесты, источники, сборка, внутренние ссылки.
 
 Поиск работает только после `npm run build`: индекс `/pagefind/` создаётся
 по готовым HTML-страницам. В режиме `dev` поиск сообщает, что индекс не собран.
@@ -72,7 +76,7 @@ npm run icons          # пересобрать PNG-иконки (только n
    правила достоверности, компоненты `<Ref n={1} />` и `<Callout type="…">`.
 2. Выберите slug из [`docs/SLUGS.md`](docs/SLUGS.md) и создайте
    `content/<раздел>/<slug>.mdx`.
-3. Проверьте: `npm run content:check`, затем `npm run build` и `npm run links:check`.
+3. Проверьте: `npm run content:check` и `npm run sources:check`, затем `npm run build` и `npm run links:check`.
 4. Обновите реестр: `npm run registry` → `docs/REGISTRY.md`.
 
 Термины словаря добавляются в `data/terminology/*.json`, события хронологии — в

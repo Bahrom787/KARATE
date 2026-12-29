@@ -10,6 +10,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "content:check": "node scripts/check-content.mjs",
+    "sources:check": "node scripts/check-sources.mjs",
     "links:check": "node scripts/check-links.mjs",
     "registry": "node scripts/build-registry.mjs",
     "test": "node --test --disable-warning=MODULE_TYPELESS_PACKAGE_JSON \"tests/*.test.mjs\"",
