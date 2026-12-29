@@ -27,6 +27,7 @@ Kyokushinkai (極真会) — для ежедневного чтения. Гла�
 ```bash
 npm run dev            # разработка
 npm run content:check  # проверка frontmatter и компиляции MDX
+npm run sources:check  # проверка структуры источников (статьи, хронология, словарь)
 npm run links:check    # проверка внутренних ссылок (после сборки)
 npm run registry       # пересобрать реестр материалов docs/REGISTRY.md
 npm run lint
